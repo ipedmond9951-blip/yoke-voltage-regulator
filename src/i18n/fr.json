@@ -61,7 +61,8 @@
     "qualityAlt": "Station de test de contrôle qualité des régulateurs de tension",
     "logistics": "Logistique mondiale",
     "logisticsDesc": "Expédition maritime, aérienne et express vers plus de 50 pays, emballage professionnel, taux de livraison à l'heure supérieur à 98%",
-    "logisticsAlt": "Entrepôt YOKE avec régulateurs emballés prêts à expédier"
+    "logisticsAlt": "Entrepôt YOKE avec régulateurs emballés prêts à expédier",
+    "subtitle": "Fabricant professionnel d'AVR avec plus de 10 ans d'expérience. Certification CE/CB, ISO 9001:2015. Exportation vers plus de 50 pays."
   },
   "why": {
     "title": "Pourquoi les Régulateurs de Tension YOKE ?",
@@ -564,5 +565,19 @@
   "testimonials": {
     "title": "Témoignages de réussite client",
     "subtitle": "Projets réels, résultats réels. Découvrez comment les régulateurs YOKE AVR soutiennent les opérations industrielles dans le monde."
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Recevez un devis en 24 heures. Nous répondons à toutes les demandes le jour ouvrable même.",
+    "email": "E-mail",
+    "whatsappNote": "Disponible 24/7 pour les demandes et le support",
+    "response": "Réponse Rapide",
+    "responseTime": "Sous 24 heures en jours ouvrables",
+    "formTitle": "Envoyer une Demande",
+    "formSubtitle": "Parlez-nous de vos besoins en régulateurs de tension",
+    "factoryInfo": "Usine et Expédition",
+    "officeAddress": "Adresse du Bureau",
+    "shipping": "Expédition vers l'Afrique",
+    "shippingNote": "Fret maritime de Shenzhen vers les principaux ports africains"
   }
 }

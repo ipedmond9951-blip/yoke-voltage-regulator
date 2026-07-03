@@ -61,7 +61,8 @@
     "qualityAlt": "電圧レギュレータ品質管理検査ステーション",
     "logistics": "グローバル物流",
     "logisticsDesc": "海上輸送・航空輸送・エクスプレス配送で50カ国以上に出荷、プロフェッショナル梱包で輸送安全確保、納期遵守率98%以上",
-    "logisticsAlt": "YOKE倉庫で梱包済み電圧レギュレータ出荷待ち"
+    "logisticsAlt": "YOKE倉庫で梱包済み電圧レギュレータ出荷待ち",
+    "subtitle": "10年以上の経験を持つプロフェッショナルなAVRメーカー。CE/CB認証、ISO 9001:2015。50カ国以上へ輸出。"
   },
   "why": {
     "title": "なぜYOKE電圧安定器を選ぶのか？",
@@ -564,5 +565,19 @@
   "testimonials": {
     "title": "お客様の成功事例",
     "subtitle": "実際のプロジェクト、実際の成果。YOKE AVRが世界中の産業オペレーションをいかに支援しているかをご覧ください。"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "subtitle": "24時間以内に見積もりを取得。営業日内にすべてのお問い合わせに対応します。",
+    "email": "メール",
+    "whatsappNote": "24時間365日お問い合わせ・サポート対応",
+    "response": "迅速な対応",
+    "responseTime": "営業日24時間以内",
+    "formTitle": "お問い合わせを送信",
+    "formSubtitle": "電圧調整器のご要件をお聞かせください",
+    "factoryInfo": "工場と出荷",
+    "officeAddress": "オフィス住所",
+    "shipping": "アフリカへの出荷",
+    "shippingNote": "深センからアフリカ主要港への海上輸送"
   }
 }

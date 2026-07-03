@@ -61,7 +61,8 @@
     "qualityAlt": "Voltage regulator quality control testing station",
     "logistics": "Global Logistics",
     "logisticsDesc": "Sea freight, air freight and express shipping to 50+ countries with professional packaging and on-time delivery",
-    "logisticsAlt": "YOKE warehouse with packed voltage regulators ready for shipment"
+    "logisticsAlt": "YOKE warehouse with packed voltage regulators ready for shipment",
+    "subtitle": "Professional AVR manufacturer with 10+ years experience. CE/CB certified, ISO 9001:2015. Exporting to 50+ countries."
   },
   "why": {
     "title": "Why YOKE Voltage Regulators?",
@@ -564,5 +565,19 @@
   "testimonials": {
     "title": "Customer Success Stories",
     "subtitle": "Real projects, real results. See how YOKE AVR supports industrial operations worldwide."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get a quote within 24 hours. We respond to all inquiries same business day.",
+    "email": "Email",
+    "whatsappNote": "Available 24/7 for inquiries and support",
+    "response": "Fast Response",
+    "responseTime": "Within 24 hours on business days",
+    "formTitle": "Send an Inquiry",
+    "formSubtitle": "Tell us about your voltage regulator requirements",
+    "factoryInfo": "Factory & Shipping",
+    "officeAddress": "Office Address",
+    "shipping": "Shipping to Africa",
+    "shippingNote": "Sea freight from Shenzhen to major African ports"
   }
 }

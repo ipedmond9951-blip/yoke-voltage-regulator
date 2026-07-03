@@ -61,7 +61,8 @@
     "qualityAlt": "Estación de prueba de control de calidad de reguladores de voltaje",
     "logistics": "Logística global",
     "logisticsDesc": "Envío marítimo, aéreo y exprés a más de 50 países, embalaje profesional para transporte seguro, tasa de entrega puntual superior al 98%",
-    "logisticsAlt": "Almacén YOKE con reguladores empacados listos para envío"
+    "logisticsAlt": "Almacén YOKE con reguladores empacados listos para envío",
+    "subtitle": "Fabricante profesional de AVR con más de 10 años de experiencia. Certificado CE/CB, ISO 9001:2015. Exportación a más de 50 países."
   },
   "why": {
     "title": "¿Por Qué Reguladores de Voltaje YOKE?",
@@ -564,5 +565,19 @@
   "testimonials": {
     "title": "Historias de éxito de clientes",
     "subtitle": "Proyectos reales, resultados reales. Vea cómo los reguladores YOKE AVR respaldan operaciones industriales en todo el mundo."
+  },
+  "contact": {
+    "title": "Contáctenos",
+    "subtitle": "Reciba una cotización en 24 horas. Respondemos todas las consultas el mismo día hábil.",
+    "email": "Correo Electrónico",
+    "whatsappNote": "Disponible 24/7 para consultas y soporte",
+    "response": "Respuesta Rápida",
+    "responseTime": "En 24 horas en días hábiles",
+    "formTitle": "Enviar Consulta",
+    "formSubtitle": "Cuéntenos sobre sus requisitos de reguladores de voltaje",
+    "factoryInfo": "Fábrica y Envíos",
+    "officeAddress": "Dirección de Oficina",
+    "shipping": "Envío a África",
+    "shippingNote": "Flete marítimo desde Shenzhen a principales puertos africanos"
   }
 }

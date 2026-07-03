@@ -61,7 +61,8 @@
     "qualityAlt": "Qualitätskontroll-Prüfstations für Spannungsregler",
     "logistics": "Globale Logistik",
     "logisticsDesc": "See-, Luft- und Expressversand in über 50 Länder, professionelle Verpackung, Pünktlichkeitsrate über 98%",
-    "logisticsAlt": "YOKE-Lager mit verpackten Spannungsreglern versandbereit"
+    "logisticsAlt": "YOKE-Lager mit verpackten Spannungsreglern versandbereit",
+    "subtitle": "Professioneller AVR-Hersteller mit über 10 Jahren Erfahrung. CE/CB-zertifiziert, ISO 9001:2015. Export in über 50 Länder."
   },
   "why": {
     "title": "Warum YOKE Spannungsregler?",
@@ -564,5 +565,19 @@
   "testimonials": {
     "title": "Kundenerfolgsgeschichten",
     "subtitle": "Echte Projekte, echte Ergebnisse. Sehen Sie, wie YOKE AVR industrielle Operationen weltweit unterstützt."
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Erhalten Sie innerhalb von 24 Stunden ein Angebot. Wir antworten an Werktagen am selben Tag.",
+    "email": "E-Mail",
+    "whatsappNote": "24/7 für Anfragen und Support verfügbar",
+    "response": "Schnelle Antwort",
+    "responseTime": "Innerhalb von 24 Stunden an Werktagen",
+    "formTitle": "Anfrage senden",
+    "formSubtitle": "Erzählen Sie uns von Ihren Spannungsregler-Anforderungen",
+    "factoryInfo": "Fabrik und Versand",
+    "officeAddress": "Büroadresse",
+    "shipping": "Versand nach Afrika",
+    "shippingNote": "Seefracht von Shenzhen zu afrikanischen Haupthäfen"
   }
 }

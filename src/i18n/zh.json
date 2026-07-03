@@ -61,7 +61,8 @@
     "qualityAlt": "稳压器质量控制检测工位",
     "logistics": "全球物流",
     "logisticsDesc": "海运、空运、快递三种方式出口至全球50多个国家，专业包装确保运输安全，准时交付率98%以上",
-    "logisticsAlt": "YOKE仓库已打包稳压器准备发货"
+    "logisticsAlt": "YOKE仓库已打包稳压器准备发货",
+    "subtitle": "专业AVR制造商，10年以上经验。CE/CB认证，ISO 9001:2015。出口至50+国家。"
   },
   "why": {
     "title": "为什么选择YOKE稳压器？",
@@ -564,5 +565,19 @@
   "testimonials": {
     "title": "客户成功案例",
     "subtitle": "真实项目，真实效果。了解YOKE稳压器如何助力全球工业运营。"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "24小时内获取报价。工作日当天回复所有询盘。",
+    "email": "电子邮件",
+    "whatsappNote": "7x24小时接受询盘和支持",
+    "response": "快速响应",
+    "responseTime": "工作日24小时内回复",
+    "formTitle": "发送询盘",
+    "formSubtitle": "告诉我们您的稳压器需求",
+    "factoryInfo": "工厂与物流",
+    "officeAddress": "办公地址",
+    "shipping": "发往非洲",
+    "shippingNote": "从深圳海运至非洲主要港口"
   }
 }
