@@ -5,22 +5,10 @@ import { type Locale, t } from '@/i18n'
 import { useCurrency } from '@/contexts/CurrencyContext'
 import { ButtonLink } from './Button'
 import { Badge } from './Badge'
+import { type Product } from '@/lib/products'
 
 interface ProductCardClientProps {
-  product: {
-    slug: string
-    image: string
-    pricePerPiece: number
-    nameKey: string
-    specs: {
-      capacity: string
-      inputVoltage: string
-      outputVoltage: string
-      frequency: string
-    }
-    features: string[]
-    applications: string[]
-  }
+  product: Product
   locale: Locale
   name: string
 }

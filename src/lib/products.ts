@@ -23,6 +23,8 @@ export interface Product {
   pricePerPiece: number
   nameKey: 'svc3000va' | 'tnd3000va' | 'svc10kva' | 'svc30kva' | 'svc50kva' | 'svc60kva'
   specs: ProductSpecs
+  features: string[]
+  applications: string[]
 }
 
 export const allProducts: Product[] = [
@@ -32,6 +34,8 @@ export const allProducts: Product[] = [
     pricePerPiece: 89.0,
     nameKey: 'svc3000va',
     specs: { capacity: '3KVA / 2.4KW', inputVoltage: '140-260V', outputVoltage: '220V±3%', frequency: '50/60Hz' },
+    features: ['Compact design', 'Fast response', 'Reliable protection', 'LED display', 'CE certified'],
+    applications: ['Home appliances', 'Refrigerators', 'Air conditioners', 'TVs', 'Computers'],
   },
   {
     slug: 'tnd-svc-3000va',
@@ -39,6 +43,8 @@ export const allProducts: Product[] = [
     pricePerPiece: 95.0,
     nameKey: 'tnd3000va',
     specs: { capacity: '3KVA / 2.4KW', inputVoltage: '150-250V', outputVoltage: '220V±2%', frequency: '50/60Hz' },
+    features: ['High precision', 'Digital display', 'Servo motor', 'Low noise', 'CE certified'],
+    applications: ['Sensitive electronics', 'Medical equipment', 'Precision instruments', 'Laboratory devices'],
   },
   {
     slug: 'svc-10kva',
@@ -46,6 +52,8 @@ export const allProducts: Product[] = [
     pricePerPiece: 189.0,
     nameKey: 'svc10kva',
     specs: { capacity: '10KVA / 8KW', inputVoltage: '140-260V', outputVoltage: '220V±3%', frequency: '50/60Hz' },
+    features: ['Copper transformer', 'Relay type', 'Overload protection', 'Time delay', 'CE certified'],
+    applications: ['Air conditioners', 'Motors', 'Pumps', 'Commercial equipment', 'Small factories'],
   },
   {
     slug: 'svc-30kva',
@@ -53,6 +61,8 @@ export const allProducts: Product[] = [
     pricePerPiece: 459.0,
     nameKey: 'svc30kva',
     specs: { capacity: '30KVA / 24KW', inputVoltage: '140-260V', outputVoltage: '220V±3%', frequency: '50/60Hz' },
+    features: ['Servo motor control', 'Fast regulation', 'Copper windings', 'Digital meter', 'CE certified'],
+    applications: ['CNC machines', 'Welding equipment', 'Production lines', 'Industrial motors'],
   },
   {
     slug: 'svc-50kva',
@@ -60,6 +70,8 @@ export const allProducts: Product[] = [
     pricePerPiece: 689.0,
     nameKey: 'svc50kva',
     specs: { capacity: '50KVA / 40KW', inputVoltage: '140-260V', outputVoltage: '220V±3%', frequency: '50/60Hz' },
+    features: ['Heavy duty', 'Triple protection', 'Copper transformer', 'Output meter', 'CE certified'],
+    applications: ['Factories', 'Workshops', 'Large HVAC', 'Industrial equipment'],
   },
   {
     slug: 'svc-60kva',
@@ -67,6 +79,8 @@ export const allProducts: Product[] = [
     pricePerPiece: 789.0,
     nameKey: 'svc60kva',
     specs: { capacity: '60KVA / 48KW', inputVoltage: '140-260V', outputVoltage: '220V±3%', frequency: '50/60Hz' },
+    features: ['Industrial grade', 'Auto cut-off', 'Digital display', 'Fan cooling', 'CE certified'],
+    applications: ['Large motors', 'Compressors', 'Heavy industry', 'Power plants'],
   },
 ]
 

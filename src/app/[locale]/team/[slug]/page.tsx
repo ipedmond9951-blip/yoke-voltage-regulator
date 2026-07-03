@@ -1,11 +1,26 @@
 import { Metadata } from 'next'
-import { locales, type Locale } from '@/i18n'
-import { t } from '@/i18n'
+import { locales, type Locale, t } from '@/i18n'
 import { authors, getAuthor, getAuthorSlugs } from '@/lib/authors'
 import PersonSchema from '@/components/PersonSchema'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
+import LocalInfoBlock from '@/components/LocalInfoBlock'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+
+const thinLocales = new Set(['es', 'ar', 'fr', 'pt', 'ru', 'ja', 'de', 'hi'])
+
+const sectionLabels: Record<string, { biography: string; expertise: string; credentials: string; awards: string; languages: string; otherMembers: string; backToAbout: string; home: string; about: string }> = {
+  en: { biography: 'Biography', expertise: 'Areas of Expertise', credentials: 'Credentials', awards: 'Awards & Recognition', languages: 'Languages', otherMembers: 'Other YOKE Engineering Team Members', backToAbout: 'Back to About Page', home: 'Home', about: 'About' },
+  zh: { biography: '简介', expertise: '专业领域', credentials: '资历认证', awards: '获奖荣誉', languages: '语言能力', otherMembers: 'YOKE 团队其他成员', backToAbout: '返回关于页面', home: '首页', about: '关于' },
+  es: { biography: 'Biografía', expertise: 'Áreas de experiencia', credentials: 'Credenciales', awards: 'Premios y reconocimientos', languages: 'Idiomas', otherMembers: 'Otros miembros del equipo YOKE', backToAbout: 'Volver a Acerca de', home: 'Inicio', about: 'Acerca de' },
+  ar: { biography: 'سيرة ذاتية', expertise: 'مجالات الخبرة', credentials: 'الشهادات', awards: 'الجوائز والتقدير', languages: 'اللغات', otherMembers: 'أعضاء فريق YOKE الآخرون', backToAbout: 'العودة إلى حول', home: 'الرئيسية', about: 'حول' },
+  fr: { biography: 'Biographie', expertise: "Domaines d'expertise", credentials: 'Certifications', awards: 'Prix et distinctions', languages: 'Langues', otherMembers: 'Autres membres du team YOKE', backToAbout: "Retour à À propos", home: 'Accueil', about: 'À propos' },
+  pt: { biography: 'Biografia', expertise: 'Áreas de especialização', credentials: 'Credenciais', awards: 'Prêmios e reconhecimentos', languages: 'Idiomas', otherMembers: 'Outros membros da equipe YOKE', backToAbout: 'Voltar para Sobre', home: 'Início', about: 'Sobre' },
+  ru: { biography: 'Биография', expertise: 'Области экспертизы', credentials: 'Квалификация', awards: 'Награды и признание', languages: 'Языки', otherMembers: 'Другие участники команды YOKE', backToAbout: 'Вернуться к О нас', home: 'Главная', about: 'О нас' },
+  ja: { biography: '経歴', expertise: '専門分野', credentials: '資格', awards: '受賞・表彰', languages: '言語', otherMembers: 'YOKEチームの他のメンバー', backToAbout: '概要ページに戻る', home: 'ホーム', about: '概要' },
+  de: { biography: 'Biografie', expertise: 'Fachgebiete', credentials: 'Qualifikationen', awards: 'Auszeichnungen', languages: 'Sprachen', otherMembers: 'Weitere YOKE-Teammitglieder', backToAbout: 'Zurück zu Über uns', home: 'Startseite', about: 'Über uns' },
+  hi: { biography: 'जीवनी', expertise: 'विशेषज्ञता के क्षेत्र', credentials: 'योग्यताएँ', awards: 'पुरस्कार एवं मान्यता', languages: 'भाषाएँ', otherMembers: 'YOKE टीम के अन्य सदस्य', backToAbout: 'के बारे में पृष्ठ पर वापस', home: 'होम', about: 'के बारे में' },
+}
 
 export async function generateStaticParams() {
   const params: { locale: string; slug: string }[] = []
@@ -23,6 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const author = getAuthor(slug)
   if (!author) return { title: 'Not Found' }
   const siteUrl = 'https://kk-electric.com'
+  const isThin = thinLocales.has(loc)
 
   const titles: Record<string, string> = {
     en: `${author.name} - ${author.jobTitle} | YOKE AVR Engineering Team`,
@@ -36,7 +52,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: titles[loc] || titles.en,
     description: descriptions[loc] || descriptions.en,
     alternates: {
-      canonical: `${siteUrl}/${loc}/team/${slug}`,
+      canonical: isThin ? `${siteUrl}/en/team/${slug}` : `${siteUrl}/${loc}/team/${slug}`,
       languages: Object.fromEntries([
         ['x-default', `${siteUrl}/en/team/${slug}`],
         ...locales.map(l => [l, `${siteUrl}/${l}/team/${slug}`]),
@@ -53,6 +69,7 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
 
   const siteUrl = 'https://kk-electric.com'
   const profileUrl = `${siteUrl}/${loc}/team/${slug}`
+  const labels = sectionLabels[loc] || sectionLabels.en
 
   const sameAs: string[] = []
   if (author.socials.linkedin) sameAs.push(author.socials.linkedin)
@@ -84,9 +101,9 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
       <section className="bg-gradient-to-br from-primary-800 to-primary-900 text-white py-12 md:py-16">
         <div className="container mx-auto px-4 sm:px-6">
           <nav className="text-sm text-primary-200 mb-4">
-            <Link href={`/${loc}`} className="hover:text-white">{loc === 'zh' ? '首页' : 'Home'}</Link>
+            <Link href={`/${loc}`} className="hover:text-white">{labels.home}</Link>
             <span className="mx-2">/</span>
-            <Link href={`/${loc}/about`} className="hover:text-white">{loc === 'zh' ? '关于' : 'About'}</Link>
+            <Link href={`/${loc}/about`} className="hover:text-white">{labels.about}</Link>
             <span className="mx-2">/</span>
             <span className="text-white">{author.name}</span>
           </nav>
@@ -104,7 +121,7 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
               </div>
               <div className="flex-1">
                 <h2 className="text-2xl font-bold text-primary-900 mb-3">
-                  {loc === 'zh' ? '简介' : 'Biography'}
+                  {labels.biography}
                 </h2>
                 <p className="text-gray-700 leading-relaxed text-base md:text-lg">
                   {author.longBio}
@@ -141,7 +158,7 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
           <div className="grid md:grid-cols-2 gap-6 mb-8">
             <div className="bg-white rounded-xl p-6 md:p-8 shadow-sm">
               <h2 className="text-xl font-bold text-primary-900 mb-4">
-                {loc === 'zh' ? '专业领域' : 'Areas of Expertise'}
+                {labels.expertise}
               </h2>
               <ul className="space-y-2">
                 {author.expertise.map((area, i) => (
@@ -154,7 +171,7 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
             </div>
             <div className="bg-white rounded-xl p-6 md:p-8 shadow-sm">
               <h2 className="text-xl font-bold text-primary-900 mb-4">
-                {loc === 'zh' ? '资历认证' : 'Credentials'}
+                {labels.credentials}
               </h2>
               <ul className="space-y-2">
                 {author.credentials.map((cred, i) => (
@@ -170,7 +187,7 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
           {author.awards && author.awards.length > 0 && (
             <div className="bg-white rounded-xl p-6 md:p-8 shadow-sm mb-8">
               <h2 className="text-xl font-bold text-primary-900 mb-4">
-                {loc === 'zh' ? '获奖荣誉' : 'Awards & Recognition'}
+                {labels.awards}
               </h2>
               <ul className="space-y-3">
                 {author.awards.map((award, i) => (
@@ -185,7 +202,7 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
 
           <div className="bg-white rounded-xl p-6 md:p-8 shadow-sm mb-8">
             <h2 className="text-xl font-bold text-primary-900 mb-4">
-              {loc === 'zh' ? '语言能力' : 'Languages'}
+              {labels.languages}
             </h2>
             <div className="flex flex-wrap gap-2">
               {author.languages.map((lang, i) => (
@@ -198,7 +215,7 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
 
           <div className="bg-gradient-to-br from-primary-50 to-primary-100 rounded-xl p-6 md:p-8">
             <h2 className="text-xl font-bold text-primary-900 mb-4">
-              {loc === 'zh' ? 'YOKE 团队其他成员' : 'Other YOKE Engineering Team Members'}
+              {labels.otherMembers}
             </h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {authors.filter(a => a.slug !== author.slug).map((a, i) => (
@@ -226,10 +243,12 @@ export default async function AuthorProfilePage({ params }: { params: Promise<{ 
               href={`/${loc}/about`}
               className="inline-block text-primary-700 hover:text-primary-900 font-medium"
             >
-              ← {loc === 'zh' ? '返回关于页面' : 'Back to About Page'}
+              ← {labels.backToAbout}
             </Link>
           </div>
         </div>
+
+        {loc !== 'en' && <LocalInfoBlock locale={loc} />}
       </section>
     </div>
   )

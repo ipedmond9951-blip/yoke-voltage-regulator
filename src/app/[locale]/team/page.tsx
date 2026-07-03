@@ -2,7 +2,10 @@ import { Metadata } from 'next'
 import { locales, type Locale, t, getMessages } from '@/i18n'
 import { authors } from '@/lib/authors'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
+import LocalInfoBlock from '@/components/LocalInfoBlock'
 import Link from 'next/link'
+
+const thinLocales = new Set(['es', 'ar', 'fr', 'pt', 'ru', 'ja', 'de', 'hi'])
 
 export async function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
@@ -12,12 +15,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params
   const loc = (locale as Locale) || 'en'
   const siteUrl = 'https://kk-electric.com'
+  const isThin = thinLocales.has(loc)
 
   return {
     title: t(loc, 'team.metaTitle'),
     description: t(loc, 'team.metaDescription'),
     alternates: {
-      canonical: `${siteUrl}/${loc}/team`,
+      canonical: isThin ? `${siteUrl}/en/team` : `${siteUrl}/${loc}/team`,
       languages: Object.fromEntries([
         ['x-default', `${siteUrl}/en/team`],
         ...locales.map(l => [l, `${siteUrl}/${l}/team`]),
@@ -134,6 +138,8 @@ export default async function TeamIndexPage({ params }: { params: Promise<{ loca
             </Link>
           </div>
         </div>
+
+        {loc !== 'en' && <LocalInfoBlock locale={loc} />}
       </section>
     </div>
   )

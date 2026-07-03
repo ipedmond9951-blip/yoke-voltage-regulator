@@ -3,21 +3,7 @@
 import { useState, useMemo } from 'react'
 import { type Locale, t } from '@/i18n'
 import ProductGridWithSkeleton from '@/components/ProductGridWithSkeleton'
-
-interface Product {
-  slug: string
-  image: string
-  pricePerPiece: number
-  nameKey: string
-  specs: {
-    capacity: string
-    inputVoltage: string
-    outputVoltage: string
-    frequency: string
-  }
-  features: string[]
-  applications: string[]
-}
+import { type Product } from '@/lib/products'
 
 interface ProductSearchSectionProps {
   products: Product[]
@@ -66,8 +52,6 @@ function searchScore(product: Product, query: string, texts: Record<string, stri
     product.specs.inputVoltage,
     product.specs.outputVoltage,
     product.specs.frequency,
-    ...product.features,
-    ...product.applications,
     texts[product.nameKey] || '',
   ].join(' ').toLowerCase()
   

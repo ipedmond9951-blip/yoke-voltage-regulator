@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { getAllArticles } from '@/lib/articles'
 import type { Metadata } from 'next'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
+import LocalInfoBlock from '@/components/LocalInfoBlock'
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale: localeParam } = await params
@@ -14,10 +15,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const metaDescription = t(locale, 'industry.subtitle')
   
   return {
-    title: `${metaTitle} | SVC TND Series, Stable Power Solutions, AVR Installation & Maintenance`,
+    title: metaTitle,
     description: metaDescription,
     openGraph: {
-      title: `${metaTitle} | SVC TND Series, Stable Power Solutions, AVR Installation & Maintenance`,
+      title: metaTitle,
       description: metaDescription,
       url: `${siteUrl}/${locale}/industry`,
       type: 'website',
@@ -102,7 +103,9 @@ export default async function IndustryPage({ params }: { params: Promise<{ local
       </section>
 
       {/* Breadcrumb Schema for SEO - Round 13 */}
-      <BreadcrumbSchema locale={locale} pageName="Industry" pageUrl="/industry" />
+      <BreadcrumbSchema locale={locale} pageName={t(locale, 'nav.industry')} pageUrl="/industry" />
+
+      {locale !== 'en' && <div className="container mx-auto px-4 sm:px-6"><LocalInfoBlock locale={locale} /></div>}
     </div>
   )
 }

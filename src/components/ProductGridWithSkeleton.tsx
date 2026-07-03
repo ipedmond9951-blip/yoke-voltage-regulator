@@ -1,22 +1,8 @@
 'use client'
 
 import { type Locale } from '@/i18n'
+import { type Product } from '@/lib/products'
 import ProductCardClient from './ProductCardClient'
-
-interface Product {
-  slug: string
-  image: string
-  pricePerPiece: number
-  nameKey: string
-  specs: {
-    capacity: string
-    inputVoltage: string
-    outputVoltage: string
-    frequency: string
-  }
-  features: string[]
-  applications: string[]
-}
 
 interface ProductGridWithSkeletonProps {
   products: Product[]
