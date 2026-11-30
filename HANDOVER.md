@@ -19,7 +19,7 @@
 | 项 | 值 |
 |---|---|
 | 项目名 | `yoke-voltage-regulator` |
-| 本地路径 | `~/workspace/yoke-voltage-regulator/` |
+| 本地路径 | `~/Projects/kk-electric/`（2026-11-30 迁入独立项目目录；旧 `~/workspace/yoke-voltage-regulator` 废弃） |
 | GitHub | `https://github.com/ipedmond9951-blip/yoke-voltage-regulator` |
 | 线上域名 | `https://kk-electric.com` |
 | 部署平台 | Vercel |
@@ -60,8 +60,8 @@ yoke-voltage-regulator/
 ├── tsconfig / eslint / postcss
 │
 ├── .env.local                      ← NEXT_PUBLIC_GA_MEASUREMENT_ID, CRM_API_URL
-├── .env.tradebrain-ga4.json        ← GA4 凭据
 ├── .vercel/project.json            ← Vercel 项目绑定
+├── scripts/vercel_auth.py           ← 自包含 Vercel token 入口（项目 id/team 内置）
 │
 ├── src/
 │   ├── app/
@@ -303,7 +303,7 @@ en, zh, es, ar, fr, pt, ru, ja, de, hi
 ## 13. OpenCode 上手 5 步走
 
 1. **读完本文件 + `MEMORY.md` + `memory/2026-05-27.md`**（约 30 分钟）
-2. **`cd ~/workspace/yoke-voltage-regulator && git log --oneline -20`** 了解最近改动
+2. **`cd ~/Projects/kk-electric && git log --oneline -20`** 了解最近改动
 3. **`npm install && npm run build`** 确保本地能构建
 4. **`npm run dev`** 在本地启动，访问 `http://localhost:3000` 看网站
 5. **跑一次全套审计**：

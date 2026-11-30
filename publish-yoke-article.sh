@@ -7,12 +7,6 @@ cd "$(dirname "$0")"
 
 SLUG="${1:-}"
 ARTICLES_DIR="content/articles"
-WORKSPACE="$HOME/workspace/yoke-voltage-regulator"
-
-cd "$WORKSPACE"
-
-SLUG="${1:-}"
-ARTICLES_DIR="content/articles"
 
 if [ -n "$SLUG" ]; then
   if [ ! -f "$ARTICLES_DIR/${SLUG}.json" ]; then

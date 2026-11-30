@@ -20,7 +20,7 @@ Checks:
    - Skipped: steel-prices, product-upload, analytics (client components,
      Next.js 16 limit: metadata only in Server Components)
 
-Output: log to /Users/zhangming/workspace/yoke-voltage-regulator/logs/gsc-monitor.log
+Output: log to <project-root>/logs/gsc-monitor.log (path derived from __file__)
 Exit 0 = all OK, Exit 1 = at least one failure.
 """
 import re
@@ -38,7 +38,7 @@ TIMEOUT = 8
 MAX_BODY = 30_000  # 30KB is enough to find <meta name="google-site-verification"/>
 UA = "kk-electric-gsc-monitor/1.0 (mac mini; contact: ai@yoke-electric.com)"
 
-LOG_DIR = Path("/Users/zhangming/workspace/yoke-voltage-regulator/logs")
+LOG_DIR = Path(__file__).resolve().parent.parent / "logs"
 LOG_FILE = LOG_DIR / "gsc-monitor.log"
 ERROR_FILE = LOG_DIR / "gsc-monitor-error.log"
 

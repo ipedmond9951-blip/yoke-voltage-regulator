@@ -1,7 +1,7 @@
 # kk-electric.com / YOKE 接管与全链路 SEO 自动化
 
 ## 项目位置
-- **代码**：`/Users/zhangming/workspace/yoke-voltage-regulator/`
+- **代码**：`/Users/zhangming/Projects/kk-electric/`（2026-11-30 自 workspace 杂物区迁入独立项目目录；旧路径 `~/workspace/yoke-voltage-regulator` 已废弃）
 - **远端**：`github.com/ipedmond9951-blip/yoke-voltage-regulator.git`
 - **生产域名**：`https://kk-electric.com`（无 www）
 - **Vercel 项目**：`yoke-voltage-regulator`，scope `ipedmond9951-8331s-projects`
