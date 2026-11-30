@@ -30,6 +30,16 @@
 | 联系邮箱 | info@yoke-electric.com |
 | 目标市场 | 非洲（尼日利亚、加纳、肯尼亚等）+ 印度 + 拉美 + 全球英文区 |
 
+### 1.5 项目边界与隔离（2026-11-30 起）
+
+本项目**独立自包含**，目录 `~/Projects/kk-electric/`，不与 tradebrain-v2、tradego-fasteners 等其他业务仓库混放：
+
+- **代码与脚本**：所有活动脚本均从自身位置推导项目根（`__file__` / `dirname "$0"`），不写死绝对路径，也不 import / 读取其他仓库的源码或脚本。
+- **Vercel 凭证**：走 `scripts/vercel_auth.py`（+ CLI 入口 `scripts/vercel-token.py`），读取本机全局 Vercel CLI 登录态；项目 id / team 常量内置在 helper 内。仓库里不存明文 token，也不依赖其他仓库的 helper。
+- **邮件凭证**：对外联系邮箱 `info@yoke-electric.com` 转发到 `ipedmond9951@gmail.com`。历史排查时 IMAP 密码借用过 `tradebrain-v2/server/.env` 的 `SMTP_USER/SMTP_PASSWORD`；**本项目本地未复制该密码**，且无常驻邮件巡检脚本。以后若为本项目加邮件脚本，凭证写入本项目 `.env.local`，不要回头跨仓库读 tradebrain 的 env。
+- **历史归档**：`archive/tradego-legacy/` 是建站时留存的只读旧版本，**不是活动代码**——不要清理，也不要在新脚本里引用它。
+- **红线**：`tradebrain-v2`、`tradego-fasteners` 等其他仓库与本项目互不相干，禁止在本目录内改动其文件、也禁止把本项目脚本指向它们的路径。
+
 ---
 
 ## 2. 技术栈

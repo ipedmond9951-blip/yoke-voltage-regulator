@@ -27,7 +27,7 @@ else
   git commit -m "$MSG"
   echo "🚀 推送到GitHub..."
   git push origin main 2>/dev/null || git push origin master 2>/dev/null
-  echo "✅ 推送成功！Vercel将自动部署"
+  echo "✅ 推送成功！注意：本项目无 GitHub 集成，线上发布需另跑 vercel deploy --prod --yes"
 fi
 
 echo ""

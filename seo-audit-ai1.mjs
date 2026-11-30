@@ -1,6 +1,6 @@
 import { chromium } from 'playwright';
 
-const SITE = 'https://www.tradego-fasteners.com';
+const SITE = 'https://kk-electric.com';
 
 async function audit() {
   const browser = await chromium.launch({ headless: true });
