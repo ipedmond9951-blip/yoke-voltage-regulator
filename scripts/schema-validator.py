@@ -10,7 +10,7 @@ Schema 自动验证器 - kk-electric.com
   python3 scripts/schema-validator.py --category FAQ    # 按分类
 
 Cron 推荐：
-  0 3 * * 0 cd ~/workspace/yoke-voltage-regulator && python3 scripts/schema-validator.py >> logs/schema-weekly.log 2>&1
+  0 3 * * 0 cd ~/Projects/kk-electric && python3 scripts/schema-validator.py >> logs/schema-weekly.log 2>&1
 """
 import json, glob, re, sys, os
 from datetime import datetime
