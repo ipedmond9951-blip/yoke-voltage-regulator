@@ -214,9 +214,9 @@
     }
   ],
   "relatedProducts": [
-    "SVC-Series-Stabilizers",
-    "TSD-3Phase-Stabilizers",
-    "TND-Series-Stabilizers"
+    "svc-3000va",
+    "svc-30kva",
+    "tnd-svc-3000va"
   ],
   "relatedArticles": [
     {
@@ -244,7 +244,17 @@
       "title": "African AVR Market Analysis: Growth Opportunities"
     }
   ],
-  "cta": "Contact YOKE Central Africa engineering team at central-africa@yoke-electric.com for project-specific AVR sizing, on-site commissioning, and CEMAC customs support. Free technical review for projects ≥ 50 kVA.",
+  "cta": {
+    "text": {
+      "en": "Contact YOKE Central Africa engineering team at central-africa@yoke-electric.com for project-specific AVR sizing, on-site commissioning, and CEMAC customs support. Free technical review for projects ≥ 50 kVA.",
+      "zh": "联系 YOKE 中非工程团队，获取稳压器选型、现场调试与 CEMAC 清关支持；50 kVA 以上项目享免费技术评审。"
+    },
+    "buttonText": {
+      "en": "Contact Us",
+      "zh": "联系我们"
+    },
+    "link": "/contact"
+  },
   "author": {
     "name": "Anna Kim",
     "title": "Senior Technical Editor & Power Systems Analyst",

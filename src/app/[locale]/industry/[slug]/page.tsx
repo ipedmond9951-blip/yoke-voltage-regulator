@@ -1,5 +1,5 @@
 import { Metadata } from 'next'
-import { redirect } from 'next/navigation'
+import { redirect, notFound } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getAllArticles, getAllSlugs, getArticleBySlug, getArticlesByAuthorSlug, isArticleThinContent } from '@/lib/articles'
@@ -27,6 +27,9 @@ export async function generateStaticParams() {
     .filter(slug => !redirectSlugs.has(slug))
     .map(slug => ({ slug }))
 }
+
+// 未在 generateStaticParams 中声明的 slug 直接返回 404，不渲染软 404 页面
+export const dynamicParams = false
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale: localeParam, slug } = await params
@@ -133,14 +136,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
   const article = getArticleBySlug(slug)
 
   if (!article) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="text-center">
-          <h1 className="text-2xl font-bold mb-4">Article Not Found</h1>
-          <Link href={`/${locale}/industry`} className="text-primary-600 hover:underline">← Back to articles</Link>
-        </div>
-      </div>
-    )
+    notFound()
   }
 
   // Old article slug redirected to new URL

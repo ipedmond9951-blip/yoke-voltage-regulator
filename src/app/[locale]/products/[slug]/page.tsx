@@ -23,6 +23,9 @@ export async function generateStaticParams() {
   )
 }
 
+// 未在产品库中的 slug 直接 404，不渲染软 404
+export const dynamicParams = false
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale: localeParam, slug } = await params
   const locale = (localeParam as Locale) || 'en'

@@ -22,6 +22,8 @@ const sectionLabels: Record<string, { biography: string; expertise: string; cred
   hi: { biography: 'जीवनी', expertise: 'विशेषज्ञता के क्षेत्र', credentials: 'योग्यताएँ', awards: 'पुरस्कार एवं मान्यता', languages: 'भाषाएँ', otherMembers: 'YOKE टीम के अन्य सदस्य', backToAbout: 'के बारे में पृष्ठ पर वापस', home: 'होम', about: 'के बारे में' },
 }
 
+export const dynamicParams = false
+
 export async function generateStaticParams() {
   const params: { locale: string; slug: string }[] = []
   for (const locale of locales) {
