@@ -8,14 +8,18 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: '*',
         allow: '/',
         disallow: [
+          // API endpoints return JSON, no SEO value; blocks crawl waste.
           '/api/',
-          '/_next/',
-          // Internal tool pages — not public content, no SEO value
-          // (2026-06-06 audit: these are 'use client' pages without
-          // generateMetadata, so they fall back to the homepage canonical
-          // and would dilute the homepage's search ranking if indexed.)
-          '/product-upload',
-          '/analytics',
+          // NOTE (2026-12-07): `/_next/` used to be disallowed here. That also
+          // blocked /_next/image?url=... (the image optimizer) and every JS/CSS
+          // chunk Googlebot needs to render the page, which surfaced in GSC as
+          // "Blocked by robots.txt". Static assets must stay crawlable.
+          //
+          // NOTE (2026-12-07): internal tool pages (/analytics, /product-upload)
+          // used to be disallowed here. A robots-blocked page can still be
+          // indexed URL-only, and GSC reports it as "Blocked by robots.txt".
+          // They now rely on `noindex` from their own layout.tsx instead —
+          // the correct way to keep a page out of the index.
         ],
       },
       {
