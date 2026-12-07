@@ -106,8 +106,12 @@ def check_sitemap(lang: str) -> list[str]:
         issues.append(f"sitemap/{lang}: HTTP {status}")
         return issues
     n_locs = body.count("<loc>")
-    if n_locs < 300:
-        issues.append(f"sitemap/{lang}: only {n_locs} URLs (expected ~314)")
+    # 2026-12-07：sitemap 只提交「自 canonical」的 URL。英文站 322 条；其余语言
+    # 目前正文仍是模板化瘦内容（canonical 指向英文版），sitemap 里只保留静态页，
+    # 数量 = 8~11 条，属预期。翻译补齐后该语言的文章会自动回到这里。
+    min_locs = 300 if lang == "en" else 8
+    if n_locs < min_locs:
+        issues.append(f"sitemap/{lang}: only {n_locs} URLs (expected >= {min_locs})")
     if NO_WWW_RE.search(body):
         m = NO_WWW_RE.search(body)
         issues.append(f"sitemap/{lang}: contains www.kk-electric prefix near: ...{body[max(0, m.start()-20):m.end()+40]}...")
