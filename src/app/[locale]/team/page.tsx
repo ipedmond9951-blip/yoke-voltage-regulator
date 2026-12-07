@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import { locales, type Locale, t, getMessages } from '@/i18n'
 import { authors } from '@/lib/authors'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
+import { STATIC_INDEXABLE_LOCALES, languageAlternates } from '@/lib/locale-index'
 import LocalInfoBlock from '@/components/LocalInfoBlock'
 import Link from 'next/link'
 
@@ -22,10 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t(loc, 'team.metaDescription'),
     alternates: {
       canonical: isThin ? `${siteUrl}/en/team` : `${siteUrl}/${loc}/team`,
-      languages: Object.fromEntries([
-        ['x-default', `${siteUrl}/en/team`],
-        ...locales.map(l => [l, `${siteUrl}/${l}/team`]),
-      ]),
+      languages: languageAlternates(STATIC_INDEXABLE_LOCALES, (l) => `${siteUrl}/${l}/team`),
     },
   }
 }

@@ -4,13 +4,14 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { getAllArticles, getAllSlugs, getArticleBySlug, getArticlesByAuthorSlug, isArticleThinContent } from '@/lib/articles'
 import { getAuthor } from '@/lib/authors'
-import { type Locale, t, locales } from '@/i18n'
+import { type Locale, t } from '@/i18n'
 import type { ArticleSection } from '@/lib/articles'
 import ShareButtons from '@/components/ShareButtons'
 import LocalInfoBlock from '@/components/LocalInfoBlock'
 import ArticleSchema from '@/components/ArticleSchema'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
 import HowToSchema from '@/components/HowToSchema'
+import { articleIndexableLocales, languageAlternates } from '@/lib/locale-index'
 
 const SITE_URL = 'https://kk-electric.com'
 
@@ -68,10 +69,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     },
     alternates: {
       canonical: isThin ? `${SITE_URL}/en/industry/${slug}` : `${SITE_URL}/${locale}/industry/${slug}`,
-      languages: Object.fromEntries([
-        ['x-default', `${SITE_URL}/en/industry/${slug}`],
-        ...locales.map(l => [l, `${SITE_URL}/${l}/industry/${slug}`])
-      ]),
+      // 只声明自 canonical 的语言，避免与 canonical 自相矛盾（GSC 备用网页/已抓取未索引）
+      languages: languageAlternates(articleIndexableLocales(slug), (l) => `${SITE_URL}/${l}/industry/${slug}`),
     },
     twitter: {
       card: 'summary_large_image',

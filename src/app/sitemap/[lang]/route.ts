@@ -2,6 +2,11 @@ import { NextRequest, NextResponse } from 'next/server'
 import { locales } from '@/i18n'
 import { getAllSlugs, getArticleBySlug } from '@/lib/articles'
 import { getAuthorSlugs } from '@/lib/authors'
+import {
+  articleIndexableLocales,
+  STATIC_INDEXABLE_LOCALES,
+  languageAlternates,
+} from '@/lib/locale-index'
 
 const baseUrl = 'https://kk-electric.com'
 
@@ -66,12 +71,12 @@ ${altLinks}${imageSection}
   const articleSlugs = getAllSlugs()
   for (const slug of articleSlugs) {
     const article = getArticleBySlug(slug) as any
+    // 只有「自 canonical」的语言才进 sitemap；瘦内容语言的页面 canonical 指向英文版，
+    // 再提交给 Google 只会制造「备用网页」和抓取浪费（2026-12-07 GSC 复核）。
+    const indexable = articleIndexableLocales(slug)
+    if (!indexable.includes(locale)) continue
     const url = `${baseUrl}/${locale}/industry/${slug}`
-    const langMap: Record<string, string> = {}
-    for (const l of locales) {
-      langMap[l] = `${baseUrl}/${l}/industry/${slug}`
-    }
-    langMap['x-default'] = `${baseUrl}/en/industry/${slug}`
+    const langMap = languageAlternates(indexable, (l) => `${baseUrl}/${l}/industry/${slug}`)
     const altLinks = Object.entries(langMap)
       .map(([lang, href]) => `    <xhtml:link rel="alternate" hreflang="${lang}" href="${href}"/>`)
       .join('\n')
@@ -86,12 +91,9 @@ ${imageBlock}
   }
   const authorSlugs = getAuthorSlugs()
   for (const authorSlug of authorSlugs) {
+    if (!STATIC_INDEXABLE_LOCALES.includes(locale)) continue
     const url = `${baseUrl}/${locale}/team/${authorSlug}`
-    const langMap: Record<string, string> = {}
-    for (const l of locales) {
-      langMap[l] = `${baseUrl}/${l}/team/${authorSlug}`
-    }
-    langMap['x-default'] = `${baseUrl}/en/team/${authorSlug}`
+    const langMap = languageAlternates(STATIC_INDEXABLE_LOCALES, (l) => `${baseUrl}/${l}/team/${authorSlug}`)
     const altLinks = Object.entries(langMap)
       .map(([lang, href]) => `    <xhtml:link rel="alternate" hreflang="${lang}" href="${href}"/>`)
       .join('\n')

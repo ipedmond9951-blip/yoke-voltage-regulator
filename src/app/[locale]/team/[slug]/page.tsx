@@ -3,6 +3,7 @@ import { locales, type Locale, t } from '@/i18n'
 import { authors, getAuthor, getAuthorSlugs } from '@/lib/authors'
 import PersonSchema from '@/components/PersonSchema'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
+import { STATIC_INDEXABLE_LOCALES, languageAlternates } from '@/lib/locale-index'
 import LocalInfoBlock from '@/components/LocalInfoBlock'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -55,10 +56,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: descriptions[loc] || descriptions.en,
     alternates: {
       canonical: isThin ? `${siteUrl}/en/team/${slug}` : `${siteUrl}/${loc}/team/${slug}`,
-      languages: Object.fromEntries([
-        ['x-default', `${siteUrl}/en/team/${slug}`],
-        ...locales.map(l => [l, `${siteUrl}/${l}/team/${slug}`]),
-      ]),
+      languages: languageAlternates(STATIC_INDEXABLE_LOCALES, (l) => `${siteUrl}/${l}/team/${slug}`),
     },
   }
 }
