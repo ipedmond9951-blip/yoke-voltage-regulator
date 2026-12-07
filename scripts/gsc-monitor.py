@@ -145,8 +145,12 @@ def check_robots() -> list[str]:
             issues.append(f"robots.txt: missing allow rule for {bot}")
     if "Disallow: /api/" not in body:
         issues.append("robots.txt: missing Disallow: /api/")
-    if "Disallow: /_next/" not in body:
-        issues.append("robots.txt: missing Disallow: /_next/")
+    # 2026-12-07: /_next/ and the internal tool pages must NOT be disallowed.
+    # Blocking /_next/ also blocks JS/CSS chunks and /_next/image, which Google
+    # reported as "Blocked by robots.txt" (GSC, 2026-12-06).
+    for bad_rule in ["Disallow: /_next/", "Disallow: /analytics", "Disallow: /product-upload"]:
+        if bad_rule in body:
+            issues.append(f"robots.txt: must not contain '{bad_rule}' (GSC blocked-by-robots)")
     n_sitemap = body.count("Sitemap:")
     if n_sitemap < 10:
         issues.append(f"robots.txt: only {n_sitemap} Sitemap: lines (expected ≥ 10)")
@@ -241,6 +245,15 @@ def main() -> int:
     all_issues.extend(issues)
     if not issues:
         log("  ✓ robots.txt")
+
+    # Internal tool pages: reachable (200) but must carry noindex, not a
+    # robots.txt block (2026-12-07 GSC "Blocked by robots.txt" fix).
+    for path in ["analytics", "product-upload"]:
+        status, body = fetch_get(f"{BASE}/en/{path}", max_bytes=MAX_BODY)
+        if status != 200:
+            all_issues.append(f"/en/{path}: HTTP {status} (expected 200)")
+        elif 'content="noindex' not in body:
+            all_issues.append(f"/en/{path}: missing noindex meta")
 
     log("[4/6] Checking google39f58fe255970694.html...")
     issues = check_html_file()
