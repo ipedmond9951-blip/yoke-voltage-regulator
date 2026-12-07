@@ -37,6 +37,18 @@ Gmail 收到 GSC 告警（2026-12-06 18:32 PST / 12-07 10:32 北京时间）：
 - `/_next/image?url=%2Fimages%2Favr-logistics.jpg&w=640&q=75` 现返回 200 image/jpeg（改动前被 robots 挡）。
 - `scripts/gsc-monitor.py` 全绿（6 类检查）。
 
+## GSC 验证（已代点，2026-12-07）
+登录 GSC 后台（Chrome-Debug 配置 CDP 18800）核实：
+- 「网页索引编制」共 1900 未编入索引 / 1360 已编入索引；7 个原因。
+- **已被 robots.txt 屏蔽 = 1 页**，唯一示例 URL：
+  `https://kk-electric.com/_next/static/chunks/0tfc.fsrysf72.js?dpl=dpl_7Zf7oD4FYzRWbyp4oy1vnVwe9QVV`
+  （首次检测 2026/12/4，最后抓取 12/5）→ 精确坐实「Disallow: /_next/ 挡住了 JS 分块」这一病根。
+- 「由于遇到其他 4xx 问题而被屏蔽了」已为 **0**（11-29 那轮修复确认生效）；「已发现 - 尚未编入索引」317 已通过。
+- 已点该原因的「验证修正情况」，状态变为 **验证已开始，开始日期 2026/12/6（GSC 太平洋日期）**，受影响网页数 1。
+- 证据截图：`logs/gsc-robots-validation-20261207.png`、`logs/gsc-index-report-20261207.png`（logs/ 不入库）。
+- 复访路径：`https://search.google.com/search-console/index?resource_id=https%3A%2F%2Fkk-electric.com%2F` → 「已被 robots.txt 屏蔽」行。
+
 ## 遗留
-- GSC 后台「已被 robots.txt 屏蔽」的历史计数需要 Google 重抓后自愈（通常 1–2 周）；后台「请求重新验证」按钮未代点。
-- `/api/` 保持 Disallow 是有意的；若日后 GSC 仍报该原因，需登录 GSC 看具体 URL 清单再判断。
+- 验证结果需等 Google 重抓（通常几天到 2 周）；GSC 会发「已成功修正/尚未修正」邮件，收到后按邮件结论跟进。
+- 报告里 `备用网页（有适当的规范标记）348`、`已抓取-尚未编入索引 1201`、`404 9` 仍存在，属内容/规范化层面的老问题，未在本轮处理；需要时单独立项。
+- `/api/` 保持 Disallow 是有意的；若日后 GSC 仍报该原因，先看示例 URL 再判断。
