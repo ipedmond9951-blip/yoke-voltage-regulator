@@ -1,0 +1,35 @@
+{
+  "articles": [
+    {
+      "id": "understanding-avr-specifications",
+      "title": "Understanding AVR Specifications",
+      "slug": "understanding-avr-specifications",
+      "content": {
+        "en": "Automatic Voltage Regulators (AVRs) are essential devices for maintaining stable voltage levels in electrical systems. Understanding the specifications of an AVR is crucial for proper selection and installation. This comprehensive guide covers all aspects of AVR specifications including input voltage range, output voltage stability, response time, efficiency, and protection features.",
+        "zh": "自动稳压器（AVR）是维持电气系统电压稳定的关键设备。了解AVR的技术规范对于正确选择和安装至关重要。本综合指南涵盖了AVR规范的所有方面，包括输入电压范围、输出电压稳定性、响应时间、效率和保护功能。",
+        "es": "Los Reguladores de Voltaje Automáticos (AVR) son dispositivos esenciales para mantener niveles de voltaje estables en sistemas eléctricos. Comprender las especificaciones de un AVR es crucial para una correcta selección e instalación. Esta guía integral cubre todos los aspectos de las especificaciones del AVR, incluyendo el rango de voltaje de entrada, estabilidad de voltaje de salida, tiempo de respuesta, eficiencia y características de protección.",
+        "ar": "مستثبتات الجهد الآلية (AVR) هي أجهزة أساسية للحفاظ على مستويات الجهد المستقرة في الأنظمة الكهربائية. فهم مواصفات AVR أمر حاسم للاختيار والتثبيت الصحيح. يغطي هذا الدليل الشامل جميع جوانب مواصفات AVR بما في ذلك نطاق جهد الإدخال واستقرار جهد المخرجات وزمن الاستجابة والكفاءة والميزات الحماوية.",
+        "fr": "Les Régulateurs de Tension Automatiques (AVR) sont des dispositifs essentiels pour maintenir des niveaux de tension stables dans les systèmes électriques. Comprendre les spécifications d'un AVR est crucial pour une sélection et une installation correctes. Ce guide complet couvre tous les aspects des spécifications de l'AVR, y compris la plage de tension d'entrée, la stabilité de tension de sortie, le temps de réponse, l'efficacité et les fonctionnalités de protection.",
+        "pt": "Os Reguladores de Tensão Automáticos (AVR) são dispositivos essenciais para manter níveis de tensão estáveis em sistemas elétricos. Entender as especificações de um AVR é crucial para uma seleção e instalação corretas. Este guia abrangente cobre todos os aspectos das especificações do AVR, incluindo faixa de tensão de entrada, estabilidade de tensão de saída, tempo de resposta, eficiência e recursos de proteção.",
+        "ru": "Автоматические регуляторы напряжения (АРН) являются незаменимыми устройствами для поддержания стабильных уровней напряжения в электрических системах. Понимание спецификаций АРН имеет решающее значение для правильного выбора и установки. Это подробное руководство охватывает все аспекты спецификаций АРН, включая диапазон входного напряжения, стабильность выходного напряжения, время отклика, эффективность и функции защиты.",
+        "ja": "自動電圧調整器（AVR）は、電気系統の電圧レベルを安定させるために不可欠な装置です。AVRの仕様を理解することは、適切な選択と設置に不可欠です。この包括的なガイドでは、入力電圧範囲、出力電圧安定性、応答時間、効率、保護機能を含むAVR仕様のすべての側面をカバーしています。",
+        "de": "Automatische Spannungsregler (AVR) sind unverzichtbare Geräte für die Aufrechterhaltung stabiler Spannungsniveaus in elektrischen Systemen. Das Verständnis der AVR-Spezifikationen ist für eine korrekte Auswahl und Installation entscheidend. Diese umfassende Anleitung deckt alle Aspekte der AVR-Spezifikationen ab, einschließlich Eingangsspannungsbereich, Ausgangsspannungsstabilität, Ansprechzeit, Effizienz und Schutzfunktionen.",
+        "hi": "स्वचालित वोल्टेज रेगुलेटर (AVR) विद्युत प्रणालियों में वोल्टेज स्तर को स्थिर रखने के लिए आवश्यक उपकरण हैं। AVR की विनिर्देशों को समझना सही चयन और स्थापना के लिए महत्वपूर्ण है। यह व्यापक गाइड AVR विनिर्देशों के सभी पहलुओं को कवर करता है, जिसमें इनपुट वोल्टेज रेंज, आउटपुट वोल्टेज स्थिरता, प्रतिक्रिया समय, दक्षता और सुरक्षा विशेषताएं शामिल हैं।"
+      },
+      "english_content_percentage": {
+        "en": 100,
+        "zh": 20,
+        "es": 20,
+        "ar": 20,
+        "fr": 20,
+        "pt": 20,
+        "ru": 20,
+        "ja": 20,
+        "de": 20,
+        "hi": 20
+      },
+      "tags": ["avr", "specifications", "technical"],
+      "category": "technical"
+    }
+  ]
+}
