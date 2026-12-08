@@ -369,14 +369,14 @@
     "buttonText": {
       "en": "Get West Africa Quote",
       "zh": "获取西非报价",
-      "es": "Obtener Cotización de África Occidental",
-      "fr": "Obtenir un Devis pour l'Afrique de l'Ouest",
-      "ar": "احصل على عرض أسعار غرب أفريقيا",
-      "pt": "Obter Cotação da África Ocidental",
-      "ru": "Получить предложение для Западной Африки",
-      "ja": "西アフリカの見積もりを取得",
-      "de": "Westafrika-Angebot erhalten",
-      "hi": "पश्चिम अफ्रीका उद्धरण प्राप्त करें"
+      "es": "Obtener Cotización",
+      "fr": "Obtenir un Devis",
+      "ar": "احصل على عرض سعر",
+      "pt": "Obter Cotação",
+      "ru": "Получить Котировку",
+      "ja": "見積もりを依頼",
+      "de": "Angebot Erhalten",
+      "hi": "कोटेशन प्राप्त करें"
     },
     "link": "/contact"
   },

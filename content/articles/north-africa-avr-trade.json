@@ -369,14 +369,14 @@
     "buttonText": {
       "en": "Get North Africa Quote",
       "zh": "获取北非报价",
-      "es": "Obtener Cotización de África del Norte",
-      "fr": "Obtenir un Devis pour l'Afrique du Nord",
-      "ar": "احصل على عرض أسعار شمال أفريقيا",
-      "pt": "Obter Cotação da África do Norte",
-      "ru": "Получить предложение для Северной Африки",
-      "ja": "北アフリカの見積もりを取得",
-      "de": "Nordafrika-Angebot erhalten",
-      "hi": "उत्तरी अफ्रीका उद्धरण प्राप्त करें"
+      "es": "Obtener Cotización",
+      "fr": "Obtenir un Devis",
+      "ar": "احصل على عرض سعر",
+      "pt": "Obter Cotação",
+      "ru": "Получить Котировку",
+      "ja": "見積もりを依頼",
+      "de": "Angebot Erhalten",
+      "hi": "कोटेशन प्राप्त करें"
     },
     "link": "/contact"
   },

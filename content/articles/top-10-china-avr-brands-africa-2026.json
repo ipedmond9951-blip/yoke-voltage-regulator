@@ -382,26 +382,26 @@
     "text": {
       "en": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation.",
       "zh": "需要针对非洲应用的中国 AVR 品牌选择专家指导？YOKE 非洲技术团队为所有非洲国家的容量尺寸、电压标准和认证要求提供免费咨询。今天联系我们获取个性化采购建议。",
-      "es": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation.",
-      "ar": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation.",
-      "fr": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation.",
-      "pt": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation.",
-      "ru": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation.",
-      "ja": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation.",
-      "de": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation.",
-      "hi": "Need expert guidance on Chinese AVR brand selection for your African application? YOKE's Africa technical team provides free consultation on capacity sizing, voltage standards, and certification requirements for all African countries. Contact us today for a personalized procurement recommendation."
+      "es": "¿Necesita orientación experta para elegir una marca china de reguladores AVR para su aplicación en África? El equipo técnico de YOKE África ofrece consulta gratuita sobre dimensionamiento de capacidad, estándares de tensión y requisitos de certificación de todos los países africanos. Contáctenos hoy para recibir una recomendación de compra personalizada.",
+      "ar": "هل تحتاج إلى إرشاد متخصص لاختيار علامة تجارية صينية لمنظمات الجهد (AVR) لتطبيقك في أفريقيا؟ يقدّم فريق YOKE الفني في أفريقيا استشارة مجانية حول تحديد السعة ومعايير الجهد ومتطلبات الشهادات لجميع الدول الأفريقية. تواصل معنا اليوم للحصول على توصية شراء مخصصة.",
+      "fr": "Besoin de conseils experts pour choisir une marque chinoise d'AVR pour votre application en Afrique ? L'équipe technique de YOKE Afrique propose une consultation gratuite sur le dimensionnement de la puissance, les normes de tension et les exigences de certification pour tous les pays d'Afrique. Contactez-nous dès aujourd'hui pour une recommandation d'achat personnalisée.",
+      "pt": "Precisa de orientação especializada para escolher uma marca chinesa de AVR para a sua aplicação em África? A equipe técnica da YOKE África oferece consultoria gratuita sobre dimensionamento de capacidade, padrões de tensão e requisitos de certificação de todos os países africanos. Fale conosco hoje para receber uma recomendação de compra personalizada.",
+      "ru": "Нужна экспертная помощь в выборе китайского бренда стабилизаторов напряжения (AVR) для вашего объекта в Африке? Техническая команда YOKE в Африке предоставляет бесплатную консультацию по подбору мощности, стандартам напряжения и сертификационным требованиям для всех стран Африки. Свяжитесь с нами сегодня, чтобы получить персональную рекомендацию по закупке.",
+      "ja": "アフリカでの設置に適した中国製AVR（電圧安定器）の選定でお困りですか？YOKEアフリカ技術チームは、アフリカのすべての国を対象に容量の選定、電圧規格、認証要件について無料でご相談を承っています。最適な調達のご提案をお受けいただくため、今すぐお問い合わせください。",
+      "de": "Sie brauchen fachkundige Unterstützung bei der Wahl einer chinesischen AVR-Marke für Ihren Einsatz in Afrika? Das technische YOKE-Team für Afrika bietet eine kostenlose Beratung zur Auslegung, zu Spannungsstandards und zu Zertifizierungsanforderungen für alle afrikanischen Länder. Kontaktieren Sie uns noch heute für eine persönliche Einkaufsempfehlung.",
+      "hi": "अफ़्रीका में आपके उपयोग के लिए चीनी AVR ब्रांड चुनने में विशेष मार्गदर्शन चाहिए? YOKE की अफ़्रीकी तकनीकी टीम सभी अफ़्रीकी देशों के लिए क्षमता चयन, वोल्टेज मानकों और प्रमाणन आवश्यकताओं पर मुफ़्त परामर्श देती है। व्यक्तिगत खरीद सिफ़ारिश पाने के लिए आज ही हमसे संपर्क करें।"
     },
     "buttonText": {
       "en": "Get Free Consultation",
       "zh": "免费咨询",
-      "es": "Get Free Consultation",
-      "ar": "Get Free Consultation",
-      "fr": "Get Free Consultation",
-      "pt": "Get Free Consultation",
-      "ru": "Get Free Consultation",
-      "ja": "Get Free Consultation",
-      "de": "Get Free Consultation",
-      "hi": "Get Free Consultation"
+      "es": "Consulta gratuita",
+      "ar": "استشارة مجانية",
+      "fr": "Consultation gratuite",
+      "pt": "Consulta gratuita",
+      "ru": "Бесплатная консультация",
+      "ja": "無料でご相談",
+      "de": "Kostenlose Beratung",
+      "hi": "मुफ़्त परामर्श"
     },
     "link": "/contact"
   },
