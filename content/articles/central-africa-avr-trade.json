@@ -247,11 +247,27 @@
   "cta": {
     "text": {
       "en": "Contact YOKE Central Africa engineering team at central-africa@yoke-electric.com for project-specific AVR sizing, on-site commissioning, and CEMAC customs support. Free technical review for projects ≥ 50 kVA.",
-      "zh": "联系 YOKE 中非工程团队，获取稳压器选型、现场调试与 CEMAC 清关支持；50 kVA 以上项目享免费技术评审。"
+      "zh": "联系 YOKE 中非工程团队，获取稳压器选型、现场调试与 CEMAC 清关支持；50 kVA 以上项目享免费技术评审。",
+      "es": "Póngase en contacto con el equipo de ingeniería de YOKE África Central en central-africa@yoke-electric.com para el dimensionamiento de AVR por proyecto, la puesta en marcha in situ y el apoyo aduanero CEMAC. Revisión técnica gratuita para proyectos de ≥ 50 kVA.",
+      "fr": "Contactez l'équipe d'ingénierie YOKE Afrique centrale à central-africa@yoke-electric.com pour le dimensionnement AVR adapté au projet, la mise en service sur site et l'assistance douanière CEMAC. Revue technique gratuite pour les projets ≥ 50 kVA.",
+      "ar": "تواصل مع فريق الهندسة لدى YOKE في وسط أفريقيا على central-africa@yoke-electric.com لتحديد مقاس AVR الخاص بكل مشروع، والتشغيل في الموقع، ودعم الجمارك وفق CEMAC. مراجعة فنية مجانية للمشاريع التي تبلغ 50 kVA فأكثر.",
+      "pt": "Entre em contato com a equipe de engenharia da YOKE África Central em central-africa@yoke-electric.com para dimensionamento de AVR por projeto, comissionamento no local e apoio aduaneiro CEMAC. Revisão técnica gratuita para projetos ≥ 50 kVA.",
+      "ru": "Свяжитесь с инженерной командой YOKE по Центральной Африке по адресу central-africa@yoke-electric.com для подбора мощности AVR под проект, пусконаладки на месте и таможенной поддержки CEMAC. Бесплатный технический обзор для проектов ≥ 50 kVA.",
+      "ja": "AVRのプロジェクト別サイジング、現地での試運転、CEMAC通関支援については、YOKE中央アフリカ技術チームまで central-africa@yoke-electric.com にお問い合わせください。50kVA以上のプロジェクトは技術レビューが無料です。",
+      "de": "Kontaktieren Sie das YOKE-Ingenieurteam für Zentralafrika unter central-africa@yoke-electric.com für projektspezifische AVR-Auslegung, Inbetriebnahme vor Ort und CEMAC-Zollunterstützung. Kostenlose technische Prüfung für Projekte ≥ 50 kVA.",
+      "hi": "प्रोजेक्ट-वार AVR साइज़िंग, ऑन-साइट कमीशनिंग और CEMAC कस्टम सहायता के लिए YOKE मध्य अफ़्रीका इंजीनियरिंग टीम से central-africa@yoke-electric.com पर संपर्क करें। ≥ 50 kVA परियोजनाओं के लिए मुफ़्त तकनीकी समीक्षा।"
     },
     "buttonText": {
       "en": "Contact Us",
-      "zh": "联系我们"
+      "zh": "联系我们",
+      "es": "Contáctanos",
+      "fr": "Contactez-nous",
+      "ar": "اتصل بنا",
+      "pt": "Fale conosco",
+      "ru": "Связаться с нами",
+      "ja": "お問い合わせ",
+      "de": "Kontakt aufnehmen",
+      "hi": "संपर्क करें"
     },
     "link": "/contact"
   },

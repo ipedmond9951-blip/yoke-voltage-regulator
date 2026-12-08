@@ -341,11 +341,27 @@
   "cta": {
     "text": {
       "en": "Looking for reliable voltage protection? YOKE AVR delivers consistent performance at an affordable price. Contact us today for a free consultation.",
-      "zh": "寻找可靠的电压保护？YOKE稳压器以实惠的价格提供一致的性能。今天联系我们免费咨询。"
+      "zh": "寻找可靠的电压保护？YOKE稳压器以实惠的价格提供一致的性能。今天联系我们免费咨询。",
+      "es": "¿Busca una protección de voltaje fiable? El AVR de YOKE ofrece un rendimiento constante a un precio asequible. Contáctenos hoy para una consulta gratuita.",
+      "fr": "Vous cherchez une protection de tension fiable ? L'AVR YOKE offre des performances constantes à un prix abordable. Contactez-nous aujourd'hui pour une consultation gratuite.",
+      "ar": "هل تبحث عن حماية موثوقة من تقلبات الجهد؟ يوفر منظم الجهد AVR من YOKE أداءً ثابتًا بسعر مناسب. تواصل معنا اليوم للحصول على استشارة مجانية.",
+      "pt": "Procura uma proteção de tensão confiável? O AVR da YOKE oferece desempenho consistente a um preço acessível. Fale conosco hoje para uma consulta gratuita.",
+      "ru": "Ищете надёжную защиту от перепадов напряжения? YOKE AVR обеспечивает стабильную работу по доступной цене. Свяжитесь с нами сегодня для бесплатной консультации.",
+      "ja": "信頼できる電圧保護をお探しですか？YOKEのAVRは手頃な価格で安定した性能を発揮します。今すぐお問い合わせいただき、無料でご相談いただけます。",
+      "de": "Sie suchen zuverlässigen Überspannungsschutz? Der YOKE AVR liefert konstante Leistung zu einem erschwinglichen Preis. Kontaktieren Sie uns noch heute für eine kostenlose Beratung.",
+      "hi": "क्या आप विश्वसनीय वोल्टेज सुरक्षा ढूंढ रहे हैं? YOKE AVR उचित कीमत पर लगातार प्रदर्शन देता है। मुफ़्त परामर्श के लिए आज ही हमसे संपर्क करें।"
     },
     "buttonText": {
       "en": "View Products",
-      "zh": "查看产品"
+      "zh": "查看产品",
+      "es": "Ver productos",
+      "fr": "Voir les produits",
+      "ar": "عرض المنتجات",
+      "pt": "Ver produtos",
+      "ru": "Смотреть товары",
+      "ja": "製品を見る",
+      "de": "Produkte ansehen",
+      "hi": "उत्पाद देखें"
     },
     "link": "/products"
   },
