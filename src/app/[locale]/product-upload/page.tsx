@@ -1,11 +1,13 @@
 'use client'
 
 import { useState } from 'react'
+import { useParams } from 'next/navigation'
 import { type Locale, t } from '@/i18n'
 
-export default function ProductUploadPage({ params }: { params: Promise<{ locale: string }> }) {
-  const [localeParam] = useState('en')
-  const locale = (localeParam as Locale) || 'en'
+export default function ProductUploadPage() {
+  const routeParams = useParams<{ locale?: string | string[] }>()
+  const rawLocale = Array.isArray(routeParams?.locale) ? routeParams?.locale[0] : routeParams?.locale
+  const locale = (rawLocale as Locale) || 'en'
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)
   const [previewUrl, setPreviewUrl] = useState<string | null>(null)

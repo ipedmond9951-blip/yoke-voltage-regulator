@@ -9,7 +9,13 @@ export default function AIChatWidget({ locale = 'en' }: AIChatWidgetProps) {
   const [loading, setLoading] = useState(false)
   const chatRef = useRef<HTMLDivElement>(null)
   useEffect(() => { if (chatRef.current) chatRef.current.scrollTop = chatRef.current.scrollHeight }, [messages])
-  useEffect(() => { if (isOpen && messages.length === 0) setMessages([{ role: 'assistant', content: t(locale, 'chat.greeting') }]) }, [isOpen, locale])
+  const toggleChat = () => {
+    const next = !isOpen
+    if (next && messages.length === 0) {
+      setMessages([{ role: 'assistant', content: t(locale, 'chat.greeting') }])
+    }
+    setIsOpen(next)
+  }
   const sendMessage = async () => {
     if (!input.trim() || loading) return
     const userMsg = input.trim()
@@ -25,7 +31,7 @@ export default function AIChatWidget({ locale = 'en' }: AIChatWidgetProps) {
   }
   return (
     <>
-      <button onClick={() => setIsOpen(!isOpen)} className="fixed bottom-6 right-6 w-14 h-14 bg-primary-600 text-white rounded-full shadow-lg hover:bg-primary-700 transition-all z-50 hidden lg:flex items-center justify-center" aria-label={t(locale, 'chat.openChat')}>{isOpen ? '✕' : '💬'}</button>
+      <button onClick={toggleChat} className="fixed bottom-6 right-6 w-14 h-14 bg-primary-600 text-white rounded-full shadow-lg hover:bg-primary-700 transition-all z-50 hidden lg:flex items-center justify-center" aria-label={t(locale, 'chat.openChat')}>{isOpen ? '✕' : '💬'}</button>
       {isOpen && (
         <div className="fixed bottom-24 right-6 w-80 bg-white rounded-xl shadow-2xl z-50 flex flex-col border border-gray-200" style={{ maxHeight: '70vh' }}>
           <div className="bg-primary-600 text-white p-4 rounded-t-xl">

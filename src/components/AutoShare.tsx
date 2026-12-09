@@ -34,7 +34,7 @@ export default function AutoShare({ title, url, locale }: AutoShareProps) {
     
     // Store for later use or manual sharing
     if (typeof window !== 'undefined') {
-      (window as any).yokeShareUrl = linkedInUrl
+      (window as unknown as { yokeShareUrl?: string }).yokeShareUrl = linkedInUrl
     }
   }, [title, url, locale])
 

@@ -32,6 +32,12 @@ export interface Article {
     buttonText: Record<string, string>
     link: string
   }
+  // Optional E-E-A-T / routing fields present on a subset of articles
+  authorSlug?: string
+  author?: string | { name?: string }
+  redirectTo?: string
+  schema?: string
+  updatedDate?: string
 }
 
 const articlesDir = path.join(process.cwd(), 'content', 'articles')
@@ -76,6 +82,6 @@ export function isArticleThinContent(article: Article, locale: string): boolean 
 export function getArticlesByAuthorSlug(authorSlug: string, excludeSlug?: string, limit: number = 4): Article[] {
   const all = getAllArticles()
   return all
-    .filter((a: any) => a.authorSlug === authorSlug && a.slug !== excludeSlug)
+    .filter(a => a.authorSlug === authorSlug && a.slug !== excludeSlug)
     .slice(0, limit)
 }

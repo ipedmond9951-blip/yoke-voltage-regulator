@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { locales } from '@/i18n'
-import { getAllSlugs, getArticleBySlug } from '@/lib/articles'
+import { getAllSlugs } from '@/lib/articles'
 import { getAuthorSlugs } from '@/lib/authors'
 import {
   articleIndexableLocales,
@@ -70,7 +70,6 @@ ${altLinks}${imageSection}
   }
   const articleSlugs = getAllSlugs()
   for (const slug of articleSlugs) {
-    const article = getArticleBySlug(slug) as any
     // 只有「自 canonical」的语言才进 sitemap；瘦内容语言的页面 canonical 指向英文版，
     // 再提交给 Google 只会制造「备用网页」和抓取浪费（2026-12-07 GSC 复核）。
     const indexable = articleIndexableLocales(slug)
@@ -117,7 +116,7 @@ export async function GET(
   { params }: { params: Promise<{ lang: string }> }
 ) {
   const { lang } = await params
-  if (!locales.includes(lang as any)) {
+  if (!(locales as readonly string[]).includes(lang)) {
     return new NextResponse('Invalid locale', { status: 404 })
   }
   const xml = buildSitemapXml(lang)

@@ -19,7 +19,7 @@ function getClientId(): string {
   return clientId
 }
 
-function sendGA4Event(eventName: string, params: Record<string, any> = {}) {
+function sendGA4Event(eventName: string, params: Record<string, unknown> = {}) {
   if (!GA_MEASUREMENT_ID || typeof window === 'undefined') return
   
   const clientId = getClientId()
@@ -62,7 +62,7 @@ function trackPageView(path: string) {
 }
 
 // Track custom events
-export function trackGA4Event(eventName: string, params: Record<string, any> = {}) {
+export function trackGA4Event(eventName: string, params: Record<string, unknown> = {}) {
   sendGA4Event(eventName, params)
 }
 
@@ -97,7 +97,7 @@ export default function Analytics() {
 // Global type declaration for components that reference window.gtag
 declare global {
   interface Window {
-    gtag?: (...args: any[]) => void
-    dataLayer?: any[]
+    gtag?: (...args: unknown[]) => void
+    dataLayer?: unknown[]
   }
 }

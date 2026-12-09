@@ -20,15 +20,17 @@ export default function InquiryForm({ locale = 'en' }: InquiryFormProps) {
     e.preventDefault()
     setLoading(true)
     const form = e.currentTarget
+    const fd = new FormData(form)
+    const field = (name: string) => String(fd.get(name) ?? '')
     const data = {
-      name: (form.name as any).value,
-      email: (form.email as any).value,
-      company: (form.company as any).value,
-      phone: (form.phone as any).value,
-      country: (form.country as any).value,
-      products: (form.products as any).value,
-      quantity: (form.quantity as any).value,
-      message: (form.message as any).value,
+      name: field('name'),
+      email: field('email'),
+      company: field('company'),
+      phone: field('phone'),
+      country: field('country'),
+      products: field('products'),
+      quantity: field('quantity'),
+      message: field('message'),
     }
     try {
       const res = await fetch('/api/inquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
