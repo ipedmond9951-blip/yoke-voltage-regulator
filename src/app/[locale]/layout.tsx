@@ -5,6 +5,7 @@ import Footer from '@/components/Footer'
 import { GeoProvider } from '@/contexts/GeoContext'
 import { CurrencyProvider } from '@/contexts/CurrencyContext'
 import { locales, type Locale, t } from '@/i18n'
+import { staticAlternates } from '@/lib/locale-index'
 import AIChatWidget from '@/components/AIChatWidget'
 import Analytics from '@/components/Analytics'
 import WhatsAppCTA from '@/components/WhatsAppCTA'
@@ -58,13 +59,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       description: t(loc, 'layoutMeta.description'),
       images: [`${siteUrl}/images/og-image.webp`],
     },
-    alternates: {
-      canonical: `${siteUrl}/${loc}`,
-      languages: Object.fromEntries([
-        ['x-default', `${siteUrl}/en`],
-        ...locales.map(l => [l, `${siteUrl}/${l}`])
-      ]),
-    },
+    alternates: staticAlternates(siteUrl, loc, ''),
     verification: {
       google: 'UTGkDx8G0Uk-u5s04dxGcT9Cb4jREmgBXJS5r3biwMw',
     },

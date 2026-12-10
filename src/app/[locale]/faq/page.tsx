@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import { locales, type Locale, t } from '@/i18n'
+import { staticAlternates } from '@/lib/locale-index'
 import FAQSection from '@/components/FAQSection'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
 import LocalInfoBlock from '@/components/LocalInfoBlock'
@@ -18,13 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: metaTitle,
     description: metaDescription,
-    alternates: {
-      canonical: `${siteUrl}/${loc}/faq`,
-      languages: Object.fromEntries([
-        ['x-default', `${siteUrl}/en/faq`],
-        ...locales.map(l => [l, `${siteUrl}/${l}/faq`]),
-      ]),
-    },
+    alternates: staticAlternates(siteUrl, loc, '/faq'),
   }
 }
 

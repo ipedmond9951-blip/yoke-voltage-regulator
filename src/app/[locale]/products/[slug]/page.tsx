@@ -6,6 +6,7 @@ import Script from 'next/script'
 import InquiryForm from '@/components/InquiryForm'
 import LocalInfoBlock from '@/components/LocalInfoBlock'
 import { allProducts, getProductBySlug, getAllProductSlugs, getProductText } from '@/lib/products'
+import { staticAlternates } from '@/lib/locale-index'
 import { locales, type Locale, t } from '@/i18n'
 
 const SITE_URL = 'https://kk-electric.com'
@@ -39,13 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: `${text.name} | YOKE Voltage Regulators`,
     description: text.desc,
     keywords: ['voltage regulator', 'AVR', 'stabilizer', product.nameKey, product.slug, product.specs.capacity, 'YOKE'].join(', '),
-    alternates: {
-      canonical: `${SITE_URL}/${locale}/products/${slug}`,
-      languages: Object.fromEntries([
-        ['x-default', `${SITE_URL}/en/products/${slug}`],
-        ...locales.map((l) => [l, `${SITE_URL}/${l}/products/${slug}`] as const),
-      ]),
-    },
+    alternates: staticAlternates(SITE_URL, locale, `/products/${slug}`),
     openGraph: {
       type: 'website',
       title: text.name,

@@ -44,3 +44,26 @@ export function languageAlternates(
   for (const l of langs) map[l] = make(l)
   return map
 }
+
+/**
+ * 静态页（home / products / faq / about / contact / terms 等）的
+ * canonical + hreflang 单一口径。与文章页保持一致：
+ * - 命中 THIN_STATIC_LOCALES 的语言是英文兜底，canonical 回指 /en/，
+ *   避免「同一份英文内容 × 多个 locale URL」被 Google 判为重复 / 备用网页。
+ * - hreflang 只声明 STATIC_INDEXABLE_LOCALES（真正有本地化的语言）。
+ *
+ * 某静态语言补出真实本地化后，把它移出 THIN_STATIC_LOCALES 即自动恢复独立收录。
+ */
+export function staticAlternates(
+  baseUrl: string,
+  locale: string,
+  path: string,
+): { canonical: string; languages: Record<string, string> } {
+  const suffix = path === '' ? '' : path
+  const selfCanonical = STATIC_INDEXABLE_LOCALES.includes(locale)
+  const canonical = selfCanonical ? `${baseUrl}/${locale}${suffix}` : `${baseUrl}/en${suffix}`
+  return {
+    canonical,
+    languages: languageAlternates(STATIC_INDEXABLE_LOCALES, (l) => `${baseUrl}/${l}${suffix}`),
+  }
+}

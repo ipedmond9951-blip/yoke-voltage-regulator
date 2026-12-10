@@ -1,6 +1,7 @@
 import { Metadata } from 'next'
 import { locales, type Locale } from '@/i18n'
 import { t } from '@/i18n'
+import { staticAlternates } from '@/lib/locale-index'
 import LocalInfoBlock from '@/components/LocalInfoBlock'
 
 export async function generateStaticParams() {
@@ -15,13 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t(loc, 'aboutPage.title'),
     description: t(loc, 'aboutPage.description'),
-    alternates: {
-      canonical: `${siteUrl}/${loc}/about`,
-      languages: Object.fromEntries([
-        ['x-default', `${siteUrl}/en/about`],
-        ...locales.map(l => [l, `${siteUrl}/${l}/about`]),
-      ]),
-    },
+    alternates: staticAlternates(siteUrl, loc, '/about'),
   }
 }
 

@@ -32,7 +32,7 @@ const productImages = [
 
 function buildHreflangMap(path: string) {
   const langMap: Record<string, string> = {}
-  for (const l of locales) {
+  for (const l of STATIC_INDEXABLE_LOCALES) {
     const p = path
     langMap[l] = `${baseUrl}/${l}${p}`
   }
@@ -50,6 +50,9 @@ function buildImageBlock(imagePath: string) {
 function buildSitemapXml(locale: string) {
   const entries: string[] = []
   for (const page of staticPages) {
+    // 静态页只在「真正本地化」的语言下进 sitemap（与 canonical 口径一致）；
+    // 薄语言静态页 canonical 指向 /en/，再列进 sitemap 会重复制造「备用网页」。
+    if (!STATIC_INDEXABLE_LOCALES.includes(locale)) continue
     const path = page.path === '' ? '' : page.path
     const url = `${baseUrl}/${locale}${path}`
     const langMap = buildHreflangMap(path)

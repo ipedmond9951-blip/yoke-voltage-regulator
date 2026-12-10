@@ -1,5 +1,6 @@
 import { type Locale, t, locales } from '@/i18n'
 import type { Metadata } from 'next'
+import { staticAlternates } from '@/lib/locale-index'
 import { allProducts } from '@/lib/products'
 import MaterialsSection from '@/components/MaterialsSection'
 import ProductSearchSection from '@/components/ProductSearchSection'
@@ -39,13 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       url: `${siteUrl}/${locale}/products`,
       type: 'website',
     },
-    alternates: {
-      canonical: `${siteUrl}/${locale}/products`,
-      languages: Object.fromEntries([
-        ['x-default', `${siteUrl}/en/products`],
-        ...locales.map(l => [l, `${siteUrl}/${l}/products`]),
-      ]),
-    },
+    alternates: staticAlternates(siteUrl, locale, '/products'),
   }
 }
 

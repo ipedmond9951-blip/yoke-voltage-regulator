@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import { locales, type Locale, t, getMessages } from '@/i18n'
+import { staticAlternates } from '@/lib/locale-index'
 import Footer from '@/components/Footer'
 import Header from '@/components/Header'
 
@@ -14,13 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t(loc, 'privacy.metaTitle'),
     description: t(loc, 'privacy.metaDescription'),
-    alternates: {
-      canonical: `https://kk-electric.com/${loc}/privacy-policy`,
-      languages: Object.fromEntries([
-        ['x-default', 'https://kk-electric.com/en/privacy-policy'],
-        ...locales.map(l => [l, `https://kk-electric.com/${l}/privacy-policy`]),
-      ]),
-    },
+    alternates: staticAlternates('https://kk-electric.com', loc, '/privacy-policy'),
   }
 }
 

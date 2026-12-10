@@ -2,6 +2,7 @@ import { type Locale, t, locales } from '@/i18n'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getAllArticles } from '@/lib/articles'
+import { staticAlternates } from '@/lib/locale-index'
 import type { Metadata } from 'next'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
 import LocalInfoBlock from '@/components/LocalInfoBlock'
@@ -23,13 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       url: `${siteUrl}/${locale}/industry`,
       type: 'website',
     },
-    alternates: {
-      canonical: `${siteUrl}/${locale}/industry`,
-      languages: Object.fromEntries([
-        ['x-default', `${siteUrl}/en/industry`],
-        ...locales.map(l => [l, `${siteUrl}/${l}/industry`]),
-      ]),
-    },
+    alternates: staticAlternates(siteUrl, locale, '/industry'),
   }
 }
 
