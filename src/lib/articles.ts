@@ -1,5 +1,5 @@
-import fs from 'fs'
-import path from 'path'
+import { gunzipSync } from 'node:zlib'
+import { ARTICLES_GZIP_B64 } from './articles-data-compressed'
 
 export interface ArticleSection {
   id: string
@@ -40,39 +40,32 @@ export interface Article {
   updatedDate?: string
 }
 
-const articlesDir = path.join(process.cwd(), 'content', 'articles')
+// 文章数据在构建期由 scripts/gen-articles-data.js 压缩内联（gzip+base64），
+// 模块加载时解压到内存。构建期（Node）与生产运行时（Cloudflare Workers，
+// nodejs_compat 提供 zlib）走同一份数据，零 fs 依赖。
+// 增删文章后重跑 node scripts/gen-articles-data.js（npm run build 的 prebuild 自动执行）。
+const DB: Record<string, Article> = (() => {
+  try {
+    const json = gunzipSync(Buffer.from(ARTICLES_GZIP_B64, 'base64')).toString('utf-8')
+    return JSON.parse(json) as Record<string, Article>
+  } catch (e) {
+    console.error('Failed to decompress articles data:', e)
+    return {}
+  }
+})()
 
-// 说明：以下 fs 读取只在「构建期」发生——
-//   - 文章详情页是 dynamicParams=false 的纯 SSG，build 时 generateStaticParams 枚举 slug、
-//     预渲染成静态 HTML 进 route cache，生产运行时直接 serve 预渲染结果，不再调用本模块。
-//   - sitemap 也改为构建期静态生成（见 src/app/sitemap/[lang]/route.ts 的 force-static），
-//     因此运行时（Cloudflare Workers）不会执行任何 fs 读取，规避 workerd 不支持 readdirSync
-//     与 process.cwd 路径不一致的问题。
-// 切勿在本模块引入运行时（请求期）调用路径，否则 Cloudflare Workers 会因 fs 不可用而失败。
 export function getAllArticles(): Article[] {
-  if (!fs.existsSync(articlesDir)) return []
-  return fs.readdirSync(articlesDir)
-    .filter(f => f.endsWith('.json'))
-    .map(f => JSON.parse(fs.readFileSync(path.join(articlesDir, f), 'utf-8')) as Article)
+  return Object.values(DB)
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
 }
 
 export function getArticleBySlug(slug: string): Article | null {
-  // URL-encoded Chinese characters need to be decoded before file lookup
-  const decodedSlug = decodeURIComponent(slug)
-  const filePath = path.join(articlesDir, `${decodedSlug}.json`)
-  try {
-    return JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Article
-  } catch {
-    return null
-  }
+  // URL-encoded Chinese characters need to be decoded before lookup
+  return DB[decodeURIComponent(slug)] ?? null
 }
 
 export function getAllSlugs(): string[] {
-  if (!fs.existsSync(articlesDir)) return []
-  return fs.readdirSync(articlesDir)
-    .filter(f => f.endsWith('.json'))
-    .map(f => decodeURIComponent(f.replace('.json', '')))
+  return Object.keys(DB)
 }
 
 export function isArticleThinContent(article: Article, locale: string): boolean {
@@ -90,8 +83,7 @@ export function isArticleThinContent(article: Article, locale: string): boolean 
 }
 
 export function getArticlesByAuthorSlug(authorSlug: string, excludeSlug?: string, limit: number = 4): Article[] {
-  const all = getAllArticles()
-  return all
+  return getAllArticles()
     .filter(a => a.authorSlug === authorSlug && a.slug !== excludeSlug)
     .slice(0, limit)
 }
