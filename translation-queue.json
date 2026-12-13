@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-manufacturing-plant"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-nigerian-factory"
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-pharmaceutical-lab"
     },
     {
@@ -11258,15 +11250,25 @@
       "lang": "es",
       "slug": "avr-case-study-kenyan-hospital",
       "ratio": 1.1757
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-manufacturing-plant",
+      "ratio": 1.1939
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-nigerian-factory",
+      "ratio": 1.1937
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-case-study-ice-factory",
-      "avr-case-study-kenyan-hospital"
+      "avr-case-study-manufacturing-plant",
+      "avr-case-study-nigerian-factory"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio 1.176/1.176)+committed+pushed (867da0c); cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN not configured (non-interactive). pending=2750 done=49"
+    "note": "2 es translated+verified (ratio 1.194/1.194) + committed + pushed (272f34a); cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN not configured (non-interactive). pending=2748 done=51"
   }
 }
