@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-pharmaceutical-lab"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-rice-mill"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-south-african-mine"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-supermarket-chain"
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-tanzanian-telecom"
     },
     {
@@ -11260,15 +11244,35 @@
       "lang": "es",
       "slug": "avr-case-study-nigerian-factory",
       "ratio": 1.1937
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-pharmaceutical-lab",
+      "ratio": 1.172
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-rice-mill",
+      "ratio": 1.17
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-south-african-mine",
+      "ratio": 1.2017
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-supermarket-chain",
+      "ratio": 1.2068
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-case-study-manufacturing-plant",
-      "avr-case-study-nigerian-factory"
+      "avr-case-study-south-african-mine",
+      "avr-case-study-supermarket-chain"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio 1.194/1.194) + committed + pushed (272f34a); cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN not configured (non-interactive). pending=2748 done=51"
+    "note": "2 es translated+verified (ratio 1.202/1.207) + committed 375482e + pushed to origin/main; cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN not configured (non-interactive, --temporary intentionally NOT used to avoid a throwaway account). pending=2744 done=55"
   }
 }
