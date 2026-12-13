@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-bypass-switch-function"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-capacitor-replacement"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-capacity-sizing-calculator-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-carbon-footprint-reduction"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-banking-branch"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-beverage-plant"
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-cement-factory"
     },
     {
@@ -11246,14 +11222,45 @@
       "lang": "es",
       "slug": "avr-buying-guide-small-business",
       "ratio": 1.1998
+    },
+    {
+      "lang": "es",
+      "slug": "avr-bypass-switch-function",
+      "ratio": 1.172
+    },
+    {
+      "lang": "es",
+      "slug": "avr-capacitor-replacement",
+      "ratio": 1.1728
+    },
+    {
+      "lang": "es",
+      "slug": "avr-capacity-sizing-calculator-guide",
+      "ratio": 1.2027
+    },
+    {
+      "lang": "es",
+      "slug": "avr-carbon-footprint-reduction",
+      "ratio": 1.1969
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-banking-branch",
+      "ratio": 1.1913
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-beverage-plant",
+      "ratio": 1.1884
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-buying-guide-industrial-buyers",
-      "avr-buying-guide-small-business"
+      "avr-case-study-banking-branch",
+      "avr-case-study-beverage-plant"
     ],
-    "lang": "es"
+    "lang": "es",
+    "note": "2 es translated+committed+pushed; ratios ~1.19; pending=2758"
   }
 }
