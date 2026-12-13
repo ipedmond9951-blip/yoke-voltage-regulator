@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-crm-integration-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-customer-satisfaction"
-    },
-    {
-      "lang": "es",
       "slug": "avr-customer-support-guide"
     },
     {
@@ -11286,15 +11278,25 @@
       "lang": "es",
       "slug": "avr-cost-benefit-analysis",
       "ratio": 1.1807
+    },
+    {
+      "lang": "es",
+      "slug": "avr-crm-integration-guide",
+      "ratio": 1.1904
+    },
+    {
+      "lang": "es",
+      "slug": "avr-customer-satisfaction",
+      "ratio": 1.1924
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-copper-vs-aluminum-winding",
-      "avr-cost-benefit-analysis"
+      "avr-crm-integration-guide",
+      "avr-customer-satisfaction"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio ~1.18); committed f65041e; pushed to main."
+    "note": "2 es translated+verified (ratio ~1.19); committed 235e85e; pushed to main. Build OK; wrangler deploy BLOCKED: Cloudflare OAuth token expired & cannot refresh in non-interactive mode — run `wrangler login` or set CLOUDFLARE_API_TOKEN, then redeploy."
   }
 }
