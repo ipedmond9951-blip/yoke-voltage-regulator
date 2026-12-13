@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-welding-shop"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-ce-cb-certification-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-certification-comparison"
     },
     {
@@ -11268,15 +11260,25 @@
       "lang": "es",
       "slug": "avr-case-study-water-treatment",
       "ratio": 1.1742
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-welding-shop",
+      "ratio": 1.1745
+    },
+    {
+      "lang": "es",
+      "slug": "avr-ce-cb-certification-guide",
+      "ratio": 1.1688
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-case-study-ugandan-cold-storage",
-      "avr-case-study-water-treatment"
+      "avr-case-study-welding-shop",
+      "avr-ce-cb-certification-guide"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio 1.1757/1.1742) -> done (ugandan-cold-storage, water-treatment); commit 9b97f4b pushed to origin/main; cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN unset and wrangler auth expired in non-interactive session (wrangler login or CLOUDFLARE_API_TOKEN needed; --temporary intentionally NOT used to avoid a throwaway account). pending=2740 done=59"
+    "note": "2 es translated+verified -> done; ratios 1.1745/1.1688"
   }
 }
