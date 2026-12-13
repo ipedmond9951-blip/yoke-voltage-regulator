@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-competitive-advantage"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-construction-site-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-content-marketing-guide"
     },
     {
@@ -11278,15 +11270,25 @@
       "slug": "avr-common-failure-modes",
       "ratio": 1.1802,
       "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-competitive-advantage",
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-construction-site-guide",
+      "status": "done"
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-cleaning-maintenance",
-      "avr-common-failure-modes"
+      "avr-competitive-advantage",
+      "avr-construction-site-guide"
     ],
     "lang": "es",
-    "note": "2 es translated+verified -> done (avr-cleaning-maintenance ratio 1.1840, avr-common-failure-modes ratio 1.1802); pending=2732 done=67"
+    "note": "2 es translated+verified and committed a348fc5; deploy SKIPPED: wrangler OAuth token expired, needs interactive `wrangler login` or CLOUDFLARE_API_TOKEN"
   }
 }
