@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-content-marketing-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-copper-transformer-benefits"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-copper-vs-aluminum-winding"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-cost-benefit-analysis"
-    },
-    {
-      "lang": "es",
       "slug": "avr-crm-integration-guide"
     },
     {
@@ -11280,15 +11264,37 @@
       "lang": "es",
       "slug": "avr-construction-site-guide",
       "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-content-marketing-guide",
+      "ratio": 1.176,
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-copper-transformer-benefits",
+      "ratio": 1.175,
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-copper-vs-aluminum-winding",
+      "ratio": 1.1821
+    },
+    {
+      "lang": "es",
+      "slug": "avr-cost-benefit-analysis",
+      "ratio": 1.1807
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-competitive-advantage",
-      "avr-construction-site-guide"
+      "avr-copper-vs-aluminum-winding",
+      "avr-cost-benefit-analysis"
     ],
     "lang": "es",
-    "note": "2 es translated+verified and committed a348fc5; deploy SKIPPED: wrangler OAuth token expired, needs interactive `wrangler login` or CLOUDFLARE_API_TOKEN"
+    "note": "2 es translated+verified (ratio ~1.18); committed f65041e; pushed to main."
   }
 }
