@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-cement-factory"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-data-center"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-fish-processing"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-ghanaian-school"
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-glass-factory"
     },
     {
@@ -11252,15 +11236,33 @@
       "lang": "es",
       "slug": "avr-case-study-beverage-plant",
       "ratio": 1.1884
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-cement-factory"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-data-center"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-fish-processing",
+      "ratio": 1.1736
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-ghanaian-school",
+      "ratio": 1.1729
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-case-study-banking-branch",
-      "avr-case-study-beverage-plant"
+      "avr-case-study-fish-processing",
+      "avr-case-study-ghanaian-school"
     ],
     "lang": "es",
-    "note": "2 es translated+committed+pushed (8cd6bc9), ratios 1.19/1.19; cf:build OK; wrangler deploy BLOCKED: no CLOUDFLARE_API_TOKEN/account configured (needs user wrangler login or token). pending=2758 done=41"
+    "note": "2 es translated+verified (ratio 1.174/1.173)+committed+pushed (10d2141), cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN not configured. pending=2754 done=45"
   }
 }
