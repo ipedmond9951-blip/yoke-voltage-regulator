@@ -11279,6 +11279,6 @@
       "avr-ce-cb-certification-guide"
     ],
     "lang": "es",
-    "note": "2 es translated+verified -> done; ratios 1.1745/1.1688"
+    "note": "2 es translated+verified -> done (avr-case-study-welding-shop ratio 1.1745, avr-ce-cb-certification-guide ratio 1.1688); commit 198fcca pushed to origin/main; cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN unset and wrangler auth expired in non-interactive session (need wrangler login or CLOUDFLARE_API_TOKEN; --temporary intentionally NOT used to avoid throwaway account). pending=2738 done=61"
   }
 }
