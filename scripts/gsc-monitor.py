@@ -106,10 +106,16 @@ def check_sitemap(lang: str) -> list[str]:
         issues.append(f"sitemap/{lang}: HTTP {status}")
         return issues
     n_locs = body.count("<loc>")
-    # 2026-12-07：sitemap 只提交「自 canonical」的 URL。英文站 322 条；其余语言
-    # 目前正文仍是模板化瘦内容（canonical 指向英文版），sitemap 里只保留静态页，
-    # 数量 = 8~11 条，属预期。翻译补齐后该语言的文章会自动回到这里。
-    min_locs = 300 if lang == "en" else 8
+    # 2026-12-13 口径（与 STATIC_INDEXABLE_LOCALES 一致）：
+    #   en  = 全量（~322 条）；zh/fr = 静态页+已过线文章（≥11 条）；
+    #   其余薄语言 = 仅静态页（0~1 条，es/pt/ru/de/hi=1，ja/ar=0）。
+    #   翻译补齐后该语言的文章会自动回到 sitemap。
+    if lang == "en":
+        min_locs = 300
+    elif lang in ("zh", "fr"):
+        min_locs = 8
+    else:
+        min_locs = 0
     if n_locs < min_locs:
         issues.append(f"sitemap/{lang}: only {n_locs} URLs (expected >= {min_locs})")
     if NO_WWW_RE.search(body):
@@ -203,11 +209,11 @@ def check_locale_page(lang: str) -> list[str]:
 
 
 def check_canonical(lang: str, path: str) -> list[str]:
-    """Verify a public page's canonical URL points to itself, not homepage.
+    """Verify a public page's canonical matches the thin-locale policy.
 
-    Bug history (2026-06-05): /about and /terms had no generateMetadata
-    canonical, so 20 URLs (2 pages × 10 locales) inherited the homepage
-    canonical from [locale]/layout.tsx. Fixed in commit 458a048.
+    2026-12-13 起：静态页可索引口径为 en+zh（见 src/lib/locale-index.ts）。
+    en/zh 页面 canonical 指向自身；其余 8 个薄语言页面 canonical 指向 /en/
+    对应页面（英文兜底内容，避免重复页）。检查口径与部署代码一致。
     """
     expected_canon = f"{BASE}/{lang}/{path}" if path else f"{BASE}/{lang}"
     url = expected_canon  # canonical URLs use no trailing slash
@@ -219,7 +225,10 @@ def check_canonical(lang: str, path: str) -> list[str]:
     if not m:
         return [f"canonical /{lang}/{path or '(home)'}: no <link rel=canonical> in head"]
     actual = m.group(1).rstrip("/")
-    expected = expected_canon.rstrip("/")
+    if lang in ("en", "zh"):
+        expected = expected_canon.rstrip("/")
+    else:
+        expected = f"{BASE}/en/{path}" if path else f"{BASE}/en"
     if actual != expected:
         return [
             f"canonical /{lang}/{path or '(home)'}: WRONG\n  expected: {expected}\n  got:      {actual}"

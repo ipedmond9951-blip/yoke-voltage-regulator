@@ -17,6 +17,13 @@ const nextConfig: NextConfig = {
       { source: '/:locale(en|zh|es|ar|fr|pt|ru|ja|de|hi)/steel-prices', destination: '/:locale/products', permanent: true },
       { source: '/steel-prices', destination: '/en/products', permanent: true },
       { source: '/:locale(en|zh|es|ar|fr|pt|ru|ja|de|hi)-sitemap.xml', destination: '/sitemap/:locale', permanent: true },
+      // GSC 报告的 8 个历史畸形 404：早期 JS bug 把 "function"/XPath 拼进了链接。
+      // 301 到对应语言首页，让 GSC 的 404 报告自动清零。
+      { source: '/:locale(en|zh|es|ar|fr|pt|ru|ja|de|hi)/function', destination: '/:locale', permanent: true },
+      { source: '/function', destination: '/en', permanent: true },
+      // 无斜杠变体（GSC 实际抓到的形态，如 /enfunction）
+      { source: '/:f(enfunction|zhfunction|esfunction|arfunction|frfunction|ptfunction|rufunction|jafunction|defunction|hifunction)', destination: '/en', permanent: true },
+      { source: '/html/body/:path*', destination: '/en', permanent: true },
     ];
   },
   images: {
