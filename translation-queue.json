@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-certification-comparison"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-certification-requirements"
-    },
-    {
-      "lang": "es",
       "slug": "avr-channel-conflict-guide"
     },
     {
@@ -11270,15 +11262,25 @@
       "lang": "es",
       "slug": "avr-ce-cb-certification-guide",
       "ratio": 1.1688
+    },
+    {
+      "lang": "es",
+      "slug": "avr-certification-comparison",
+      "ratio": 1.1652
+    },
+    {
+      "lang": "es",
+      "slug": "avr-certification-requirements",
+      "ratio": 1.165
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-case-study-welding-shop",
-      "avr-ce-cb-certification-guide"
+      "avr-certification-comparison",
+      "avr-certification-requirements"
     ],
     "lang": "es",
-    "note": "2 es translated+verified -> done (avr-case-study-welding-shop ratio 1.1745, avr-ce-cb-certification-guide ratio 1.1688); commit 198fcca pushed to origin/main; cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN unset and wrangler auth expired in non-interactive session (need wrangler login or CLOUDFLARE_API_TOKEN; --temporary intentionally NOT used to avoid throwaway account). pending=2738 done=61"
+    "note": "2 es translated+verified -> done (avr-certification-comparison ratio 1.1652, avr-certification-requirements ratio 1.1650); commit 23365eb pushed to origin/main; cf:build OK; wrangler deploy BLOCKED again: CLOUDFLARE_API_TOKEN unset / non-interactive auth (need wrangler login or CLOUDFLARE_API_TOKEN). pending=2736 done=63"
   }
 }
