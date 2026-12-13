@@ -2,7 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   turbopack: {
-    root: "..",
+    // 之前 root 指 ".." 是为绕开 ~/Projects 下相邻项目的 lockfile 冲突。
+    // 现改为 "." 让 turbopack 明确以本仓库自身为根，
+    // 避免 `.next/standalone/kk-electric/...` 子路径导致 OpenNext copyTracedFiles 失败。
+    root: ".",
   },
   trailingSlash: false,
   // Permanent 301 redirects for retired paths. /steel-prices was removed in commit e997a31
@@ -17,16 +20,10 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
-    formats: ['image/avif', 'image/webp'],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**.vercel-insights.com',
-      },
-    ],
-    minimumCacheTTL: 60,
+    // Cloudflare Workers 没有 Node 图片优化运行时（无 sharp），且全站图片均为
+    // 预生成的静态 webp。unoptimized 让 next/image 直引原图，仍保留懒加载与宽高，
+    // 体积由 Cloudflare CDN 边缘缓存承担。Vercel 回退时此项无副作用。
+    unoptimized: true,
   },
 };
 

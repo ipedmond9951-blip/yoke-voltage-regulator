@@ -10,6 +10,14 @@ import {
 
 const baseUrl = 'https://kk-electric.com'
 
+// 构建期静态生成每个 locale 的 sitemap（替代运行时 fs 读文章）。
+// Cloudflare Workers 运行时不支持 readdirSync，若保持 force-dynamic 则文章清单为空。
+// force-static + generateStaticParams 让 GET 在 build 时执行、输出静态 XML 进 assets。
+export const dynamic = 'force-static'
+export function generateStaticParams() {
+  return locales.map((lang) => ({ lang }))
+}
+
 const staticPages = [
   { path: '', priority: 1.0, changefreq: 'weekly' },
   { path: '/products', priority: 0.9, changefreq: 'monthly' },

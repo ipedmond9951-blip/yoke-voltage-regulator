@@ -58,3 +58,9 @@ logs/
 __pycache__/
 *.py[cod]
 *$py.class
+
+# Cloudflare / OpenNext 迁移
+.open-next/
+.wrangler/
+# 构建期由 scripts/gen-articles-data.js 生成的内联文章数据，不入库
+/src/lib/articles-data.json

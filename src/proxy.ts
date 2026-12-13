@@ -146,8 +146,12 @@ export function proxy(request: NextRequest) {
     return NextResponse.next()
   }
 
-  // Get country from Vercel's geo header
-  const country = request.headers.get('x-vercel-ip-country') || 'default'
+  // Geo header: Cloudflare Workers 提供 `cf-ipcountry`；
+  // 保留 `x-vercel-ip-country` 作为回退，使同一份代码在迁移过渡期两边都能跑。
+  const country =
+    request.headers.get('cf-ipcountry') ||
+    request.headers.get('x-vercel-ip-country') ||
+    'default'
   const config = geoConfig[country] || geoConfig.default
 
   // Check if pathname already has a locale prefix

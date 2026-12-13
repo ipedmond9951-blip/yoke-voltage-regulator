@@ -42,6 +42,13 @@ export interface Article {
 
 const articlesDir = path.join(process.cwd(), 'content', 'articles')
 
+// 说明：以下 fs 读取只在「构建期」发生——
+//   - 文章详情页是 dynamicParams=false 的纯 SSG，build 时 generateStaticParams 枚举 slug、
+//     预渲染成静态 HTML 进 route cache，生产运行时直接 serve 预渲染结果，不再调用本模块。
+//   - sitemap 也改为构建期静态生成（见 src/app/sitemap/[lang]/route.ts 的 force-static），
+//     因此运行时（Cloudflare Workers）不会执行任何 fs 读取，规避 workerd 不支持 readdirSync
+//     与 process.cwd 路径不一致的问题。
+// 切勿在本模块引入运行时（请求期）调用路径，否则 Cloudflare Workers 会因 fs 不可用而失败。
 export function getAllArticles(): Article[] {
   if (!fs.existsSync(articlesDir)) return []
   return fs.readdirSync(articlesDir)
@@ -54,8 +61,11 @@ export function getArticleBySlug(slug: string): Article | null {
   // URL-encoded Chinese characters need to be decoded before file lookup
   const decodedSlug = decodeURIComponent(slug)
   const filePath = path.join(articlesDir, `${decodedSlug}.json`)
-  if (!fs.existsSync(filePath)) return null
-  return JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Article
+  try {
+    return JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Article
+  } catch {
+    return null
+  }
 }
 
 export function getAllSlugs(): string[] {
