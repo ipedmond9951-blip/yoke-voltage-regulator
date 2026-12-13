@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-channel-conflict-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-chinese-vs-western-brands"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-cleaning-maintenance"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-common-failure-modes"
-    },
-    {
-      "lang": "es",
       "slug": "avr-competitive-advantage"
     },
     {
@@ -11272,15 +11256,37 @@
       "lang": "es",
       "slug": "avr-certification-requirements",
       "ratio": 1.165
+    },
+    {
+      "lang": "es",
+      "slug": "avr-channel-conflict-guide",
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-chinese-vs-western-brands",
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-cleaning-maintenance",
+      "ratio": 1.184,
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-common-failure-modes",
+      "ratio": 1.1802,
+      "status": "done"
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-certification-comparison",
-      "avr-certification-requirements"
+      "avr-cleaning-maintenance",
+      "avr-common-failure-modes"
     ],
     "lang": "es",
-    "note": "2 es translated+verified -> done (avr-certification-comparison ratio 1.1652, avr-certification-requirements ratio 1.1650); commit 23365eb pushed to origin/main; cf:build OK; wrangler deploy BLOCKED again: CLOUDFLARE_API_TOKEN unset / non-interactive auth (need wrangler login or CLOUDFLARE_API_TOKEN). pending=2736 done=63"
+    "note": "2 es translated+verified -> done (avr-cleaning-maintenance ratio 1.1840, avr-common-failure-modes ratio 1.1802); pending=2732 done=67"
   }
 }
