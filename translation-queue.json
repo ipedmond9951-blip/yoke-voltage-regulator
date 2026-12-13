@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-glass-factory"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-hotel-chain"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-ice-factory"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-kenyan-hospital"
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-manufacturing-plant"
     },
     {
@@ -11254,15 +11238,35 @@
       "lang": "es",
       "slug": "avr-case-study-ghanaian-school",
       "ratio": 1.1729
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-glass-factory",
+      "ratio": 1.177
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-hotel-chain",
+      "ratio": 1.177
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-ice-factory",
+      "ratio": 1.176
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-kenyan-hospital",
+      "ratio": 1.1757
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-case-study-fish-processing",
-      "avr-case-study-ghanaian-school"
+      "avr-case-study-ice-factory",
+      "avr-case-study-kenyan-hospital"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio 1.174/1.173)+committed+pushed (10d2141), cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN not configured. pending=2754 done=45"
+    "note": "2 es translated+verified (ratio 1.176/1.176)+committed+pushed (867da0c); cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN not configured (non-interactive). pending=2750 done=49"
   }
 }
