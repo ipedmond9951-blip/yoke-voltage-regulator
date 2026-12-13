@@ -11277,6 +11277,6 @@
       "avr-case-study-water-treatment"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio 1.1757/1.1742) + committed + pushed to origin/main; build/deploy attempted; pending=2740 done=59"
+    "note": "2 es translated+verified (ratio 1.1757/1.1742) -> done (ugandan-cold-storage, water-treatment); commit 9b97f4b pushed to origin/main; cf:build OK; wrangler deploy BLOCKED: CLOUDFLARE_API_TOKEN unset and wrangler auth expired in non-interactive session (wrangler login or CLOUDFLARE_API_TOKEN needed; --temporary intentionally NOT used to avoid a throwaway account). pending=2740 done=59"
   }
 }
