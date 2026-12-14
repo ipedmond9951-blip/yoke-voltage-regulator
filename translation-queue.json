@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-digital-display-technology"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-digital-twin-technology"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-display-error-codes"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-distributor-margin-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-diy-maintenance-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-domestic-vs-industrial"
-    },
-    {
-      "lang": "es",
       "slug": "avr-downtime-cost-analysis"
     },
     {
@@ -11294,15 +11270,35 @@
       "lang": "es",
       "slug": "avr-different-brand-comparison",
       "ratio": 1.1767
+    },
+    {
+      "lang": "es",
+      "slug": "avr-digital-display-technology",
+      "ratio": 1.2065
+    },
+    {
+      "lang": "es",
+      "slug": "avr-digital-twin-technology",
+      "ratio": 1.2054
+    },
+    {
+      "lang": "es",
+      "slug": "avr-display-error-codes",
+      "ratio": 1.1682
+    },
+    {
+      "lang": "es",
+      "slug": "avr-distributor-margin-guide",
+      "ratio": 1.1667
+    },
+    {
+      "lang": "es",
+      "slug": "avr-diy-maintenance-guide"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-domestic-vs-industrial"
     }
   ],
-  "last_run": {
-    "run_date": "2026-12-13",
-    "processed": [
-      "avr-dealer-distributor-guide",
-      "avr-different-brand-comparison"
-    ],
-    "lang": "es",
-    "note": "2 es translated+verified (ratio 1.1857/1.1767); committed 50779ec; pushed to main (ls-remote confirmed); cf:build OK (OpenNext build complete); wrangler deploy SUCCESS (deployed kk-electric.com, version 6d4bc652-d18f-4441-b12f-11f933034788)."
-  }
+  "last_run": "2026-12-13"
 }
