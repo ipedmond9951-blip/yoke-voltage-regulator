@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-dealer-distributor-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-different-brand-comparison"
-    },
-    {
-      "lang": "es",
       "slug": "avr-digital-display-technology"
     },
     {
@@ -11292,15 +11284,25 @@
       "lang": "es",
       "slug": "avr-data-analytics-guide",
       "ratio": 1.2058
+    },
+    {
+      "lang": "es",
+      "slug": "avr-dealer-distributor-guide",
+      "ratio": 1.1857
+    },
+    {
+      "lang": "es",
+      "slug": "avr-different-brand-comparison",
+      "ratio": 1.1767
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-cybersecurity-power-systems",
-      "avr-data-analytics-guide"
+      "avr-dealer-distributor-guide",
+      "avr-different-brand-comparison"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio 1.2045/1.2058); committed 3486163; pushed to main (ls-remote confirmed); cf:build OK (OpenNext build complete); wrangler deploy SUCCESS via host permissions (deployed kk-electric.com, version a524a412-077a-4e1a-a623-0117fdbd8cf7)."
+    "note": "2 es translated+verified (ratio 1.1857/1.1767); committed 50779ec; pushed to main (ls-remote confirmed); cf:build OK (OpenNext build complete); wrangler deploy SUCCESS (deployed kk-electric.com, version 6d4bc652-d18f-4441-b12f-11f933034788)."
   }
 }
