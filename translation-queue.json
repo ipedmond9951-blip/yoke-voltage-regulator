@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-durban-harbor-logistics"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-e-commerce-trend"
-    },
-    {
-      "lang": "es",
       "slug": "avr-edge-computing"
     },
     {
@@ -11300,6 +11292,16 @@
       "lang": "es",
       "slug": "avr-dropshipping-guide",
       "ratio": 1.1722
+    },
+    {
+      "lang": "es",
+      "slug": "avr-durban-harbor-logistics",
+      "ratio": 1.1714
+    },
+    {
+      "lang": "es",
+      "slug": "avr-e-commerce-trend",
+      "ratio": 1.177
     }
   ],
   "last_run": "2026-12-13"
