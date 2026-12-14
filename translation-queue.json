@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-energy-bill-reduction"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-energy-efficiency-money-savings"
-    },
-    {
-      "lang": "es",
       "slug": "avr-energy-storage-systems"
     },
     {
@@ -11310,6 +11302,14 @@
       "lang": "es",
       "slug": "avr-employee-safety-value",
       "ratio": 1.1893
+    },
+    {
+      "lang": "es",
+      "slug": "avr-energy-bill-reduction"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-energy-efficiency-money-savings"
     }
   ],
   "last_run": {
