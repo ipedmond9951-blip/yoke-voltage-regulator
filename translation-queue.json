@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-pump-systems"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-solar-power-systems"
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-surveillance-systems"
     },
     {
@@ -11380,14 +11372,22 @@
       "slug": "avr-for-printing-packaging-industry",
       "status": "done",
       "ratio": 1.1748
-    }
+    },
+    [
+      "es",
+      "avr-for-pump-systems"
+    ],
+    [
+      "es",
+      "avr-for-solar-power-systems"
+    ]
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-for-medical-imaging",
-      "avr-for-printing-packaging-industry"
+      "avr-for-pump-systems",
+      "avr-for-solar-power-systems"
     ]
   }
 }
