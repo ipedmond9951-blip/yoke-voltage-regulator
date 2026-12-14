@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-energy-storage-systems"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-environmental-factors"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-environmental-rating"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-environmental-sustainability"
-    },
-    {
-      "lang": "es",
       "slug": "avr-equipment-lifespan"
     },
     {
@@ -11310,16 +11294,36 @@
     {
       "lang": "es",
       "slug": "avr-energy-efficiency-money-savings"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-energy-storage-systems",
+      "ratio": 1.1807
+    },
+    {
+      "lang": "es",
+      "slug": "avr-environmental-factors",
+      "ratio": 1.1812
+    },
+    {
+      "lang": "es",
+      "slug": "avr-environmental-rating",
+      "ratio": 1.1609
+    },
+    {
+      "lang": "es",
+      "slug": "avr-environmental-sustainability",
+      "ratio": 1.157
     }
   ],
   "last_run": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "processed": 2,
     "lang": "es",
     "slugs": [
-      "avr-email-marketing-campaign",
-      "avr-employee-safety-value"
+      "avr-environmental-rating",
+      "avr-environmental-sustainability"
     ],
-    "pending_remaining": 2700
+    "pending_remaining": 2694
   }
 }
