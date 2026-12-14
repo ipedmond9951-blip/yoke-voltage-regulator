@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-efficiency-ratings-explained"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-electric-vehicle-charging"
-    },
-    {
-      "lang": "es",
       "slug": "avr-electrical-testing"
     },
     {
@@ -11304,6 +11296,16 @@
       "lang": "es",
       "slug": "avr-efficiency-comparison",
       "ratio": 1.1804
+    },
+    {
+      "lang": "es",
+      "slug": "avr-efficiency-ratings-explained",
+      "ratio": 1.21
+    },
+    {
+      "lang": "es",
+      "slug": "avr-electric-vehicle-charging",
+      "ratio": 1.2052
     }
   ],
   "last_run": "2026-12-13"
