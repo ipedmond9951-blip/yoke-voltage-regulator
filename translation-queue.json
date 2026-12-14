@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-equipment-lifespan"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-export-import-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-extreme-environment"
     },
     {
@@ -11314,6 +11306,16 @@
       "lang": "es",
       "slug": "avr-environmental-sustainability",
       "ratio": 1.157
+    },
+    {
+      "lang": "es",
+      "slug": "avr-equipment-lifespan",
+      "ratio": 1.1968
+    },
+    {
+      "lang": "es",
+      "slug": "avr-export-import-guide",
+      "ratio": 1.1925
     }
   ],
   "last_run": {
@@ -11321,9 +11323,9 @@
     "processed": 2,
     "lang": "es",
     "slugs": [
-      "avr-environmental-rating",
-      "avr-environmental-sustainability"
+      "avr-equipment-lifespan",
+      "avr-export-import-guide"
     ],
-    "pending_remaining": 2694
+    "pending_remaining": 2692
   }
 }
