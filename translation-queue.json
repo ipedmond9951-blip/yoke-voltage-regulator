@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-edge-computing"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-efficiency-comparison"
-    },
-    {
-      "lang": "es",
       "slug": "avr-efficiency-ratings-explained"
     },
     {
@@ -11302,6 +11294,16 @@
       "lang": "es",
       "slug": "avr-e-commerce-trend",
       "ratio": 1.177
+    },
+    {
+      "lang": "es",
+      "slug": "avr-edge-computing",
+      "ratio": 1.1806
+    },
+    {
+      "lang": "es",
+      "slug": "avr-efficiency-comparison",
+      "ratio": 1.1804
     }
   ],
   "last_run": "2026-12-13"
