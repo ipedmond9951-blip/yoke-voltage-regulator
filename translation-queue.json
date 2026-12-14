@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-surveillance-systems"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-telecom-towers"
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-traffic-systems"
     },
     {
@@ -11380,14 +11372,24 @@
     [
       "es",
       "avr-for-solar-power-systems"
-    ]
+    ],
+    {
+      "lang": "es",
+      "slug": "avr-for-surveillance-systems",
+      "ratio": 1.1901
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-telecom-towers",
+      "ratio": 1.1953
+    }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-for-pump-systems",
-      "avr-for-solar-power-systems"
+      "avr-for-surveillance-systems",
+      "avr-for-telecom-towers"
     ]
   }
 }
