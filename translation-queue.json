@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-beginners-complete-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-broadcasting-stations"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-cnc-machines"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-cold-storage-refrigeration"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-commercial-kitchens"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-data-centers-it-equipment"
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-dialysis-machines"
     },
     {
@@ -10863,11 +10839,13 @@
     },
     {
       "lang": "es",
-      "slug": "avr-case-study-cement-factory"
+      "slug": "avr-case-study-cement-factory",
+      "ratio": 1.1759
     },
     {
       "lang": "es",
-      "slug": "avr-case-study-data-center"
+      "slug": "avr-case-study-data-center",
+      "ratio": 1.1787
     },
     {
       "lang": "es",
@@ -10972,12 +10950,14 @@
     {
       "lang": "es",
       "slug": "avr-channel-conflict-guide",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1881
     },
     {
       "lang": "es",
       "slug": "avr-chinese-vs-western-brands",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1863
     },
     {
       "lang": "es",
@@ -10994,12 +10974,14 @@
     {
       "lang": "es",
       "slug": "avr-competitive-advantage",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1755
     },
     {
       "lang": "es",
       "slug": "avr-construction-site-guide",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1789
     },
     {
       "lang": "es",
@@ -11085,11 +11067,13 @@
     },
     {
       "lang": "es",
-      "slug": "avr-diy-maintenance-guide"
+      "slug": "avr-diy-maintenance-guide",
+      "ratio": 1.1896
     },
     {
       "lang": "es",
-      "slug": "avr-domestic-vs-industrial"
+      "slug": "avr-domestic-vs-industrial",
+      "ratio": 1.1897
     },
     {
       "lang": "es",
@@ -11153,11 +11137,13 @@
     },
     {
       "lang": "es",
-      "slug": "avr-energy-bill-reduction"
+      "slug": "avr-energy-bill-reduction",
+      "ratio": 1.1866
     },
     {
       "lang": "es",
-      "slug": "avr-energy-efficiency-money-savings"
+      "slug": "avr-energy-efficiency-money-savings",
+      "ratio": 1.1823
     },
     {
       "lang": "es",
@@ -11211,11 +11197,13 @@
     },
     {
       "lang": "es",
-      "slug": "avr-faq-capacity-sizing"
+      "slug": "avr-faq-capacity-sizing",
+      "ratio": 1.1727
     },
     {
       "lang": "es",
-      "slug": "avr-faq-compatibility"
+      "slug": "avr-faq-compatibility",
+      "ratio": 1.1605
     },
     {
       "lang": "es",
@@ -11346,7 +11334,37 @@
       "lang": "es",
       "slug": "avr-for-battery-chargers",
       "ratio": 1.1713
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-beginners-complete-guide",
+      "ratio": 1.1775
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-broadcasting-stations",
+      "ratio": 1.1841
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-cnc-machines",
+      "ratio": 1.1713
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-cold-storage-refrigeration",
+      "ratio": 1.1732
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-commercial-kitchens",
+      "ratio": 1.2088
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-data-centers-it-equipment",
+      "ratio": 1.2118
     }
   ],
-  "last_run": "2026-12-14T17:27:45Z"
+  "last_run": "2026-12-14T18:59:50Z"
 }
