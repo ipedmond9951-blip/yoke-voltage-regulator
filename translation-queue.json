@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-extreme-environment"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-fan-replacement"
-    },
-    {
-      "lang": "es",
       "slug": "avr-faq-applications"
     },
     {
@@ -11316,6 +11308,16 @@
       "lang": "es",
       "slug": "avr-export-import-guide",
       "ratio": 1.1925
+    },
+    {
+      "lang": "es",
+      "slug": "avr-extreme-environment",
+      "ratio": 1.1706
+    },
+    {
+      "lang": "es",
+      "slug": "avr-fan-replacement",
+      "ratio": 1.1807
     }
   ],
   "last_run": {
@@ -11323,9 +11325,9 @@
     "processed": 2,
     "lang": "es",
     "slugs": [
-      "avr-equipment-lifespan",
-      "avr-export-import-guide"
+      "avr-extreme-environment",
+      "avr-fan-replacement"
     ],
-    "pending_remaining": 2692
+    "pending_remaining": 2690
   }
 }
