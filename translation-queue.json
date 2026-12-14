@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-customer-support-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-customs-clearance-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-cybersecurity-power-systems"
     },
     {
@@ -11288,15 +11280,25 @@
       "lang": "es",
       "slug": "avr-customer-satisfaction",
       "ratio": 1.1924
+    },
+    {
+      "lang": "es",
+      "slug": "avr-customer-support-guide",
+      "ratio": 1.168
+    },
+    {
+      "lang": "es",
+      "slug": "avr-customs-clearance-guide",
+      "ratio": 1.176
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-crm-integration-guide",
-      "avr-customer-satisfaction"
+      "avr-customer-support-guide",
+      "avr-customs-clearance-guide"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio ~1.19); committed 235e85e; pushed to main. Build OK; wrangler deploy BLOCKED: Cloudflare OAuth token expired & cannot refresh in non-interactive mode — run `wrangler login` or set CLOUDFLARE_API_TOKEN, then redeploy."
+    "note": "2 es translated+verified (ratio 1.168/1.176); committed ddd0c7f; pushed to main (confirmed via ls-remote). cf:build OK (OpenNext build complete). wrangler deploy BLOCKED: Cloudflare OAuth expired & no CLOUDFLARE_API_TOKEN in non-interactive mode - run wrangler login or set CLOUDFLARE_API_TOKEN then redeploy."
   }
 }
