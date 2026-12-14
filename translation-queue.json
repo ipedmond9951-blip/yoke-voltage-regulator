@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-faq-installation"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-maintenance"
-    },
-    {
-      "lang": "es",
       "slug": "avr-faq-noise-problems"
     },
     {
@@ -11324,7 +11316,17 @@
       "lang": "es",
       "slug": "avr-faq-global-use",
       "ratio": 1.173
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-installation",
+      "ratio": 1.1958
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-maintenance",
+      "ratio": 1.1984
     }
   ],
-  "last_run": "2026-12-14T11:34:01Z"
+  "last_run": "2026-12-14T12:00:03Z"
 }
