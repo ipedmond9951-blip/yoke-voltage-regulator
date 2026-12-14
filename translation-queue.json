@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-email-marketing-campaign"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-employee-safety-value"
-    },
-    {
-      "lang": "es",
       "slug": "avr-energy-bill-reduction"
     },
     {
@@ -11308,15 +11300,26 @@
       "lang": "es",
       "slug": "avr-electronic-circuit-analysis",
       "ratio": 1.1894
+    },
+    {
+      "lang": "es",
+      "slug": "avr-email-marketing-campaign",
+      "ratio": 1.1783
+    },
+    {
+      "lang": "es",
+      "slug": "avr-employee-safety-value",
+      "ratio": 1.1893
     }
   ],
   "last_run": {
-    "run_date": "2026-12-13",
-    "processed": [
-      "avr-electrical-testing",
-      "avr-electronic-circuit-analysis"
-    ],
+    "date": "2026-12-13",
+    "processed": 2,
     "lang": "es",
-    "note": "2 es translated+verified (raw ratio 1.184/1.1894, stripped ~1.20) + committed 5ee45ba + pushed to origin/main; cf:build OK; wrangler deploy OK -> kk-electric.com (version e6172bcc-aa31-4c37-9ef3-cc55c388d617). pending=2702 done=97"
+    "slugs": [
+      "avr-email-marketing-campaign",
+      "avr-employee-safety-value"
+    ],
+    "pending_remaining": 2700
   }
 }
