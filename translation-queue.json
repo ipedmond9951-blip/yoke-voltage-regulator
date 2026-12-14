@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-cybersecurity-power-systems"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-data-analytics-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-dealer-distributor-guide"
     },
     {
@@ -11290,15 +11282,25 @@
       "lang": "es",
       "slug": "avr-customs-clearance-guide",
       "ratio": 1.176
+    },
+    {
+      "lang": "es",
+      "slug": "avr-cybersecurity-power-systems",
+      "ratio": 1.2045
+    },
+    {
+      "lang": "es",
+      "slug": "avr-data-analytics-guide",
+      "ratio": 1.2058
     }
   ],
   "last_run": {
     "run_date": "2026-12-13",
     "processed": [
-      "avr-customer-support-guide",
-      "avr-customs-clearance-guide"
+      "avr-cybersecurity-power-systems",
+      "avr-data-analytics-guide"
     ],
     "lang": "es",
-    "note": "2 es translated+verified (ratio 1.168/1.176); committed ddd0c7f; pushed to main (confirmed via ls-remote). cf:build OK (OpenNext build complete). wrangler deploy BLOCKED: Cloudflare OAuth expired & no CLOUDFLARE_API_TOKEN in non-interactive mode - run wrangler login or set CLOUDFLARE_API_TOKEN then redeploy."
+    "note": "2 es translated+verified (ratio 1.2045/1.2058); committed 3486163; pushed to main (ls-remote confirmed); cf:build OK (OpenNext build complete); wrangler deploy SUCCESS via host permissions (deployed kk-electric.com, version a524a412-077a-4e1a-a623-0117fdbd8cf7)."
   }
 }
