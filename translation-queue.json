@@ -16,54 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-price-kenya-tanzania"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-price-nigeria-ghana"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-price-per-kva-comparison"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-pricing-elasticity"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-pricing-trends-analysis"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-production-loss-prevention"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-productivity-gains"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-professional-maintenance"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-protection-circuits-explained"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-quality-improvement-roi"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-quantum-computing-power"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-quotation-automation"
-    },
-    {
-      "lang": "es",
       "slug": "avr-real-estate-developers"
     },
     {
@@ -11448,16 +11400,74 @@
       "lang": "es",
       "slug": "avr-price-comparison-guide",
       "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-price-nigeria-ghana"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-price-kenya-tanzania"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-price-per-kva-comparison",
+      "ratio": 1.1792
+    },
+    {
+      "lang": "es",
+      "slug": "avr-pricing-elasticity",
+      "ratio": 1.183
+    },
+    {
+      "lang": "es",
+      "slug": "avr-pricing-trends-analysis",
+      "ratio": 1.1761
+    },
+    {
+      "lang": "es",
+      "slug": "avr-production-loss-prevention",
+      "ratio": 1.1778
+    },
+    {
+      "lang": "es",
+      "slug": "avr-productivity-gains",
+      "ratio": 1.1897
+    },
+    {
+      "lang": "es",
+      "slug": "avr-professional-maintenance",
+      "ratio": 1.1899
+    },
+    {
+      "lang": "es",
+      "slug": "avr-protection-circuits-explained",
+      "ratio": 1.1899
+    },
+    {
+      "lang": "es",
+      "slug": "avr-quality-improvement-roi",
+      "ratio": 1.1961
+    },
+    {
+      "lang": "es",
+      "slug": "avr-quantum-computing-power",
+      "ratio": 1.1956
+    },
+    {
+      "lang": "es",
+      "slug": "avr-quotation-automation",
+      "ratio": 1.189
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-payback-period-calculation",
-      "avr-portable-vs-fixed"
+      "avr-quantum-computing-power",
+      "avr-quotation-automation"
     ]
   },
   "lastRun": "2026-12-15",
-  "lastRunNote": "translated 2 es articles to passing ratio (1.17, 1.16)"
+  "lastRunNote": "translated 2 es articles to passing ratio (1.1956, 1.189); pending head now avr-real-estate-developers"
 }
