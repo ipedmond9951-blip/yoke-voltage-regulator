@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-frequency-regulation"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-fuse-replacement"
-    },
-    {
-      "lang": "es",
       "slug": "avr-future-smart-grid-integration"
     },
     {
@@ -11388,14 +11380,24 @@
       "lang": "es",
       "slug": "avr-freight-container-guide",
       "ratio": 1.1735
+    },
+    {
+      "lang": "es",
+      "slug": "avr-frequency-regulation",
+      "ratio": 1.1859
+    },
+    {
+      "lang": "es",
+      "slug": "avr-fuse-replacement",
+      "ratio": 1.1891
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-for-xray-equipment",
-      "avr-freight-container-guide"
+      "avr-frequency-regulation",
+      "avr-fuse-replacement"
     ]
   }
 }
