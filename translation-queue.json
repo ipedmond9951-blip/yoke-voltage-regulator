@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-in-healthcare-medical-equipment"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-in-hot-climate-conditions"
-    },
-    {
-      "lang": "es",
       "slug": "avr-india-manufacturing-hub"
     },
     {
@@ -11402,14 +11394,24 @@
       "lang": "es",
       "slug": "avr-import-export-regulations",
       "ratio": 1.1779
+    },
+    {
+      "lang": "es",
+      "slug": "avr-in-healthcare-medical-equipment",
+      "ratio": 1.186
+    },
+    {
+      "lang": "es",
+      "slug": "avr-in-hot-climate-conditions",
+      "ratio": 1.175
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-hyperscale-data-center",
-      "avr-import-export-regulations"
+      "avr-in-healthcare-medical-equipment",
+      "avr-in-hot-climate-conditions"
     ]
   }
 }
