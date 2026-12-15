@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-xray-equipment"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-freight-container-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-frequency-regulation"
     },
     {
@@ -11386,14 +11378,24 @@
       "lang": "es",
       "slug": "avr-for-welding-equipment",
       "ratio": 1.1687
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-xray-equipment",
+      "ratio": 1.1748
+    },
+    {
+      "lang": "es",
+      "slug": "avr-freight-container-guide",
+      "ratio": 1.1735
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-for-water-pumping-systems",
-      "avr-for-welding-equipment"
+      "avr-for-xray-equipment",
+      "avr-freight-container-guide"
     ]
   }
 }
