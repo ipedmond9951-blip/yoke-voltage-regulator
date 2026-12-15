@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-traffic-systems"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-ups-systems"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-water-pumping-systems"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-welding-equipment"
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-xray-equipment"
     },
     {
@@ -11382,14 +11366,34 @@
       "lang": "es",
       "slug": "avr-for-telecom-towers",
       "ratio": 1.1953
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-traffic-systems",
+      "ratio": 1.179
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-ups-systems",
+      "ratio": 1.179
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-water-pumping-systems",
+      "ratio": 1.1675
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-welding-equipment",
+      "ratio": 1.1687
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-for-surveillance-systems",
-      "avr-for-telecom-towers"
+      "avr-for-water-pumping-systems",
+      "avr-for-welding-equipment"
     ]
   }
 }
