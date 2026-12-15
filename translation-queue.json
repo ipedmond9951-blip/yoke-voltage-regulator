@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-india-manufacturing-hub"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-indicator-light-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-industrial-automation"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-industry-regulations"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-infrastructure-growth"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-input-voltage-range-explained"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-installation-mistakes-to-avoid"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-insurance-coverage-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-insurance-guide"
     },
     {
@@ -10482,6 +10450,16 @@
   "done": [
     {
       "lang": "es",
+      "slug": "avr-installation-mistakes-to-avoid",
+      "ratio": 1.1569
+    },
+    {
+      "lang": "es",
+      "slug": "avr-insurance-coverage-guide",
+      "ratio": 1.1529
+    },
+    {
+      "lang": "es",
       "slug": "central-africa-avr-trade",
       "ratio": 0.8131
     },
@@ -11236,12 +11214,14 @@
     {
       "lang": "es",
       "slug": "avr-for-generator-sets",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1749
     },
     {
       "lang": "es",
       "slug": "avr-for-hvac-systems",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1791
     },
     {
       "lang": "es",
@@ -11277,14 +11257,16 @@
       "status": "done",
       "ratio": 1.1748
     },
-    [
-      "es",
-      "avr-for-pump-systems"
-    ],
-    [
-      "es",
-      "avr-for-solar-power-systems"
-    ],
+    {
+      "lang": "es",
+      "slug": "avr-for-pump-systems",
+      "ratio": 1.1603
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-solar-power-systems",
+      "ratio": 1.1627
+    },
     {
       "lang": "es",
       "slug": "avr-for-surveillance-systems",
@@ -11348,22 +11330,26 @@
     {
       "lang": "es",
       "slug": "avr-government-procurement-guide",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1684
     },
     {
       "lang": "es",
       "slug": "avr-green-manufacturing",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1674
     },
     {
       "lang": "es",
       "slug": "avr-grounding-requirements",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1806
     },
     {
       "lang": "es",
       "slug": "avr-gym-fitness-center-guide",
-      "status": "done"
+      "status": "done",
+      "ratio": 1.1788
     },
     {
       "lang": "es",
@@ -11404,14 +11390,44 @@
       "lang": "es",
       "slug": "avr-in-hot-climate-conditions",
       "ratio": 1.175
+    },
+    {
+      "lang": "es",
+      "slug": "avr-india-manufacturing-hub",
+      "ratio": 1.1732
+    },
+    {
+      "lang": "es",
+      "slug": "avr-indicator-light-guide",
+      "ratio": 1.1732
+    },
+    {
+      "lang": "es",
+      "slug": "avr-industrial-automation",
+      "ratio": 1.2089
+    },
+    {
+      "lang": "es",
+      "slug": "avr-industry-regulations",
+      "ratio": 1.2056
+    },
+    {
+      "lang": "es",
+      "slug": "avr-infrastructure-growth",
+      "ratio": 1.1961
+    },
+    {
+      "lang": "es",
+      "slug": "avr-input-voltage-range-explained",
+      "ratio": 1.1917
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-in-healthcare-medical-equipment",
-      "avr-in-hot-climate-conditions"
+      "avr-installation-mistakes-to-avoid",
+      "avr-insurance-coverage-guide"
     ]
   }
 }
