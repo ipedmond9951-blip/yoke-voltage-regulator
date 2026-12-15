@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-online-vs-local-brand"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-online-vs-local-purchase"
-    },
-    {
-      "lang": "es",
       "slug": "avr-output-voltage-accuracy"
     },
     {
@@ -11440,14 +11432,24 @@
       "lang": "es",
       "slug": "avr-noise-reduction-technology",
       "ratio": 1.181
+    },
+    {
+      "lang": "es",
+      "slug": "avr-online-vs-local-brand",
+      "ratio": 1.171
+    },
+    {
+      "lang": "es",
+      "slug": "avr-online-vs-local-purchase",
+      "ratio": 1.1795
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-noise-problem-solutions",
-      "avr-noise-reduction-technology"
+      "avr-online-vs-local-brand",
+      "avr-online-vs-local-purchase"
     ]
   }
 }
