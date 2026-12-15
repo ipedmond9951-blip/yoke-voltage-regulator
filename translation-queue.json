@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-real-estate-developers"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-recycling-disposal"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-reduced-stress-maintenance"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-regulatory-compliance-savings"
-    },
-    {
-      "lang": "es",
       "slug": "avr-relay-replacement-guide"
     },
     {
@@ -11458,16 +11442,36 @@
       "lang": "es",
       "slug": "avr-quotation-automation",
       "ratio": 1.189
+    },
+    {
+      "lang": "es",
+      "slug": "avr-real-estate-developers",
+      "ratio": 1.1859
+    },
+    {
+      "lang": "es",
+      "slug": "avr-recycling-disposal",
+      "ratio": 1.1879
+    },
+    {
+      "lang": "es",
+      "slug": "avr-reduced-stress-maintenance",
+      "ratio": 1.1889
+    },
+    {
+      "lang": "es",
+      "slug": "avr-regulatory-compliance-savings",
+      "ratio": 1.1796
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-quantum-computing-power",
-      "avr-quotation-automation"
+      "avr-reduced-stress-maintenance",
+      "avr-regulatory-compliance-savings"
     ]
   },
   "lastRun": "2026-12-15",
-  "lastRunNote": "translated 2 es articles to passing ratio (1.1956, 1.189); pending head now avr-real-estate-developers"
+  "lastRunNote": "translated 2 es articles to passing ratio (1.1889, 1.1796); pending head now avr-relay-replacement-guide"
 }
