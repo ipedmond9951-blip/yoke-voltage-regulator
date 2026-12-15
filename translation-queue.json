@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-leasing-financing-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-legal-compliance-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-life-expectancy-guide"
     },
     {
@@ -11424,14 +11416,24 @@
       "lang": "es",
       "slug": "avr-lead-time-reduction",
       "ratio": 1.1749
+    },
+    {
+      "lang": "es",
+      "slug": "avr-leasing-financing-guide",
+      "ratio": 1.1836
+    },
+    {
+      "lang": "es",
+      "slug": "avr-legal-compliance-guide",
+      "ratio": 1.1844
     }
   ],
   "last_run": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-iso9001-manufacturer-guide",
-      "avr-lead-time-reduction"
+      "avr-leasing-financing-guide",
+      "avr-legal-compliance-guide"
     ]
   }
 }
