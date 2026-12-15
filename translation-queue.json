@@ -16,78 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-renewable-energy-systems-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-rental-vs-purchase"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-repair-cost-reduction"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-replacement-vs-repair"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-reseller-program-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-response-time-comparison"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-retail-distribution-channels"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-return-policy-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-risk-management-value"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-roi-calculation-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-safety-precautions"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-sales-incentive-plan"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-school-university-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-seasonal-demand-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-serial-number-lookup"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-servo-motor-regulation"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-single-phase-vs-three-phase"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-size-comparison-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-smart-city-power"
     },
     {
@@ -11468,16 +11396,108 @@
       "lang": "es",
       "slug": "avr-renewable-energy-synergy",
       "ratio": 1.1823
+    },
+    {
+      "lang": "es",
+      "slug": "avr-renewable-energy-systems-guide",
+      "ratio": 1.1817
+    },
+    {
+      "lang": "es",
+      "slug": "avr-rental-vs-purchase",
+      "ratio": 1.1754
+    },
+    {
+      "lang": "es",
+      "slug": "avr-repair-cost-reduction",
+      "ratio": 1.1899
+    },
+    {
+      "lang": "es",
+      "slug": "avr-replacement-vs-repair",
+      "ratio": 1.1817
+    },
+    {
+      "lang": "es",
+      "slug": "avr-reseller-program-guide",
+      "ratio": 1.1798
+    },
+    {
+      "lang": "es",
+      "slug": "avr-response-time-comparison",
+      "ratio": 1.1876
+    },
+    {
+      "lang": "es",
+      "slug": "avr-retail-distribution-channels",
+      "ratio": 1.172
+    },
+    {
+      "lang": "es",
+      "slug": "avr-return-policy-guide",
+      "ratio": 1.171
+    },
+    {
+      "lang": "es",
+      "slug": "avr-risk-management-value",
+      "ratio": 1.162
+    },
+    {
+      "lang": "es",
+      "slug": "avr-roi-calculation-guide",
+      "ratio": 1.158
+    },
+    {
+      "lang": "es",
+      "slug": "avr-safety-precautions",
+      "ratio": 1.166
+    },
+    {
+      "lang": "es",
+      "slug": "avr-sales-incentive-plan",
+      "ratio": 1.169
+    },
+    {
+      "lang": "es",
+      "slug": "avr-school-university-guide",
+      "ratio": 1.1958
+    },
+    {
+      "lang": "es",
+      "slug": "avr-seasonal-demand-guide",
+      "ratio": 1.2027
+    },
+    {
+      "lang": "es",
+      "slug": "avr-serial-number-lookup",
+      "ratio": 1.1788
+    },
+    {
+      "lang": "es",
+      "slug": "avr-servo-motor-regulation",
+      "ratio": 1.1745
+    },
+    {
+      "lang": "es",
+      "slug": "avr-single-phase-vs-three-phase",
+      "ratio": 1.1586
+    },
+    {
+      "lang": "es",
+      "slug": "avr-size-comparison-guide",
+      "ratio": 1.168
     }
   ],
   "last_run": {
     "date": "2026-12-15",
+    "processed": [
+      "avr-single-phase-vs-three-phase",
+      "avr-size-comparison-guide"
+    ],
     "lang": "es",
-    "completed": [
-      "avr-relay-vs-servo",
-      "avr-renewable-energy-synergy"
-    ]
+    "note": "2 articles translated to passing ratio (1.1586, 1.1680)"
   },
-  "lastRun": "2026-12-15",
-  "lastRunNote": "translated 2 es articles to passing ratio (1.1797, 1.1823)"
+  "lastRun": 259,
+  "lastRunNote": "translated 2 es articles (avr-single-phase-vs-three-phase, avr-size-comparison-guide) to passing ratio (1.1586, 1.1680)",
+  "lastRunAt": "2026-12-15T15:00:00"
 }
