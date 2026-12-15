@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-power-factor-correction"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-price-comparison-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-price-kenya-tanzania"
     },
     {
@@ -11446,6 +11438,16 @@
       "lang": "es",
       "slug": "avr-portable-vs-fixed",
       "ratio": 1.1726
+    },
+    {
+      "lang": "es",
+      "slug": "avr-power-factor-correction",
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-price-comparison-guide",
+      "status": "done"
     }
   ],
   "last_run": {
@@ -11455,5 +11457,7 @@
       "avr-payback-period-calculation",
       "avr-portable-vs-fixed"
     ]
-  }
+  },
+  "lastRun": "2026-12-15",
+  "lastRunNote": "translated 2 es articles to passing ratio (1.17, 1.16)"
 }
