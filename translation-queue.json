@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-grounding-requirements"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-gym-fitness-center-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-harmonic-distortion-analysis"
     },
     {
@@ -11394,14 +11386,24 @@
       "lang": "es",
       "slug": "avr-green-manufacturing",
       "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-grounding-requirements",
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-gym-fitness-center-guide",
+      "status": "done"
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-future-smart-grid-integration",
-      "avr-google-ads-guide"
+      "avr-grounding-requirements",
+      "avr-gym-fitness-center-guide"
     ]
   }
 }
