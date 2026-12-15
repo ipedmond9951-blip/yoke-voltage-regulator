@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-future-smart-grid-integration"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-google-ads-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-government-procurement-guide"
     },
     {
@@ -11390,14 +11382,24 @@
       "lang": "es",
       "slug": "avr-fuse-replacement",
       "ratio": 1.1891
+    },
+    {
+      "lang": "es",
+      "slug": "avr-future-smart-grid-integration",
+      "ratio": 1.1456
+    },
+    {
+      "lang": "es",
+      "slug": "avr-google-ads-guide",
+      "ratio": 1.1504
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-frequency-regulation",
-      "avr-fuse-replacement"
+      "avr-future-smart-grid-integration",
+      "avr-google-ads-guide"
     ]
   }
 }
