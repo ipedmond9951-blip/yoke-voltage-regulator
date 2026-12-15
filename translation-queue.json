@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-insurance-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-insurance-premium-savings"
-    },
-    {
-      "lang": "es",
       "slug": "avr-inventory-management"
     },
     {
@@ -11420,14 +11412,22 @@
       "lang": "es",
       "slug": "avr-input-voltage-range-explained",
       "ratio": 1.1917
+    },
+    {
+      "lang": "es",
+      "slug": "avr-insurance-guide"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-insurance-premium-savings"
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-installation-mistakes-to-avoid",
-      "avr-insurance-coverage-guide"
+      "avr-insurance-guide",
+      "avr-insurance-premium-savings"
     ]
   }
 }
