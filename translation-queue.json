@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-medical-robotic-surgery"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-microgrid-applications"
-    },
-    {
-      "lang": "es",
       "slug": "avr-net-zero-buildings"
     },
     {
@@ -11432,14 +11424,24 @@
       "lang": "es",
       "slug": "avr-market-competitive-landscape",
       "ratio": 1.179
+    },
+    {
+      "lang": "es",
+      "slug": "avr-medical-robotic-surgery",
+      "ratio": 1.177
+    },
+    {
+      "lang": "es",
+      "slug": "avr-microgrid-applications",
+      "ratio": 1.1775
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-maintenance-troubleshooting-guide",
-      "avr-market-competitive-landscape"
+      "avr-medical-robotic-surgery",
+      "avr-microgrid-applications"
     ]
   }
 }
