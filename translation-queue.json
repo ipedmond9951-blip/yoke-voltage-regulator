@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-net-zero-buildings"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-new-product-launch"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-new-vs-refurbished"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-nigeria-market-opportunity"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-noise-problem-solutions"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-noise-reduction-technology"
-    },
-    {
-      "lang": "es",
       "slug": "avr-online-vs-local-brand"
     },
     {
@@ -11434,14 +11410,44 @@
       "lang": "es",
       "slug": "avr-microgrid-applications",
       "ratio": 1.1775
+    },
+    {
+      "lang": "es",
+      "slug": "avr-net-zero-buildings",
+      "ratio": 1.179
+    },
+    {
+      "lang": "es",
+      "slug": "avr-new-product-launch",
+      "ratio": 1.181
+    },
+    {
+      "lang": "es",
+      "slug": "avr-new-vs-refurbished",
+      "ratio": 1.1768
+    },
+    {
+      "lang": "es",
+      "slug": "avr-nigeria-market-opportunity",
+      "ratio": 1.1675
+    },
+    {
+      "lang": "es",
+      "slug": "avr-noise-problem-solutions",
+      "ratio": 1.178
+    },
+    {
+      "lang": "es",
+      "slug": "avr-noise-reduction-technology",
+      "ratio": 1.181
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-medical-robotic-surgery",
-      "avr-microgrid-applications"
+      "avr-noise-problem-solutions",
+      "avr-noise-reduction-technology"
     ]
   }
 }
