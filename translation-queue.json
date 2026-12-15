@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-life-expectancy-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-linkedin-b2b-marketing"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-load-capacity-explained"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-maintenance-cost-analysis"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-maintenance-troubleshooting-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-market-competitive-landscape"
-    },
-    {
-      "lang": "es",
       "slug": "avr-medical-robotic-surgery"
     },
     {
@@ -11426,14 +11402,44 @@
       "lang": "es",
       "slug": "avr-legal-compliance-guide",
       "ratio": 1.1844
+    },
+    {
+      "lang": "es",
+      "slug": "avr-life-expectancy-guide",
+      "ratio": 1.1908
+    },
+    {
+      "lang": "es",
+      "slug": "avr-linkedin-b2b-marketing",
+      "ratio": 1.195
+    },
+    {
+      "lang": "es",
+      "slug": "avr-load-capacity-explained",
+      "ratio": 1.157
+    },
+    {
+      "lang": "es",
+      "slug": "avr-maintenance-cost-analysis",
+      "ratio": 1.159
+    },
+    {
+      "lang": "es",
+      "slug": "avr-maintenance-troubleshooting-guide",
+      "ratio": 1.1763
+    },
+    {
+      "lang": "es",
+      "slug": "avr-market-competitive-landscape",
+      "ratio": 1.179
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-leasing-financing-guide",
-      "avr-legal-compliance-guide"
+      "avr-maintenance-troubleshooting-guide",
+      "avr-market-competitive-landscape"
     ]
   }
 }
