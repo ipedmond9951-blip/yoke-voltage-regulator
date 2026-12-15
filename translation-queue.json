@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-relay-replacement-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-relay-switching-technology"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-relay-vs-servo"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-renewable-energy-synergy"
-    },
-    {
-      "lang": "es",
       "slug": "avr-renewable-energy-systems-guide"
     },
     {
@@ -11462,16 +11446,38 @@
       "lang": "es",
       "slug": "avr-regulatory-compliance-savings",
       "ratio": 1.1796
+    },
+    {
+      "lang": "es",
+      "slug": "avr-relay-replacement-guide",
+      "ratio": 1.1755,
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-relay-switching-technology",
+      "ratio": 1.1696,
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-relay-vs-servo",
+      "ratio": 1.1797
+    },
+    {
+      "lang": "es",
+      "slug": "avr-renewable-energy-synergy",
+      "ratio": 1.1823
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-reduced-stress-maintenance",
-      "avr-regulatory-compliance-savings"
+      "avr-relay-vs-servo",
+      "avr-renewable-energy-synergy"
     ]
   },
   "lastRun": "2026-12-15",
-  "lastRunNote": "translated 2 es articles to passing ratio (1.1889, 1.1796); pending head now avr-relay-replacement-guide"
+  "lastRunNote": "translated 2 es articles to passing ratio (1.1797, 1.1823)"
 }
