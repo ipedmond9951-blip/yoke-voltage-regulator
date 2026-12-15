@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-output-voltage-accuracy"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-overheating-solutions"
-    },
-    {
-      "lang": "es",
       "slug": "avr-payback-period-calculation"
     },
     {
@@ -11442,14 +11434,24 @@
       "lang": "es",
       "slug": "avr-online-vs-local-purchase",
       "ratio": 1.1795
+    },
+    {
+      "lang": "es",
+      "slug": "avr-output-voltage-accuracy",
+      "ratio": 1.1776
+    },
+    {
+      "lang": "es",
+      "slug": "avr-overheating-solutions",
+      "ratio": 1.1824
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-online-vs-local-brand",
-      "avr-online-vs-local-purchase"
+      "avr-output-voltage-accuracy",
+      "avr-overheating-solutions"
     ]
   }
 }
