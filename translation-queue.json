@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-harmonic-distortion-analysis"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-heat-dissipation-design"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-heavy-duty-vs-regular"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-hotel-resort-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-hyperscale-data-center"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-import-export-regulations"
-    },
-    {
-      "lang": "es",
       "slug": "avr-in-healthcare-medical-equipment"
     },
     {
@@ -11396,14 +11372,44 @@
       "lang": "es",
       "slug": "avr-gym-fitness-center-guide",
       "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-harmonic-distortion-analysis",
+      "ratio": 1.174
+    },
+    {
+      "lang": "es",
+      "slug": "avr-heat-dissipation-design",
+      "ratio": 1.1757
+    },
+    {
+      "lang": "es",
+      "slug": "avr-heavy-duty-vs-regular",
+      "ratio": 1.1953
+    },
+    {
+      "lang": "es",
+      "slug": "avr-hotel-resort-guide",
+      "ratio": 1.195
+    },
+    {
+      "lang": "es",
+      "slug": "avr-hyperscale-data-center",
+      "ratio": 1.1753
+    },
+    {
+      "lang": "es",
+      "slug": "avr-import-export-regulations",
+      "ratio": 1.1779
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-grounding-requirements",
-      "avr-gym-fitness-center-guide"
+      "avr-hyperscale-data-center",
+      "avr-import-export-regulations"
     ]
   }
 }
