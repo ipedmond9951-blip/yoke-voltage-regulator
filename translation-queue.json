@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-inventory-management"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-iot-monitoring-systems"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-iso9001-manufacturer-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-lead-time-reduction"
-    },
-    {
-      "lang": "es",
       "slug": "avr-leasing-financing-guide"
     },
     {
@@ -11420,14 +11404,34 @@
     {
       "lang": "es",
       "slug": "avr-insurance-premium-savings"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-inventory-management",
+      "ratio": 1.2048
+    },
+    {
+      "lang": "es",
+      "slug": "avr-iot-monitoring-systems",
+      "ratio": 1.1981
+    },
+    {
+      "lang": "es",
+      "slug": "avr-iso9001-manufacturer-guide",
+      "ratio": 1.1803
+    },
+    {
+      "lang": "es",
+      "slug": "avr-lead-time-reduction",
+      "ratio": 1.1749
     }
   ],
   "last_run": {
     "date": "2026-12-14",
     "lang": "es",
     "completed": [
-      "avr-insurance-guide",
-      "avr-insurance-premium-savings"
+      "avr-iso9001-manufacturer-guide",
+      "avr-lead-time-reduction"
     ]
   }
 }
