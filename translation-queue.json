@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-payback-period-calculation"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-portable-vs-fixed"
-    },
-    {
-      "lang": "es",
       "slug": "avr-power-factor-correction"
     },
     {
@@ -11444,14 +11436,24 @@
       "lang": "es",
       "slug": "avr-overheating-solutions",
       "ratio": 1.1824
+    },
+    {
+      "lang": "es",
+      "slug": "avr-payback-period-calculation",
+      "ratio": 1.1773
+    },
+    {
+      "lang": "es",
+      "slug": "avr-portable-vs-fixed",
+      "ratio": 1.1726
     }
   ],
   "last_run": {
     "date": "2026-12-15",
     "lang": "es",
     "completed": [
-      "avr-output-voltage-accuracy",
-      "avr-overheating-solutions"
+      "avr-payback-period-calculation",
+      "avr-portable-vs-fixed"
     ]
   }
 }
