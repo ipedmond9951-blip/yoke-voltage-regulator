@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-smart-city-power"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-smart-grid-integration"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-social-media-strategy"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-solar-rated-vs-standard"
-    },
-    {
-      "lang": "es",
       "slug": "avr-south-africa-import-guide"
     },
     {
@@ -11486,18 +11470,35 @@
       "lang": "es",
       "slug": "avr-size-comparison-guide",
       "ratio": 1.168
+    },
+    {
+      "lang": "es",
+      "slug": "avr-smart-city-power",
+      "ratio": 1.1893
+    },
+    {
+      "lang": "es",
+      "slug": "avr-smart-grid-integration",
+      "ratio": 1.186
+    },
+    {
+      "lang": "es",
+      "slug": "avr-social-media-strategy"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-solar-rated-vs-standard"
     }
   ],
   "last_run": {
     "date": "2026-12-15",
-    "processed": [
-      "avr-single-phase-vs-three-phase",
-      "avr-size-comparison-guide"
-    ],
     "lang": "es",
-    "note": "2 articles translated to passing ratio (1.1586, 1.1680)"
+    "processed": [
+      "avr-smart-city-power",
+      "avr-smart-grid-integration"
+    ]
   },
-  "lastRun": 259,
-  "lastRunNote": "translated 2 es articles (avr-single-phase-vs-three-phase, avr-size-comparison-guide) to passing ratio (1.1586, 1.1680)",
-  "lastRunAt": "2026-12-15T15:00:00"
+  "lastRun": "2026-12-15T15:58:31.723063",
+  "lastRunNote": "Translated 2 es articles to passing ratio (1.16); committed 231b3c0, built and deployed to Cloudflare (version 21ce5136).",
+  "lastRunAt": "2026-12-15T15:30:00"
 }
