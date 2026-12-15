@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-government-procurement-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-green-manufacturing"
-    },
-    {
-      "lang": "es",
       "slug": "avr-grounding-requirements"
     },
     {
@@ -11392,6 +11384,16 @@
       "lang": "es",
       "slug": "avr-google-ads-guide",
       "ratio": 1.1504
+    },
+    {
+      "lang": "es",
+      "slug": "avr-government-procurement-guide",
+      "status": "done"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-green-manufacturing",
+      "status": "done"
     }
   ],
   "last_run": {
