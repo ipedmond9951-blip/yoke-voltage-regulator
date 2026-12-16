@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-autonomous-vehicles"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-blockchain-quality-tracking"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-brand-reputation-value"
     },
     {
@@ -11564,10 +11556,20 @@
       "lang": "fr",
       "slug": "avr-automatic-vs-manual-regulator",
       "ratio": 1.1824
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-autonomous-vehicles",
+      "ratio": 1.2143
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-blockchain-quality-tracking",
+      "ratio": 1.2149
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated fr/avr-automatic-manual-mode (ratio 1.1885) and fr/avr-automatic-vs-manual-regulator (ratio 1.1824)",
+  "lastRunNote": "Translated fr/avr-autonomous-vehicles (ratio 1.2143) and fr/avr-blockchain-quality-tracking (ratio 1.2149); committed 955dd94, deployed version 7312f1c3",
   "lastRunAt": "2026-12-16"
 }
