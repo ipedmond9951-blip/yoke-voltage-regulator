@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-brand-reputation-value"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-budget-guide-affordable-protection"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-budget-vs-premium"
     },
     {
@@ -11566,10 +11558,20 @@
       "lang": "fr",
       "slug": "avr-blockchain-quality-tracking",
       "ratio": 1.2149
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-brand-reputation-value",
+      "ratio": 1.2083
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-budget-guide-affordable-protection",
+      "ratio": 1.1983
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated fr/avr-autonomous-vehicles (ratio 1.2143) and fr/avr-blockchain-quality-tracking (ratio 1.2149); committed 955dd94, deployed version 7312f1c3",
+  "lastRunNote": "Translated fr/avr-brand-reputation-value (ratio 1.2083) and fr/avr-budget-guide-affordable-protection (ratio 1.1983); committed 303c4dd, deployed version eefa7512-1fc2-48b0-805e-e0eba9a2541b",
   "lastRunAt": "2026-12-16"
 }
