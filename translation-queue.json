@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "voltage-regulation-telecommunications"
-    },
-    {
-      "lang": "es",
-      "slug": "voltage-regulation-television-film-production"
-    },
-    {
-      "lang": "es",
       "slug": "west-africa-avr-trade"
     },
     {
@@ -11550,10 +11542,20 @@
       "lang": "es",
       "slug": "voltage-fluctuations-causes-solutions",
       "ratio": 1.2079
+    },
+    {
+      "lang": "es",
+      "slug": "voltage-regulation-telecommunications",
+      "ratio": 1.1766
+    },
+    {
+      "lang": "es",
+      "slug": "voltage-regulation-television-film-production",
+      "ratio": 1.1767
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated 2 es articles (understanding-avr-warranty-terms, voltage-fluctuations-causes-solutions) to passing ratio (1.1927, 1.2079). Committed, pushed, built and deployed via wrangler to kk-electric.com.",
+  "lastRunNote": "Translated 2 es articles (voltage-regulation-telecommunications, voltage-regulation-television-film-production) to passing ratio (1.1766, 1.1767). Committed, pushed, built and deployed via wrangler.",
   "lastRunAt": "2026-12-16"
 }
