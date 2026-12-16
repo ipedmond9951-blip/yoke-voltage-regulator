@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-5g-telecommunications"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-affiliate-marketing-guide"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-africa-manufacturing-trend"
     },
     {
@@ -11556,10 +11548,20 @@
       "lang": "fr",
       "slug": "african-avr-market-analysis",
       "ratio": 1.1937
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-5g-telecommunications",
+      "ratio": 1.195
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-affiliate-marketing-guide",
+      "ratio": 1.1966
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated es/yoke-avr-installation-guide (ratio 1.1860) and fr/african-avr-market-analysis (ratio 1.1937) to passing ratio. es queue now empty; fr pipeline started.",
+  "lastRunNote": "Translated fr/avr-5g-telecommunications (ratio 1.195) and fr/avr-affiliate-marketing-guide (ratio 1.1966) to passing ratio. Built and deployed to Cloudflare. fr done now 14; next fr pending slug avr-africa-manufacturing-trend.",
   "lastRunAt": "2026-12-16"
 }
