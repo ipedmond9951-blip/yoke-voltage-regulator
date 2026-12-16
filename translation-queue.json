@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-space-applications"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-storage-guidelines"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-supply-chain-resilience"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-svc-vs-tnd-series"
-    },
-    {
-      "lang": "es",
       "slug": "avr-tax-planning-guide"
     },
     {
@@ -11488,10 +11472,30 @@
     {
       "lang": "es",
       "slug": "avr-spa-salon-guide"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-space-applications",
+      "ratio": 1.1756
+    },
+    {
+      "lang": "es",
+      "slug": "avr-storage-guidelines",
+      "ratio": 1.1719
+    },
+    {
+      "lang": "es",
+      "slug": "avr-supply-chain-resilience",
+      "ratio": 1.195
+    },
+    {
+      "lang": "es",
+      "slug": "avr-svc-vs-tnd-series",
+      "ratio": 1.1869
     }
   ],
   "last_run": "2026-12-15",
   "lastRun": "2026-12-15",
-  "lastRunNote": "Translated 2 es articles (avr-south-africa-import-guide, avr-spa-salon-guide) to ratio ~1.18; committed c0ac561, deployed to Cloudflare (version c28ee230).",
-  "lastRunAt": "2026-12-15T16:28:48.930786"
+  "lastRunNote": "Translated 2 es articles (avr-supply-chain-resilience, avr-svc-vs-tnd-series) to ratio ~1.19; committed d99aaa9, deployed to Cloudflare (version a34c4a89).",
+  "lastRunAt": "2026-12-15T17:29:35.133814"
 }
