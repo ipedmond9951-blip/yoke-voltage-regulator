@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-tax-planning-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-technology-evolution"
-    },
-    {
-      "lang": "es",
       "slug": "avr-tender-government-procurement"
     },
     {
@@ -11492,10 +11484,22 @@
       "lang": "es",
       "slug": "avr-svc-vs-tnd-series",
       "ratio": 1.1869
+    },
+    {
+      "lang": "es",
+      "slug": "avr-tax-planning-guide",
+      "ratio": 1.179,
+      "completedAt": "2026-12-15"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-technology-evolution",
+      "ratio": 1.163,
+      "completedAt": "2026-12-15"
     }
   ],
   "last_run": "2026-12-15",
   "lastRun": "2026-12-15",
-  "lastRunNote": "Translated 2 es articles (avr-supply-chain-resilience, avr-svc-vs-tnd-series) to ratio ~1.19; committed d99aaa9, deployed to Cloudflare (version a34c4a89).",
-  "lastRunAt": "2026-12-15T17:29:35.133814"
+  "lastRunNote": "Translated 2 es articles (avr-tax-planning-guide, avr-technology-evolution) to ratio ~1.17; committed 8fd73de, deployed to Cloudflare (version a64f5016).",
+  "lastRunAt": "2026-12-16T01:59:01.858853Z"
 }
