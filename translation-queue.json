@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-tripping-causes-solutions"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-troubleshooting-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-understanding-response-time"
     },
     {
@@ -11508,10 +11500,20 @@
       "lang": "es",
       "slug": "avr-transport-handling",
       "ratio": 1.179
+    },
+    {
+      "lang": "es",
+      "slug": "avr-tripping-causes-solutions",
+      "ratio": 1.1691
+    },
+    {
+      "lang": "es",
+      "slug": "avr-troubleshooting-guide",
+      "ratio": 1.1708
     }
   ],
   "last_run": "2026-12-15",
   "lastRun": "2026-12-15",
-  "lastRunNote": "Translated 2 es articles (avr-transformer-technology-guide, avr-transport-handling) to passing ratio ~1.18; committed, built, deployed.",
-  "lastRunAt": "2026-12-16T04:26:54.636236+00:00"
+  "lastRunNote": "Translated 2 es articles (avr-tripping-causes-solutions, avr-troubleshooting-guide) to passing ratio ~1.17; committed, built, deployed to kk-electric.com.",
+  "lastRunAt": "2026-12-16T05:01:53.033577+00:00"
 }
