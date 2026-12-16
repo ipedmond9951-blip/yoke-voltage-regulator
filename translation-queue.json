@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-case-study-glass-factory"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-hotel-chain"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-case-study-ice-factory"
     },
     {
@@ -11580,10 +11572,20 @@
       "lang": "fr",
       "slug": "avr-case-study-ghanaian-school",
       "ratio": 1.2123
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-hotel-chain",
+      "ratio": 1.2176
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-glass-factory",
+      "ratio": 1.2176
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated fr/avr-case-study-fish-processing (ratio 1.2222) and fr/avr-case-study-ghanaian-school (ratio 1.2123); committed, built and deployed to kk-electric.com.",
+  "lastRunNote": "Translated fr/avr-case-study-glass-factory (ratio 1.2176) and fr/avr-case-study-hotel-chain (ratio 1.2176); committed, built and deployed to kk-electric.com.",
   "lastRunAt": "2026-12-16"
 }
