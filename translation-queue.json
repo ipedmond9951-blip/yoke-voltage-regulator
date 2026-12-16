@@ -16,46 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "protecting-sensitive-equipment"
-    },
-    {
-      "lang": "es",
-      "slug": "signs-your-avr-needs-replacement"
-    },
-    {
-      "lang": "es",
-      "slug": "south-america-avr-market"
-    },
-    {
-      "lang": "es",
-      "slug": "south-asia-avr-market"
-    },
-    {
-      "lang": "es",
-      "slug": "southeast-asia-avr-market"
-    },
-    {
-      "lang": "es",
-      "slug": "southern-africa-avr-trade"
-    },
-    {
-      "lang": "es",
-      "slug": "surge-protector-vs-avr-differences"
-    },
-    {
-      "lang": "es",
-      "slug": "svc-vs-tnd-series-comparison"
-    },
-    {
-      "lang": "es",
-      "slug": "three-phase-vs-single-phase-avr-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "top-10-china-avr-brands-africa-2026"
-    },
-    {
-      "lang": "es",
       "slug": "understanding-appliance-voltage-tolerance"
     },
     {
@@ -11536,10 +11496,60 @@
       "lang": "es",
       "slug": "north-africa-avr-trade",
       "ratio": 1.204
+    },
+    {
+      "lang": "es",
+      "slug": "protecting-sensitive-equipment",
+      "ratio": 1.2191
+    },
+    {
+      "lang": "es",
+      "slug": "signs-your-avr-needs-replacement",
+      "ratio": 1.1593
+    },
+    {
+      "lang": "es",
+      "slug": "south-america-avr-market",
+      "ratio": 1.1795
+    },
+    {
+      "lang": "es",
+      "slug": "south-asia-avr-market",
+      "ratio": 1.1812
+    },
+    {
+      "lang": "es",
+      "slug": "southeast-asia-avr-market",
+      "ratio": 1.1813
+    },
+    {
+      "lang": "es",
+      "slug": "southern-africa-avr-trade",
+      "ratio": 1.1865
+    },
+    {
+      "lang": "es",
+      "slug": "surge-protector-vs-avr-differences",
+      "ratio": 1.1592
+    },
+    {
+      "lang": "es",
+      "slug": "svc-vs-tnd-series-comparison",
+      "ratio": 1.1523
+    },
+    {
+      "lang": "es",
+      "slug": "three-phase-vs-single-phase-avr-guide",
+      "ratio": 1.1857
+    },
+    {
+      "lang": "es",
+      "slug": "top-10-china-avr-brands-africa-2026",
+      "ratio": 1.1621
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated 2 es articles (middle-east-avr-market, north-africa-avr-trade) to passing ratio (1.1846 / 1.2040).",
+  "lastRunNote": "Translated 2 es articles (three-phase-vs-single-phase-avr-guide, top-10-china-avr-brands-africa-2026) to passing ratio (1.1857, 1.1621). ",
   "lastRunAt": "2026-12-16"
 }
