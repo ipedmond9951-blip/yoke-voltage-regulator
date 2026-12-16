@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-wholesale-bulk-purchase"
-    },
-    {
-      "lang": "es",
-      "slug": "choosing-avr-african-market-guide"
-    },
-    {
-      "lang": "es",
       "slug": "choosing-right-avr-brand-quality"
     },
     {
@@ -11520,10 +11512,20 @@
       "lang": "es",
       "slug": "avr-whatsapp-business-guide",
       "ratio": 1.188
+    },
+    {
+      "lang": "es",
+      "slug": "avr-wholesale-bulk-purchase",
+      "ratio": 1.1884
+    },
+    {
+      "lang": "es",
+      "slug": "choosing-avr-african-market-guide",
+      "ratio": 1.1776
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated 2 es articles (avr-warranty-terms-by-brand, avr-whatsapp-business-guide) to passing ratio 1.188; built and deployed",
-  "lastRunAt": "2026-12-16T07:31:32.254480+00:00"
+  "lastRunNote": "Translated 2 es articles (avr-wholesale-bulk-purchase, choosing-avr-african-market-guide) to passing ratio; committed+pushed; cf:build OK; wrangler deploy FAILED - Cloudflare API auth error 10000 (token expired, needs re-auth)",
+  "lastRunAt": "2026-12-16T08:31:31.463665+00:00"
 }
