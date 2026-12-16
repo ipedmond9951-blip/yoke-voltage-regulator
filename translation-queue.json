@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-south-africa-import-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-spa-salon-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-space-applications"
     },
     {
@@ -11488,17 +11480,18 @@
     {
       "lang": "es",
       "slug": "avr-solar-rated-vs-standard"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-south-africa-import-guide"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-spa-salon-guide"
     }
   ],
-  "last_run": {
-    "date": "2026-12-15",
-    "lang": "es",
-    "processed": [
-      "avr-smart-city-power",
-      "avr-smart-grid-integration"
-    ]
-  },
-  "lastRun": "2026-12-15T15:58:31.723063",
-  "lastRunNote": "Translated 2 es articles to passing ratio (1.16); committed 231b3c0, built and deployed to Cloudflare (version 21ce5136).",
-  "lastRunAt": "2026-12-15T15:30:00"
+  "last_run": "2026-12-15",
+  "lastRun": "2026-12-15",
+  "lastRunNote": "Translated 2 es articles (avr-south-africa-import-guide, avr-spa-salon-guide) to ratio ~1.18; committed c0ac561, deployed to Cloudflare (version c28ee230).",
+  "lastRunAt": "2026-12-15T16:28:48.930786"
 }
