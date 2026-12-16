@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-budget-vs-premium"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-buying-guide-home-users"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-buying-guide-industrial-buyers"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-buying-guide-small-business"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-bypass-switch-function"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-capacitor-replacement"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-capacity-sizing-calculator-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-carbon-footprint-reduction"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-case-study-banking-branch"
     },
     {
@@ -11568,10 +11536,48 @@
       "lang": "fr",
       "slug": "avr-budget-guide-affordable-protection",
       "ratio": 1.1983
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-budget-vs-premium",
+      "ratio": 1.1951
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-buying-guide-home-users",
+      "ratio": 1.1873
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-buying-guide-industrial-buyers",
+      "date": "2026-12-16"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-buying-guide-small-business",
+      "date": "2026-12-16"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-bypass-switch-function",
+      "ratio": 1.1978
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-capacitor-replacement",
+      "ratio": 1.1929
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-capacity-sizing-calculator-guide"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-carbon-footprint-reduction"
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated fr/avr-brand-reputation-value (ratio 1.2083) and fr/avr-budget-guide-affordable-protection (ratio 1.1983); committed 303c4dd, deployed version eefa7512-1fc2-48b0-805e-e0eba9a2541b",
+  "lastRunNote": "Translated fr/avr-capacity-sizing-calculator-guide (ratio 1.2107) and fr/avr-carbon-footprint-reduction (ratio 1.2076) to full localized body; committed 0a71112, pushed origin/main, cf:build + wrangler deploy OK (Version 5be5821a).",
   "lastRunAt": "2026-12-16"
 }
