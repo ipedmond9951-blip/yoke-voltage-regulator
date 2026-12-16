@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-uptime-improvement"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-urbanization-trend"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-voltage-sensing-technology"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-warranty-claim-process"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-warranty-claim-savings"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-warranty-comparison"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-warranty-terms-by-brand"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-whatsapp-business-guide"
-    },
-    {
-      "lang": "es",
       "slug": "avr-wholesale-bulk-purchase"
     },
     {
@@ -11512,10 +11480,50 @@
       "lang": "es",
       "slug": "avr-underwater-applications",
       "ratio": 1.1789
+    },
+    {
+      "lang": "es",
+      "slug": "avr-uptime-improvement",
+      "ratio": 1.185
+    },
+    {
+      "lang": "es",
+      "slug": "avr-urbanization-trend",
+      "ratio": 1.186
+    },
+    {
+      "lang": "es",
+      "slug": "avr-voltage-sensing-technology",
+      "ratio": 1.174
+    },
+    {
+      "lang": "es",
+      "slug": "avr-warranty-claim-process",
+      "ratio": 1.175
+    },
+    {
+      "lang": "es",
+      "slug": "avr-warranty-claim-savings",
+      "ratio": 1.165
+    },
+    {
+      "lang": "es",
+      "slug": "avr-warranty-comparison",
+      "ratio": 1.163
+    },
+    {
+      "lang": "es",
+      "slug": "avr-warranty-terms-by-brand",
+      "ratio": 1.188
+    },
+    {
+      "lang": "es",
+      "slug": "avr-whatsapp-business-guide",
+      "ratio": 1.188
     }
   ],
-  "last_run": "2026-12-15",
-  "lastRun": "2026-12-15",
-  "lastRunNote": "Translated 2 es articles (avr-understanding-response-time, avr-underwater-applications) to passing ratio",
-  "lastRunAt": "2026-12-16T05:31:23.261296+00:00"
+  "last_run": "2026-12-16",
+  "lastRun": "2026-12-16",
+  "lastRunNote": "Translated 2 es articles (avr-warranty-terms-by-brand, avr-whatsapp-business-guide) to passing ratio 1.188; built and deployed",
+  "lastRunAt": "2026-12-16T07:31:32.254480+00:00"
 }
