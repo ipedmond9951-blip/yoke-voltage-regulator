@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "understanding-appliance-voltage-tolerance"
-    },
-    {
-      "lang": "es",
-      "slug": "understanding-avr-overload-capacity"
-    },
-    {
-      "lang": "es",
-      "slug": "understanding-avr-warranty-terms"
-    },
-    {
-      "lang": "es",
-      "slug": "voltage-fluctuations-causes-solutions"
-    },
-    {
-      "lang": "es",
       "slug": "voltage-regulation-telecommunications"
     },
     {
@@ -11546,10 +11530,30 @@
       "lang": "es",
       "slug": "top-10-china-avr-brands-africa-2026",
       "ratio": 1.1621
+    },
+    {
+      "lang": "es",
+      "slug": "understanding-appliance-voltage-tolerance",
+      "ratio": 1.172
+    },
+    {
+      "lang": "es",
+      "slug": "understanding-avr-overload-capacity",
+      "ratio": 1.1713
+    },
+    {
+      "lang": "es",
+      "slug": "understanding-avr-warranty-terms",
+      "ratio": 1.1927
+    },
+    {
+      "lang": "es",
+      "slug": "voltage-fluctuations-causes-solutions",
+      "ratio": 1.2079
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated 2 es articles (three-phase-vs-single-phase-avr-guide, top-10-china-avr-brands-africa-2026) to passing ratio (1.1857, 1.1621). ",
+  "lastRunNote": "Translated 2 es articles (understanding-avr-warranty-terms, voltage-fluctuations-causes-solutions) to passing ratio (1.1927, 1.2079). Committed, pushed, built and deployed via wrangler to kk-electric.com.",
   "lastRunAt": "2026-12-16"
 }
