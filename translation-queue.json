@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-transformer-technology-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "avr-transport-handling"
-    },
-    {
-      "lang": "es",
       "slug": "avr-tripping-causes-solutions"
     },
     {
@@ -11506,10 +11498,20 @@
       "slug": "avr-training-certification",
       "ratio": 1.1722,
       "completedAt": "2026-12-15"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-transformer-technology-guide",
+      "ratio": 1.1775
+    },
+    {
+      "lang": "es",
+      "slug": "avr-transport-handling",
+      "ratio": 1.179
     }
   ],
   "last_run": "2026-12-15",
   "lastRun": "2026-12-15",
-  "lastRunNote": "Translated 2 es articles (avr-trade-show-exhibition, avr-training-certification) to passing ratio ~1.17; committed, built, deployed.",
-  "lastRunAt": "2026-12-16T04:06:40.699421+00:00"
+  "lastRunNote": "Translated 2 es articles (avr-transformer-technology-guide, avr-transport-handling) to passing ratio ~1.18; committed, built, deployed.",
+  "lastRunAt": "2026-12-16T04:26:54.636236+00:00"
 }
