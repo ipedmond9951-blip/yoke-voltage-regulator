@@ -15,22 +15,6 @@
   "unit": "sections[].body char length ratio target/en",
   "pending": [
     {
-      "lang": "es",
-      "slug": "west-africa-avr-trade"
-    },
-    {
-      "lang": "es",
-      "slug": "whole-house-voltage-regulator-guide"
-    },
-    {
-      "lang": "es",
-      "slug": "yoke-avr-installation-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "african-avr-market-analysis"
-    },
-    {
       "lang": "fr",
       "slug": "avr-5g-telecommunications"
     },
@@ -11552,10 +11536,30 @@
       "lang": "es",
       "slug": "voltage-regulation-television-film-production",
       "ratio": 1.1767
+    },
+    {
+      "lang": "es",
+      "slug": "west-africa-avr-trade",
+      "ratio": 1.1892
+    },
+    {
+      "lang": "es",
+      "slug": "whole-house-voltage-regulator-guide",
+      "ratio": 1.1613
+    },
+    {
+      "lang": "es",
+      "slug": "yoke-avr-installation-guide",
+      "ratio": 1.186
+    },
+    {
+      "lang": "fr",
+      "slug": "african-avr-market-analysis",
+      "ratio": 1.1937
     }
   ],
   "last_run": "2026-12-16",
   "lastRun": "2026-12-16",
-  "lastRunNote": "Translated 2 es articles (voltage-regulation-telecommunications, voltage-regulation-television-film-production) to passing ratio (1.1766, 1.1767). Committed, pushed, built and deployed via wrangler.",
+  "lastRunNote": "Translated es/yoke-avr-installation-guide (ratio 1.1860) and fr/african-avr-market-analysis (ratio 1.1937) to passing ratio. es queue now empty; fr pipeline started.",
   "lastRunAt": "2026-12-16"
 }
