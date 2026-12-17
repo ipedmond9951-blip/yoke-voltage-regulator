@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-downtime-cost-analysis"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-dropshipping-guide"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-durban-harbor-logistics"
     },
     {
@@ -11618,10 +11610,20 @@
       "lang": "fr",
       "slug": "avr-domestic-vs-industrial",
       "ratio": 1.2099
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-downtime-cost-analysis",
+      "ratio": 1.2141
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-dropshipping-guide",
+      "ratio": 1.2101
     }
   ],
-  "last_run": "2026-12-17T10:03:36.539629+00:00",
-  "lastRun": "2026-12-17T10:03:36Z",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-diy-maintenance-guide, avr-domestic-vs-industrial)",
-  "lastRunAt": "2026-12-17T10:03:36Z"
+  "last_run": "2026-12-17T10:31:45.972954+00:00",
+  "lastRun": "2026-12-17T10:31:45Z",
+  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-downtime-cost-analysis, avr-dropshipping-guide)",
+  "lastRunAt": "2026-12-17T10:31:45Z"
 }
