@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-durban-harbor-logistics"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-e-commerce-trend"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-edge-computing"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-efficiency-comparison"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-efficiency-ratings-explained"
     },
     {
@@ -11620,10 +11604,30 @@
       "lang": "fr",
       "slug": "avr-dropshipping-guide",
       "ratio": 1.2101
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-durban-harbor-logistics",
+      "ratio": 1.1891
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-e-commerce-trend",
+      "ratio": 1.1943
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-edge-computing",
+      "ratio": 1.197
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-efficiency-comparison",
+      "ratio": 1.193
     }
   ],
-  "last_run": "2026-12-17T10:31:45.972954+00:00",
-  "lastRun": "2026-12-17T10:31:45Z",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-downtime-cost-analysis, avr-dropshipping-guide)",
-  "lastRunAt": "2026-12-17T10:31:45Z"
+  "last_run": "2026-12-17T11:04:31.853084+00:00",
+  "lastRun": "2026-12-17T11:04:31Z",
+  "lastRunNote": "fr: translated avr-edge-computing & avr-efficiency-comparison to passing ratio; committed, pushed and deployed",
+  "lastRunAt": "2026-12-17"
 }
