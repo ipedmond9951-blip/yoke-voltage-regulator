@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-for-data-centers-it-equipment"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-for-dialysis-machines"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-for-elevator-escalator"
     },
     {
@@ -11664,10 +11656,20 @@
       "lang": "fr",
       "slug": "avr-for-commercial-kitchens",
       "ratio": 1.2037
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-data-centers-it-equipment",
+      "ratio": 1.2302
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-dialysis-machines",
+      "ratio": 1.2228
     }
   ],
-  "last_run": "2026-12-17T22:31:48Z",
-  "lastRun": "2026-12-17T22:31:48Z",
-  "lastRunNote": "fr: translated avr-for-cold-storage-refrigeration & avr-for-commercial-kitchens to passing ratio (1.2122 / 1.2037)",
-  "lastRunAt": "2026-12-17T22:31:48Z"
+  "last_run": "2026-12-17T23:02:10Z",
+  "lastRun": "2026-12-17T23:02:10Z",
+  "lastRunNote": "fr: translated avr-for-data-centers-it-equipment & avr-for-dialysis-machines to passing ratio (1.2302 / 1.2228)",
+  "lastRunAt": "2026-12-17T23:02:10Z"
 }
