@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-environmental-factors"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-environmental-rating"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-environmental-sustainability"
     },
     {
@@ -11632,10 +11624,20 @@
       "lang": "fr",
       "slug": "avr-energy-storage-systems",
       "ratio": 1.2089
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-environmental-factors",
+      "ratio": 1.2064
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-environmental-rating",
+      "ratio": 1.2127
     }
   ],
-  "last_run": "2026-12-17T13:31:54.105133+00:00",
-  "lastRun": "2026-12-17T13:31:54Z",
-  "lastRunNote": "fr: translated avr-energy-efficiency-money-savings & avr-energy-storage-systems to passing ratio (1.2154 / 1.2089); committed e3f624e; deployed 259332df",
-  "lastRunAt": "2026-12-17T13:31:54Z"
+  "last_run": "2026-12-17T14:17:09.993341+00:00",
+  "lastRun": "2026-12-17T14:17:09.993219Z",
+  "lastRunNote": "fr: translated avr-environmental-factors & avr-environmental-rating to passing ratio (1.2064 / 1.2127); committed 416a892; deployed f5fb89e1-cc45-4a81-8254-4999bf7f7183",
+  "lastRunAt": "2026-12-17T14:17:09.993219Z"
 }
