@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-faq-maintenance"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-faq-overheating"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-faq-purchasing"
     },
     {
@@ -11642,10 +11634,20 @@
       "lang": "fr",
       "slug": "avr-faq-installation",
       "ratio": 1.2106
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-faq-maintenance",
+      "ratio": 1.2061
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-faq-overheating",
+      "ratio": 1.2049
     }
   ],
-  "last_run": "2026-12-17T16:30:55.582982Z",
-  "lastRun": "2026-12-17T16:30:55.582982Z",
-  "lastRunNote": "fr: translated avr-faq-global-use & avr-faq-installation to passing ratio (1.21 / 1.21)",
-  "lastRunAt": "2026-12-17T16:30:55.582982Z"
+  "last_run": "2026-12-17T17:00:14Z",
+  "lastRun": "2026-12-17T17:00:14Z",
+  "lastRunNote": "fr: translated avr-faq-maintenance & avr-faq-overheating to passing ratio (1.21 / 1.20); committed+pushed; wrangler deploy blocked by CF auth error 10000",
+  "lastRunAt": "2026-12-17T17:00:14Z"
 }
