@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-environmental-sustainability"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-equipment-lifespan"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-export-import-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-extreme-environment"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-fan-replacement"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-faq-applications"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-faq-beginners"
     },
     {
@@ -11634,10 +11610,38 @@
       "lang": "fr",
       "slug": "avr-environmental-rating",
       "ratio": 1.2127
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-environmental-sustainability",
+      "ratio": 1.2
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-equipment-lifespan",
+      "ratio": 1.2088
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-export-import-guide",
+      "ratio": 1.2103
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-extreme-environment",
+      "ratio": 1.2051
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-fan-replacement"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-faq-applications"
     }
   ],
-  "last_run": "2026-12-17T14:17:09.993341+00:00",
-  "lastRun": "2026-12-17T14:17:09.993219Z",
-  "lastRunNote": "fr: translated avr-environmental-factors & avr-environmental-rating to passing ratio (1.2064 / 1.2127); committed 416a892; deployed f5fb89e1-cc45-4a81-8254-4999bf7f7183",
-  "lastRunAt": "2026-12-17T14:17:09.993219Z"
+  "last_run": "2026-12-17T14:57:53.148693+00:00",
+  "lastRun": "2026-12-17T14:57:53Z",
+  "lastRunNote": "fr: translated avr-export-import-guide & avr-extreme-environment to passing ratio (1.21 / 1.21)",
+  "lastRunAt": "2026-12-17T14:57:53Z"
 }
