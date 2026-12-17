@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-efficiency-ratings-explained"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-electric-vehicle-charging"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-electrical-testing"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-electronic-circuit-analysis"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-email-marketing-campaign"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-energy-bill-reduction"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-energy-efficiency-money-savings"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-energy-storage-systems"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-environmental-factors"
     },
     {
@@ -11624,10 +11592,50 @@
       "lang": "fr",
       "slug": "avr-efficiency-comparison",
       "ratio": 1.193
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-efficiency-ratings-explained",
+      "ratio": 1.219
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-electric-vehicle-charging",
+      "ratio": 1.218
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-electrical-testing",
+      "ratio": 1.2127
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-electronic-circuit-analysis",
+      "ratio": 1.218
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-email-marketing-campaign",
+      "ratio": 1.1949
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-energy-bill-reduction",
+      "ratio": 1.198
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-energy-efficiency-money-savings",
+      "ratio": 1.2154
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-energy-storage-systems",
+      "ratio": 1.2089
     }
   ],
-  "last_run": "2026-12-17T11:04:31.853084+00:00",
-  "lastRun": "2026-12-17T11:04:31Z",
-  "lastRunNote": "fr: translated avr-edge-computing & avr-efficiency-comparison to passing ratio; committed, pushed and deployed",
-  "lastRunAt": "2026-12-17"
+  "last_run": "2026-12-17T13:31:54.105133+00:00",
+  "lastRun": "2026-12-17T13:31:54Z",
+  "lastRunNote": "fr: translated avr-energy-efficiency-money-savings & avr-energy-storage-systems to passing ratio (1.2154 / 1.2089); committed e3f624e; deployed 259332df",
+  "lastRunAt": "2026-12-17T13:31:54Z"
 }
