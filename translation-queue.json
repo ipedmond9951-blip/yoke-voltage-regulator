@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-faq-troubleshooting"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-faq-ups-combo"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-faq-vs-stabilizer"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-faq-vs-surge-protector"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-faq-warranty-support"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-fixed-vs-adjustable-output"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-fixing-voltage-drift"
     },
     {
@@ -11646,10 +11622,40 @@
       "lang": "fr",
       "slug": "avr-faq-technical-specs",
       "ratio": 1.209
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-faq-troubleshooting",
+      "ratio": 1.2084
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-faq-ups-combo",
+      "ratio": 1.2102
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-faq-vs-stabilizer",
+      "ratio": 1.2008
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-faq-vs-surge-protector",
+      "ratio": 1.1988
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-faq-warranty-support",
+      "ratio": 1.2122
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "ratio": 1.2088
     }
   ],
-  "last_run": "2026-12-17T17:33:05Z",
-  "lastRun": "2026-12-17T17:33:05Z",
-  "lastRunNote": "fr: translated avr-faq-purchasing & avr-faq-technical-specs to passing ratio (1.21 / 1.21); committed+pushed; wrangler deployed (version ae796612)",
-  "lastRunAt": "2026-12-17T17:33:05Z"
+  "last_run": "2026-12-17T19:01:33Z",
+  "lastRun": "2026-12-17T19:01:33Z",
+  "lastRunNote": "fr: translated avr-faq-warranty-support & avr-fixed-vs-adjustable-output to passing ratio (1.2122 / 1.2088); committed 40f932d + pushed; wrangler deployed (version 880c0da7)",
+  "lastRunAt": "2026-12-17T19:01:33Z"
 }
