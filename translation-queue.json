@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-digital-display-technology"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-digital-twin-technology"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-display-error-codes"
     },
     {
@@ -11614,10 +11606,18 @@
       "lang": "fr",
       "slug": "avr-different-brand-comparison",
       "ratio": 1.2127
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-digital-display-technology"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-digital-twin-technology"
     }
   ],
-  "last_run": "2026-12-17T00:32:39.926321",
-  "lastRun": "2026-12-17T08:32:39Z",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-dealer-distributor-guide, avr-different-brand-comparison)",
-  "lastRunAt": "2026-12-17T08:32:39Z"
+  "last_run": "2026-12-17T01:01:45.947318",
+  "lastRun": "2026-12-17T01:01:45Z",
+  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-digital-display-technology, avr-digital-twin-technology)",
+  "lastRunAt": "2026-12-17T01:01:45Z"
 }
