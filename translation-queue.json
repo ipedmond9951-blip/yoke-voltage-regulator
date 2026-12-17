@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-cleaning-maintenance"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-common-failure-modes"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-competitive-advantage"
     },
     {
@@ -11598,10 +11590,20 @@
       "lang": "fr",
       "slug": "avr-chinese-vs-western-brands",
       "ratio": 1.1926
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-cleaning-maintenance",
+      "ratio": 1.2001
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-common-failure-modes",
+      "ratio": 1.1971
     }
   ],
-  "last_run": "2026-12-16T20:33:56.612883",
+  "last_run": "2026-12-16T21:02:01.235652",
   "lastRun": "2026-12-16",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-channel-conflict-guide, avr-chinese-vs-western-brands)",
-  "lastRunAt": "2026-12-16T20:33:56.612883"
+  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-cleaning-maintenance, avr-common-failure-modes)",
+  "lastRunAt": "2026-12-16T21:02:01.235658"
 }
