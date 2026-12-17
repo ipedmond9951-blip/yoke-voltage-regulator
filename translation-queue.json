@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-case-study-ugandan-cold-storage"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-water-treatment"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-case-study-welding-shop"
     },
     {
@@ -11590,10 +11582,20 @@
       "lang": "fr",
       "slug": "avr-case-study-textile-factory",
       "ratio": 1.256
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-ugandan-cold-storage",
+      "ratio": 1.1982
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-water-treatment",
+      "ratio": 1.2059
     }
   ],
-  "last_run": "2026-12-16T18:02:25.855427",
+  "last_run": "2026-12-16T19:03:40.951389",
   "lastRun": "2026-12-16",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (tanzanian-telecom, textile-factory)",
-  "lastRunAt": "2026-12-16T00:00:00"
+  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (ugandan-cold-storage, water-treatment)",
+  "lastRunAt": "2026-12-16T19:03:40.951389"
 }
