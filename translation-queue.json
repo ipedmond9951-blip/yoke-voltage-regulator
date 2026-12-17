@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-case-study-welding-shop"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-ce-cb-certification-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-certification-comparison"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-certification-requirements"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-channel-conflict-guide"
     },
     {
@@ -11592,10 +11576,30 @@
       "lang": "fr",
       "slug": "avr-case-study-water-treatment",
       "ratio": 1.2059
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-welding-shop",
+      "ratio": 1.1922
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-ce-cb-certification-guide",
+      "ratio": 1.1893
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-certification-comparison",
+      "ratio": 1.1883
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-certification-requirements",
+      "ratio": 1.1875
     }
   ],
-  "last_run": "2026-12-16T19:03:40.951389",
+  "last_run": "2026-12-16T20:00:05.644057",
   "lastRun": "2026-12-16",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (ugandan-cold-storage, water-treatment)",
-  "lastRunAt": "2026-12-16T19:03:40.951389"
+  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-certification-comparison, avr-certification-requirements)",
+  "lastRunAt": "2026-12-16T20:00:05.644057"
 }
