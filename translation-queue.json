@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-copper-vs-aluminum-winding"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-cost-benefit-analysis"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-crm-integration-guide"
     },
     {
@@ -11604,10 +11596,20 @@
       "lang": "fr",
       "slug": "avr-copper-transformer-benefits",
       "ratio": 1.222
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-copper-vs-aluminum-winding",
+      "ratio": 1.2225
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-cost-benefit-analysis",
+      "ratio": 1.2128
     }
   ],
-  "last_run": "2026-12-16T21:31:12.494810",
-  "lastRun": "2026-12-17T05:58:19Z",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-content-marketing-guide, avr-copper-transformer-benefits)",
-  "lastRunAt": "2026-12-17T05:58:19Z"
+  "last_run": "2026-12-16T22:30:15.590921",
+  "lastRun": "2026-12-17T06:30:15Z",
+  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-copper-vs-aluminum-winding, avr-cost-benefit-analysis)",
+  "lastRunAt": "2026-12-17T06:30:15Z"
 }
