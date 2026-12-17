@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-case-study-manufacturing-plant"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-nigerian-factory"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-case-study-pharmaceutical-lab"
     },
     {
@@ -11582,10 +11574,20 @@
     {
       "lang": "fr",
       "slug": "avr-case-study-kenyan-hospital"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-manufacturing-plant",
+      "ratio": 1.1915
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-nigerian-factory",
+      "ratio": 1.191
     }
   ],
-  "last_run": "2026-12-16T16:30:10.782848",
-  "lastRun": "2026-12-16T16:30:10.782848",
-  "lastRunNote": "Translated 2 FR articles: avr-case-study-ice-factory, avr-case-study-kenyan-hospital",
-  "lastRunAt": "2026-12-16T16:30:10.782848"
+  "last_run": "2026-12-16T17:04:09.920637",
+  "lastRun": "2026-12-16T17:04:09.920637",
+  "lastRunNote": "Translated 2 FR articles: avr-case-study-manufacturing-plant, avr-case-study-nigerian-factory",
+  "lastRunAt": "2026-12-16T17:04:09.920637"
 }
