@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-for-elevator-escalator"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-for-fire-alarm-systems"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-for-gaming-arcades"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-for-generator-sets"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-for-hvac-systems"
     },
     {
@@ -11666,10 +11650,30 @@
       "lang": "fr",
       "slug": "avr-for-dialysis-machines",
       "ratio": 1.2228
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-elevator-escalator",
+      "ratio": 1.2093
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-fire-alarm-systems",
+      "ratio": 1.218
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-gaming-arcades",
+      "ratio": 1.2116
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-generator-sets",
+      "ratio": 1.2175
     }
   ],
-  "last_run": "2026-12-17T23:02:10Z",
-  "lastRun": "2026-12-17T23:02:10Z",
-  "lastRunNote": "fr: translated avr-for-data-centers-it-equipment & avr-for-dialysis-machines to passing ratio (1.2302 / 1.2228)",
-  "lastRunAt": "2026-12-17T23:02:10Z"
+  "last_run": "2026-12-17T23:59:37Z",
+  "lastRun": "2026-12-17T23:59:37Z",
+  "lastRunNote": "fr: translated avr-for-gaming-arcades & avr-for-generator-sets to passing ratio (1.2116 / 1.2175)",
+  "lastRunAt": "2026-12-17T23:59:37Z"
 }
