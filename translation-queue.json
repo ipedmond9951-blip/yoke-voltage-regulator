@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-diy-maintenance-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-domestic-vs-industrial"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-downtime-cost-analysis"
     },
     {
@@ -11616,10 +11608,20 @@
       "lang": "fr",
       "slug": "avr-distributor-margin-guide",
       "ratio": 1.2028
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-diy-maintenance-guide",
+      "ratio": 1.2028
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-domestic-vs-industrial",
+      "ratio": 1.2099
     }
   ],
-  "last_run": "2026-12-17T09:32:39.808971+00:00",
-  "lastRun": "2026-12-17T09:32:39Z",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-display-error-codes, avr-distributor-margin-guide)",
-  "lastRunAt": "2026-12-17T09:32:39Z"
+  "last_run": "2026-12-17T10:03:36.539629+00:00",
+  "lastRun": "2026-12-17T10:03:36Z",
+  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-diy-maintenance-guide, avr-domestic-vs-industrial)",
+  "lastRunAt": "2026-12-17T10:03:36Z"
 }
