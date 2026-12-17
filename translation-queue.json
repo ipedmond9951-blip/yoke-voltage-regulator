@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-dealer-distributor-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-different-brand-comparison"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-digital-display-technology"
     },
     {
@@ -11612,10 +11604,20 @@
       "lang": "fr",
       "slug": "avr-data-analytics-guide",
       "ratio": 1.2195
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-dealer-distributor-guide",
+      "ratio": 1.2109
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-different-brand-comparison",
+      "ratio": 1.2127
     }
   ],
-  "last_run": "2026-12-17T08:02:32.393099+00:00",
-  "lastRun": "2026-12-17T08:02:32Z",
-  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-cybersecurity-power-systems, avr-data-analytics-guide)",
-  "lastRunAt": "2026-12-17T08:02:32Z"
+  "last_run": "2026-12-17T00:32:39.926321",
+  "lastRun": "2026-12-17T08:32:39Z",
+  "lastRunNote": "i18n(fr): 2 articles translated to passing ratio (avr-dealer-distributor-guide, avr-different-brand-comparison)",
+  "lastRunAt": "2026-12-17T08:32:39Z"
 }
