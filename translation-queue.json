@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-pricing-elasticity"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-pricing-trends-analysis"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-production-loss-prevention"
     },
     {
@@ -11738,10 +11730,18 @@
       "slug": "avr-price-per-kva-comparison",
       "ratio": 1.18,
       "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-pricing-elasticity"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-pricing-trends-analysis"
     }
   ],
-  "last_run": "2026-12-18T18:29:53Z",
+  "last_run": "2026-12-18T19:30:00Z",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: translated avr-price-nigeria-ghana, avr-price-per-kva-comparison to passing ratio; committed, pushed, deployed.",
+  "lastRunNote": "fr: translated avr-pricing-elasticity, avr-pricing-trends-analysis to passing ratio; committed, pushed, deployed.",
   "lastRunAt": "2026-12-18"
 }
