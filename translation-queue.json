@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-microgrid-applications"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-net-zero-buildings"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-new-product-launch"
     },
     {
@@ -11714,10 +11706,20 @@
       "lang": "fr",
       "slug": "avr-medical-robotic-surgery",
       "ratio": 1.2033
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-microgrid-applications",
+      "ratio": 1.212
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-net-zero-buildings",
+      "ratio": 1.21
     }
   ],
-  "last_run": "2026-12-18T14:30:19Z",
+  "last_run": "2026-12-18T15:00:03Z",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: avr-market-competitive-landscape, avr-medical-robotic-surgery (2 done)",
-  "lastRunAt": "2026-12-18T14:30:19Z"
+  "lastRunNote": "fr: avr-microgrid-applications, avr-net-zero-buildings (2 done)",
+  "lastRunAt": "2026-12-18T15:00:03Z"
 }
