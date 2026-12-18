@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-for-ups-systems"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-for-water-pumping-systems"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-for-welding-equipment"
     },
     {
@@ -11672,10 +11664,20 @@
       "lang": "ru",
       "slug": "central-africa-avr-trade",
       "ratio": 0.6309
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-ups-systems",
+      "ratio": 1.2201
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-water-pumping-systems",
+      "ratio": 1.2132
     }
   ],
-  "last_run": "2026-12-18T02:58:34Z",
-  "lastRun": "2026-12-18T02:31:03Z",
-  "lastRunNote": "fr: translated avr-for-telecom-towers & avr-for-traffic-systems to passing ratio (1.2146 / 1.2154); committed+pushed+deployed",
-  "lastRunAt": "2026-12-18T02:58:34Z"
+  "last_run": "2026-12-18T03:30:05Z",
+  "lastRun": "2026-12-18T03:30:05Z",
+  "lastRunNote": "fr: translated avr-for-ups-systems & avr-for-water-pumping-systems to passing ratio (1.2201 / 1.2132); committed+pushed+deployed",
+  "lastRunAt": "2026-12-18T03:30:05Z"
 }
