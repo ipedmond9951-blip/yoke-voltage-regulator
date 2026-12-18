@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-overheating-solutions"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-payback-period-calculation"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-portable-vs-fixed"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-power-factor-correction"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-price-comparison-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-price-kenya-tanzania"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-price-nigeria-ghana"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-price-per-kva-comparison"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-pricing-elasticity"
     },
     {
@@ -11728,10 +11696,52 @@
       "slug": "avr-output-voltage-accuracy",
       "ratio": 1.201,
       "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-overheating-solutions",
+      "ratio": 1.1965
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-payback-period-calculation",
+      "ratio": 1.1923
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-portable-vs-fixed",
+      "ratio": 1.2061
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-power-factor-correction",
+      "ratio": 1.2105
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-price-comparison-guide",
+      "ratio": 1.2132
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-price-kenya-tanzania",
+      "ratio": 1.2136
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-price-nigeria-ghana",
+      "ratio": 1.18,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-price-per-kva-comparison",
+      "ratio": 1.18,
+      "date": "2026-12-18"
     }
   ],
-  "last_run": "2026-12-18T16:57:57Z",
+  "last_run": "2026-12-18T18:29:53Z",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: avr-online-vs-local-purchase, avr-output-voltage-accuracy (2 done)",
-  "lastRunAt": "2026-12-18T16:57:57Z"
+  "lastRunNote": "fr: translated avr-price-nigeria-ghana, avr-price-per-kva-comparison to passing ratio; committed, pushed, deployed.",
+  "lastRunAt": "2026-12-18"
 }
