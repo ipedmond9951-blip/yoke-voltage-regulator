@@ -16,46 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-quality-improvement-roi"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-quantum-computing-power"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-quotation-automation"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-real-estate-developers"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-recycling-disposal"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-reduced-stress-maintenance"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-regulatory-compliance-savings"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-relay-replacement-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-relay-switching-technology"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-relay-vs-servo"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-renewable-energy-synergy"
     },
     {
@@ -11746,10 +11706,60 @@
       "slug": "avr-protection-circuits-explained",
       "ratio": 1.2092,
       "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-quality-improvement-roi",
+      "ratio": 1.217
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-quantum-computing-power",
+      "ratio": 1.2089
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-quotation-automation",
+      "ratio": 1.1936
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-real-estate-developers",
+      "ratio": 1.193
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-recycling-disposal",
+      "ratio": 1.1971
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-reduced-stress-maintenance",
+      "ratio": 1.1891
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-regulatory-compliance-savings",
+      "ratio": 1.1967
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-relay-replacement-guide",
+      "ratio": 1.2
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-relay-switching-technology",
+      "ratio": 1.2131
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-relay-vs-servo",
+      "ratio": 1.2169
     }
   ],
-  "last_run": "2026-12-18T13:00:00Z",
+  "last_run": "2026-12-18T15:00:00Z",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: translated avr-professional-maintenance, avr-protection-circuits-explained to passing ratio (1.21/1.21); committed, pushed, cf:build, wrangler deploy OK to kk-electric.com",
+  "lastRunNote": "fr: translated avr-relay-switching-technology, avr-relay-vs-servo to passing ratio (1.21/1.22); committed 8d3fec6, pushed main, deployed kk-electric.com.",
   "lastRunAt": "2026-12-18"
 }
