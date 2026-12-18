@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-lead-time-reduction"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-leasing-financing-guide"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-legal-compliance-guide"
     },
     {
@@ -11702,10 +11694,20 @@
     {
       "lang": "fr",
       "slug": "avr-iso9001-manufacturer-guide"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-lead-time-reduction",
+      "ratio": 1.1978
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-leasing-financing-guide",
+      "ratio": 1.1969
     }
   ],
-  "last_run": "2026-12-18T11:31:08Z",
-  "lastRun": "2026-12-18T11:31:08Z",
-  "lastRunNote": "fr: translated avr-insurance-premium-savings & avr-inventory-management to passing ratio (1.2000 / 1.2045); pending removed=2",
-  "lastRunAt": "2026-12-18T11:31:08Z"
+  "last_run": "2026-12-18T12:29:22Z",
+  "lastRun": "2026-12-18T12:29:22Z",
+  "lastRunNote": "fr: translated avr-lead-time-reduction & avr-leasing-financing-guide to passing ratio (1.1978 / 1.1969)",
+  "lastRunAt": "2026-12-18T12:29:22Z"
 }
