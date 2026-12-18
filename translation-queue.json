@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-in-hot-climate-conditions"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-india-manufacturing-hub"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-indicator-light-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-industrial-automation"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-industry-regulations"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-infrastructure-growth"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-input-voltage-range-explained"
     },
     {
@@ -11690,10 +11666,40 @@
       "lang": "fr",
       "slug": "avr-in-healthcare-medical-equipment",
       "ratio": 1.2077
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-in-hot-climate-conditions",
+      "ratio": 1.1976
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-india-manufacturing-hub",
+      "ratio": 1.2017
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-indicator-light-guide",
+      "ratio": 1.1845
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-industrial-automation",
+      "ratio": 1.1897
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-industry-regulations",
+      "ratio": 1.2067
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-infrastructure-growth",
+      "ratio": 1.2115
     }
   ],
-  "last_run": "2026-12-18T08:32:01Z",
-  "lastRun": "2026-12-18T08:32:01Z",
-  "lastRunNote": "fr: translated avr-import-export-regulations & avr-in-healthcare-medical-equipment to passing ratio (1.2020 / 1.2077); committed+pushed d27e41f; cf build+deploy OK",
-  "lastRunAt": "2026-12-18T08:32:01Z"
+  "last_run": "2026-12-18T10:00:42Z",
+  "lastRun": "2026-12-18T10:00:42Z",
+  "lastRunNote": "fr: translated avr-industry-regulations & avr-infrastructure-growth to passing ratio (1.2067 / 1.2115); pending removed=2",
+  "lastRunAt": "2026-12-18T10:00:42Z"
 }
