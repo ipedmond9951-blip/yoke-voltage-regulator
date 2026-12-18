@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-for-welding-equipment"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-for-xray-equipment"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-freight-container-guide"
     },
     {
@@ -11674,10 +11666,20 @@
       "lang": "fr",
       "slug": "avr-for-water-pumping-systems",
       "ratio": 1.2132
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-welding-equipment",
+      "ratio": 1.2152
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-xray-equipment",
+      "ratio": 1.2164
     }
   ],
-  "last_run": "2026-12-18T03:30:05Z",
-  "lastRun": "2026-12-18T03:30:05Z",
-  "lastRunNote": "fr: translated avr-for-ups-systems & avr-for-water-pumping-systems to passing ratio (1.2201 / 1.2132); committed+pushed+deployed",
-  "lastRunAt": "2026-12-18T03:30:05Z"
+  "last_run": "2026-12-18T04:04:50Z",
+  "lastRun": "2026-12-18T04:04:50Z",
+  "lastRunNote": "fr: translated avr-for-welding-equipment & avr-for-xray-equipment to passing ratio (1.2152 / 1.2164); committed+pushed+deployed",
+  "lastRunAt": "2026-12-18T04:04:50Z"
 }
