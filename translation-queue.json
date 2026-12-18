@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-new-product-launch"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-new-vs-refurbished"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-nigeria-market-opportunity"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-noise-problem-solutions"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-noise-reduction-technology"
     },
     {
@@ -11716,10 +11700,32 @@
       "lang": "fr",
       "slug": "avr-net-zero-buildings",
       "ratio": 1.21
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-new-product-launch",
+      "ratio": 1.1967,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-new-vs-refurbished",
+      "ratio": 1.1963,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-nigeria-market-opportunity",
+      "ratio": 1.1593
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-noise-problem-solutions",
+      "ratio": 1.1675
     }
   ],
-  "last_run": "2026-12-18T15:00:03Z",
+  "last_run": "2026-12-18T18:00:00Z",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: avr-microgrid-applications, avr-net-zero-buildings (2 done)",
-  "lastRunAt": "2026-12-18T15:00:03Z"
+  "lastRunNote": "fr: avr-nigeria-market-opportunity, avr-noise-problem-solutions (2 done)",
+  "lastRunAt": "2026-12-18T18:00:00Z"
 }
