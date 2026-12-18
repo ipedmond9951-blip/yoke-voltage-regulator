@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-noise-reduction-technology"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-online-vs-local-brand"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-online-vs-local-purchase"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-output-voltage-accuracy"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-overheating-solutions"
     },
     {
@@ -11722,10 +11706,32 @@
       "lang": "fr",
       "slug": "avr-noise-problem-solutions",
       "ratio": 1.1675
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-noise-reduction-technology",
+      "ratio": 1.1938
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-online-vs-local-brand",
+      "ratio": 1.1963
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-online-vs-local-purchase",
+      "ratio": 1.2074,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-output-voltage-accuracy",
+      "ratio": 1.201,
+      "date": "2026-12-18"
     }
   ],
-  "last_run": "2026-12-18T18:00:00Z",
+  "last_run": "2026-12-18T16:57:57Z",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: avr-nigeria-market-opportunity, avr-noise-problem-solutions (2 done)",
-  "lastRunAt": "2026-12-18T18:00:00Z"
+  "lastRunNote": "fr: avr-online-vs-local-purchase, avr-output-voltage-accuracy (2 done)",
+  "lastRunAt": "2026-12-18T16:57:57Z"
 }
