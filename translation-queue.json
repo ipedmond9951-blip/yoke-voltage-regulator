@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-google-ads-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-government-procurement-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-green-manufacturing"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-grounding-requirements"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-gym-fitness-center-guide"
     },
     {
@@ -11678,10 +11662,30 @@
       "lang": "fr",
       "slug": "avr-future-smart-grid-integration",
       "ratio": 1.2038
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-google-ads-guide",
+      "ratio": 1.1987
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-government-procurement-guide",
+      "ratio": 1.2027
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-green-manufacturing",
+      "ratio": 1.2132
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-grounding-requirements",
+      "ratio": 1.2125
     }
   ],
-  "last_run": "2026-12-18T04:59:08Z",
-  "lastRun": "2026-12-18T04:59:08Z",
-  "lastRunNote": "fr: translated avr-fuse-replacement & avr-future-smart-grid-integration to passing ratio (1.203 / 1.2038)",
-  "lastRunAt": "2026-12-18T04:59:08Z"
+  "last_run": "2026-12-18T05:59:06Z",
+  "lastRun": "2026-12-18T05:59:06Z",
+  "lastRunNote": "fr: translated avr-green-manufacturing & avr-grounding-requirements to passing ratio (1.2132 / 1.2125)",
+  "lastRunAt": "2026-12-18T05:59:06Z"
 }
