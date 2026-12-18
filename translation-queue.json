@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-rental-vs-purchase"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-repair-cost-reduction"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-replacement-vs-repair"
     },
     {
@@ -11758,10 +11750,20 @@
       "lang": "fr",
       "slug": "avr-renewable-energy-systems-guide",
       "ratio": 1.2115
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-rental-vs-purchase",
+      "ratio": 1.206
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-repair-cost-reduction",
+      "ratio": 1.2025
     }
   ],
-  "last_run": "2026-12-18T23:31:24Z",
+  "last_run": "2026-12-18T23:59:42Z",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: translated avr-renewable-energy-synergy, avr-renewable-energy-systems-guide to passing ratio (1.21/1.21); committed b6b60bc, pushed main, deployed kk-electric.com.",
+  "lastRunNote": "fr: translated avr-rental-vs-purchase, avr-repair-cost-reduction to passing ratio; committed 42f2cdc, pushed main, deployed kk-electric.com.",
   "lastRunAt": "2026-12-18"
 }
