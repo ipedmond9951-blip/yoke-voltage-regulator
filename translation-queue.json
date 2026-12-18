@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-maintenance-cost-analysis"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-maintenance-troubleshooting-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-market-competitive-landscape"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-medical-robotic-surgery"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-microgrid-applications"
     },
     {
@@ -11708,10 +11692,32 @@
       "lang": "fr",
       "slug": "avr-load-capacity-explained",
       "ratio": 1.2067
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-maintenance-cost-analysis",
+      "ratio": 1.188,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-maintenance-troubleshooting-guide",
+      "ratio": 1.198,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-market-competitive-landscape",
+      "ratio": 1.1983
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-medical-robotic-surgery",
+      "ratio": 1.2033
     }
   ],
-  "last_run": "2026-12-18T13:32:21Z",
-  "lastRun": "2026-12-18T13:32:21Z",
-  "lastRunNote": "fr: translated avr-linkedin-b2b-marketing & avr-load-capacity-explained to passing ratio (1.2040 / 1.2067)",
-  "lastRunAt": "2026-12-18T13:32:21Z"
+  "last_run": "2026-12-18T14:30:19Z",
+  "lastRun": "2026-12-18",
+  "lastRunNote": "fr: avr-market-competitive-landscape, avr-medical-robotic-surgery (2 done)",
+  "lastRunAt": "2026-12-18T14:30:19Z"
 }
