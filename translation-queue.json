@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-for-inverters"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-for-laboratory-equipment"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-for-laser-cutting"
     },
     {
@@ -11672,10 +11664,20 @@
       "lang": "fr",
       "slug": "avr-for-industrial-motors-compressors",
       "ratio": 1.2063
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-inverters",
+      "ratio": 1.2007
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-laboratory-equipment",
+      "ratio": 1.2023
     }
   ],
-  "last_run": "2026-12-18T00:31:51Z",
-  "lastRun": "2026-12-18T00:31:51Z",
-  "lastRunNote": "fr: translated avr-for-hvac-systems & avr-for-industrial-motors-compressors to passing ratio (1.2172 / 1.2063)",
-  "lastRunAt": "2026-12-18T00:31:51Z"
+  "last_run": "2026-12-18T01:00:13Z",
+  "lastRun": "2026-12-18T01:00:13Z",
+  "lastRunNote": "fr: translated avr-for-inverters & avr-for-laboratory-equipment to passing ratio (1.2007 / 1.2023)",
+  "lastRunAt": "2026-12-18T01:00:13Z"
 }
