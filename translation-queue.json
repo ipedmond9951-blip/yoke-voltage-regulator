@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-production-loss-prevention"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-productivity-gains"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-professional-maintenance"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-protection-circuits-explained"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-quality-improvement-roi"
     },
     {
@@ -11738,10 +11722,34 @@
     {
       "lang": "fr",
       "slug": "avr-pricing-trends-analysis"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-production-loss-prevention",
+      "ratio": 1.2019,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-productivity-gains",
+      "ratio": 1.2093,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-professional-maintenance",
+      "ratio": 1.2121,
+      "date": "2026-12-18"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-protection-circuits-explained",
+      "ratio": 1.2092,
+      "date": "2026-12-18"
     }
   ],
-  "last_run": "2026-12-18T19:30:00Z",
+  "last_run": "2026-12-18T13:00:00Z",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: translated avr-pricing-elasticity, avr-pricing-trends-analysis to passing ratio; committed, pushed, deployed.",
+  "lastRunNote": "fr: translated avr-professional-maintenance, avr-protection-circuits-explained to passing ratio (1.21/1.21); committed, pushed, cf:build, wrangler deploy OK to kk-electric.com",
   "lastRunAt": "2026-12-18"
 }
