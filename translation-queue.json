@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-input-voltage-range-explained"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-installation-mistakes-to-avoid"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-insurance-coverage-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-insurance-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-insurance-premium-savings"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-inventory-management"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-iot-monitoring-systems"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-iso9001-manufacturer-guide"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-lead-time-reduction"
     },
     {
@@ -11696,10 +11664,48 @@
       "lang": "fr",
       "slug": "avr-infrastructure-growth",
       "ratio": 1.2115
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-input-voltage-range-explained",
+      "ratio": 1.1934
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-installation-mistakes-to-avoid",
+      "ratio": 1.1954
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-insurance-coverage-guide",
+      "ratio": 1.1857
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-insurance-guide",
+      "ratio": 1.1898
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-insurance-premium-savings",
+      "ratio": 1.2
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-inventory-management",
+      "ratio": 1.2045
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-iot-monitoring-systems"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-iso9001-manufacturer-guide"
     }
   ],
-  "last_run": "2026-12-18T10:00:42Z",
-  "lastRun": "2026-12-18T10:00:42Z",
-  "lastRunNote": "fr: translated avr-industry-regulations & avr-infrastructure-growth to passing ratio (1.2067 / 1.2115); pending removed=2",
-  "lastRunAt": "2026-12-18T10:00:42Z"
+  "last_run": "2026-12-18T11:31:08Z",
+  "lastRun": "2026-12-18T11:31:08Z",
+  "lastRunNote": "fr: translated avr-insurance-premium-savings & avr-inventory-management to passing ratio (1.2000 / 1.2045); pending removed=2",
+  "lastRunAt": "2026-12-18T11:31:08Z"
 }
