@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-hotel-resort-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-hyperscale-data-center"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-import-export-regulations"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-in-healthcare-medical-equipment"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-in-hot-climate-conditions"
     },
     {
@@ -11686,10 +11670,30 @@
       "lang": "fr",
       "slug": "avr-heavy-duty-vs-regular",
       "ratio": 1.1858
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-hotel-resort-guide",
+      "ratio": 1.2166
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-hyperscale-data-center",
+      "ratio": 1.2047
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-import-export-regulations",
+      "ratio": 1.202
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-in-healthcare-medical-equipment",
+      "ratio": 1.2077
     }
   ],
-  "last_run": "2026-12-18T07:00:18Z",
-  "lastRun": "2026-12-18T07:00:18Z",
-  "lastRunNote": "fr: translated avr-heat-dissipation-design & avr-heavy-duty-vs-regular to passing ratio (1.1872 / 1.1858)",
-  "lastRunAt": "2026-12-18T07:00:18Z"
+  "last_run": "2026-12-18T08:32:01Z",
+  "lastRun": "2026-12-18T08:32:01Z",
+  "lastRunNote": "fr: translated avr-import-export-regulations & avr-in-healthcare-medical-equipment to passing ratio (1.2020 / 1.2077); committed+pushed d27e41f; cf build+deploy OK",
+  "lastRunAt": "2026-12-18T08:32:01Z"
 }
