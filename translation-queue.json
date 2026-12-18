@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-for-laser-cutting"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-for-medical-imaging"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-for-printing-packaging-industry"
     },
     {
@@ -11674,10 +11666,20 @@
       "lang": "fr",
       "slug": "avr-for-laboratory-equipment",
       "ratio": 1.2023
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-laser-cutting",
+      "ratio": 1.2205
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-for-medical-imaging",
+      "ratio": 1.2277
     }
   ],
-  "last_run": "2026-12-18T01:00:13Z",
-  "lastRun": "2026-12-18T01:00:13Z",
-  "lastRunNote": "fr: translated avr-for-inverters & avr-for-laboratory-equipment to passing ratio (1.2007 / 1.2023)",
-  "lastRunAt": "2026-12-18T01:00:13Z"
+  "last_run": "2026-12-18T01:30:16Z",
+  "lastRun": "2026-12-18T01:30:16Z",
+  "lastRunNote": "fr: translated avr-for-laser-cutting & avr-for-medical-imaging to passing ratio (1.2205 / 1.2277)",
+  "lastRunAt": "2026-12-18T01:30:16Z"
 }
