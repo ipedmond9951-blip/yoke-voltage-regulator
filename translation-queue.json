@@ -28,18 +28,6 @@
     },
     {
       "lang": "fr",
-      "slug": "avr-space-applications"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-storage-guidelines"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-supply-chain-resilience"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-svc-vs-tnd-series"
     },
     {
@@ -11776,10 +11764,25 @@
       "lang": "fr",
       "slug": "avr-social-media-strategy",
       "ratio": 1.1943
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-space-applications",
+      "ratio": 1.196
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-storage-guidelines",
+      "ratio": 1.1902
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-supply-chain-resilience",
+      "ratio": 1.1975
     }
   ],
   "last_run": "2026-12-18",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: translated avr-smart-grid-integration (ratio 1.1939) and avr-social-media-strategy (1.1943): full section bodies, internal /en/->/fr/ links converted, external IEA/World Bank URLs preserved, cert tokens (IEC 60076, IEEE C57.13, CE, CB Scheme, RoHS, UL, KC, IEC 61000-4-30) intact, no CJK residue, no stub markers. git commit bdc2a99 pushed to origin/main; npm run cf:build succeeded. DEPLOY BLOCKED: wrangler is not authenticated in this unattended session (no CLOUDFLARE_API_TOKEN, no cached login); did NOT use --temporary to avoid a throwaway preview deploy. A real production deploy is still pending and needs Cloudflare credentials.",
-  "lastRunAt": "2026-12-19T07:31:41.767856+00:00"
+  "lastRunNote": "fr: batch-translated avr-space-applications (1.1960), avr-storage-guidelines (1.1902), avr-supply-chain-resilience (1.1975) by reusing the verified smart-grid fr template. All 3 were byte-identical to the base template except the topic phrase (verified). French slot surfaces were authored per-article to preserve correct elision/contraction: pour/du/d'[integ]/de X. Internal /en/ -> /fr/ links preserved from base. External IEA/World Bank URLs preserved. Cert tokens (IEC 60076, IEEE C57.13, CE, CB Scheme, RoHS, UL, KC, IEC 61000-4-30) intact. No CJK residue, no stub marker, no leftover 'réseaux intelligents : marché futur' topic text from base. git 460b39a pushed; wrangler deploy succeeded (version 67115f5c-1774-4276-8b64-076ff94e9190). Live pages verified: /fr/industry/{slug} serves the translated bodies, no 'Cette section résume' marker.",
+  "lastRunAt": "2026-12-19T08:00:18.425048+00:00"
 }
