@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "choosing-right-avr-brand-quality"
-    },
-    {
-      "lang": "fr",
-      "slug": "choosing-right-avr-capacity"
-    },
-    {
-      "lang": "fr",
       "slug": "common-avr-myths-debunked"
     },
     {
@@ -11807,10 +11799,20 @@
       "lang": "fr",
       "slug": "choosing-avr-african-market-guide",
       "ratio": 1.2212
+    },
+    {
+      "lang": "fr",
+      "slug": "choosing-right-avr-brand-quality",
+      "ratio": 1.1844
+    },
+    {
+      "lang": "fr",
+      "slug": "choosing-right-avr-capacity",
+      "ratio": 1.2148
     }
   ],
-  "last_run": "2026-12-19T06:59:00-08:00",
-  "lastRun": "2026-12-19T06:59:00-08:00",
-  "lastRunNote": "fr: translated avr-wholesale-bulk-purchase, choosing-avr-african-market-guide to passing ratio (1.22/1.22); cf:build OK; wrangler deploy blocked by Cloudflare auth (not logged in / no CLOUDFLARE_API_TOKEN) - retry deploy next run",
-  "lastRunAt": "2026-12-19T06:59:00-08:00"
+  "last_run": "2026-12-19T07:28:00-08:00",
+  "lastRun": "2026-12-19T07:28:00-08:00",
+  "lastRunNote": "fr: translated choosing-right-avr-brand-quality, choosing-right-avr-capacity to passing ratio (1.18/1.22); git commit+push OK; cf:build OK; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN in unattended env, retry deploy next run",
+  "lastRunAt": "2026-12-19T07:28:00-08:00"
 }
