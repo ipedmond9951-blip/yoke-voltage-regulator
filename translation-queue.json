@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "surge-protector-vs-avr-differences"
-    },
-    {
-      "lang": "fr",
-      "slug": "svc-vs-tnd-series-comparison"
-    },
-    {
-      "lang": "fr",
       "slug": "three-phase-vs-single-phase-avr-guide"
     },
     {
@@ -11827,10 +11819,20 @@
       "lang": "fr",
       "slug": "southern-africa-avr-trade",
       "ratio": 1.1977
+    },
+    {
+      "lang": "fr",
+      "slug": "surge-protector-vs-avr-differences",
+      "ratio": 1.1967
+    },
+    {
+      "lang": "fr",
+      "slug": "svc-vs-tnd-series-comparison",
+      "ratio": 1.2012
     }
   ],
-  "last_run": "2026-12-19T11:58:19-08:00",
-  "lastRun": "2026-12-19T11:58:19-08:00",
-  "lastRunNote": "fr: translated southeast-asia-avr-market (ratio 1.1989), southern-africa-avr-trade (ratio 1.1977) to pass; cf:build OK, wrangler deploy BLOCKED (no CLOUDFLARE_API_TOKEN)",
-  "lastRunAt": "2026-12-19T11:58:19-08:00"
+  "last_run": "2026-12-19T12:28:04-08:00",
+  "lastRun": "2026-12-19T12:28:04-08:00",
+  "lastRunNote": "fr: translated surge-protector-vs-avr-differences (ratio 1.1967), svc-vs-tnd-series-comparison (ratio 1.2012) to pass",
+  "lastRunAt": "2026-12-19T12:28:04-08:00"
 }
