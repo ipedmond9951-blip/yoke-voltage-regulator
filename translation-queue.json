@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-transformer-technology-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-transport-handling"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-tripping-causes-solutions"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-troubleshooting-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-understanding-response-time"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-underwater-applications"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-uptime-improvement"
     },
     {
@@ -11791,10 +11767,40 @@
       "lang": "fr",
       "slug": "avr-training-certification",
       "ratio": 1.2006
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-transformer-technology-guide",
+      "ratio": 1.1981
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-transport-handling",
+      "ratio": 1.1994
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-tripping-causes-solutions",
+      "ratio": 1.2017
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-troubleshooting-guide",
+      "ratio": 1.1944
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-understanding-response-time",
+      "ratio": 1.2018
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-underwater-applications",
+      "ratio": 1.1985
     }
   ],
   "last_run": "2026-12-19",
   "lastRun": "2026-12-19",
-  "lastRunNote": "fr: avr-trade-show-exhibition & avr-training-certification translated to passing ratio (~1.20) via validated family templates; committed + pushed to origin/main; npm run cf:build SUCCEEDED (OpenNext build complete). wrangler deploy BLOCKED again: no CLOUDFLARE_API_TOKEN/API_KEY and wrangler is not authenticated (interactive OAuth impossible unattended). Production NOT updated. Next run: retry deploy once credentials/login are available, or run in an authenticated context; then continue fr queue (52 pending).",
-  "lastRunAt": "2026-12-19T11:00:29.518713+00:00"
+  "lastRunNote": "fr: avr-understanding-response-time & avr-underwater-applications translated to passing ratio (~1.20/1.20); verified no CJK / no internal /en/ residue; git commit 844e839 pushed to origin/main; cf:build OK; wrangler deploy blocked - no CLOUDFLARE_API_TOKEN in non-interactive env",
+  "lastRunAt": "2026-12-19T12:31:55.649663+00:00"
 }
