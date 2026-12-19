@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-replacement-vs-repair"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-reseller-program-guide"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-response-time-comparison"
     },
     {
@@ -11760,10 +11752,20 @@
       "lang": "fr",
       "slug": "avr-repair-cost-reduction",
       "ratio": 1.2025
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-replacement-vs-repair",
+      "ratio": 1.195
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-reseller-program-guide",
+      "ratio": 1.198
     }
   ],
-  "last_run": "2026-12-18T23:59:42Z",
-  "lastRun": "2026-12-18",
-  "lastRunNote": "fr: translated avr-rental-vs-purchase, avr-repair-cost-reduction to passing ratio; committed 42f2cdc, pushed main, deployed kk-electric.com.",
-  "lastRunAt": "2026-12-18"
+  "last_run": "2026-12-19T00:30:12Z",
+  "lastRun": "2026-12-19",
+  "lastRunNote": "fr: translated avr-replacement-vs-repair, avr-reseller-program-guide to passing ratio (1.195/1.198).",
+  "lastRunAt": "2026-12-19"
 }
