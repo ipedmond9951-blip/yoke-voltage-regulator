@@ -11811,6 +11811,6 @@
   ],
   "last_run": "2026-12-19T06:59:00-08:00",
   "lastRun": "2026-12-19T06:59:00-08:00",
-  "lastRunNote": "fr: translated avr-wholesale-bulk-purchase, choosing-avr-african-market-guide to passing ratio (1.22/1.22)",
+  "lastRunNote": "fr: translated avr-wholesale-bulk-purchase, choosing-avr-african-market-guide to passing ratio (1.22/1.22); cf:build OK; wrangler deploy blocked by Cloudflare auth (not logged in / no CLOUDFLARE_API_TOKEN) - retry deploy next run",
   "lastRunAt": "2026-12-19T06:59:00-08:00"
 }
