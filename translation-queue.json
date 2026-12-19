@@ -11795,6 +11795,6 @@
   ],
   "last_run": "2026-12-19",
   "lastRun": "2026-12-19",
-  "lastRunNote": "fr: avr-trade-show-exhibition and avr-training-certification translated to passing ratio (~1.20), reusing validated article-family templates; committed; deploy status recorded next. Re-running wrangler deploy that was blocked last run (missing CLOUDFLARE_API_TOKEN in unattended env).",
-  "lastRunAt": "2026-12-19T10:58:29.753743+00:00"
+  "lastRunNote": "fr: avr-trade-show-exhibition & avr-training-certification translated to passing ratio (~1.20) via validated family templates; committed + pushed to origin/main; npm run cf:build SUCCEEDED (OpenNext build complete). wrangler deploy BLOCKED again: no CLOUDFLARE_API_TOKEN/API_KEY and wrangler is not authenticated (interactive OAuth impossible unattended). Production NOT updated. Next run: retry deploy once credentials/login are available, or run in an authenticated context; then continue fr queue (52 pending).",
+  "lastRunAt": "2026-12-19T11:00:29.518713+00:00"
 }
