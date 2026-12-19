@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-smart-grid-integration"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-social-media-strategy"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-solar-rated-vs-standard"
     },
     {
@@ -11774,10 +11766,20 @@
       "lang": "fr",
       "slug": "avr-smart-city-power",
       "ratio": 1.2067
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-smart-grid-integration",
+      "ratio": 1.1939
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-social-media-strategy",
+      "ratio": 1.1943
     }
   ],
   "last_run": "2026-12-18",
   "lastRun": "2026-12-18",
-  "lastRunNote": "fr: avr-servo-motor-regulation (1.1962) and avr-single-phase-vs-three-phase (1.1921) were already fully translated but left in pending by prior push-failed runs; reconciled to done. Then translated avr-size-comparison-guide (1.1905) and avr-smart-city-power (1.2067): full section bodies, /en/->/fr/ internal links, external IEA/World Bank URLs preserved, cert tokens (IEC 60076, IEEE C57.13, CE, CB, RoHS, IEC 61000-4-30, UL, KC) intact, no CJK residue, no stub markers. This run also pushes the 4 previously-deferred local commits (egress is back).",
-  "lastRunAt": "2026-12-19T05:11:40.292825+00:00"
+  "lastRunNote": "fr: translated avr-smart-grid-integration (ratio 1.1939) and avr-social-media-strategy (1.1943): full section bodies, internal /en/->/fr/ links converted, external IEA/World Bank URLs preserved, cert tokens (IEC 60076, IEEE C57.13, CE, CB Scheme, RoHS, UL, KC, IEC 61000-4-30) intact, no CJK residue, no stub markers. git commit bdc2a99 pushed to origin/main; npm run cf:build succeeded. DEPLOY BLOCKED: wrangler is not authenticated in this unattended session (no CLOUDFLARE_API_TOKEN, no cached login); did NOT use --temporary to avoid a throwaway preview deploy. A real production deploy is still pending and needs Cloudflare credentials.",
+  "lastRunAt": "2026-12-19T07:31:41.767856+00:00"
 }
