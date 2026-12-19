@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-response-time-comparison"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-retail-distribution-channels"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-return-policy-guide"
     },
     {
@@ -11762,10 +11754,20 @@
       "lang": "fr",
       "slug": "avr-reseller-program-guide",
       "ratio": 1.198
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-response-time-comparison",
+      "ratio": 1.1946
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-retail-distribution-channels",
+      "ratio": 1.197
     }
   ],
-  "last_run": "2026-12-19T00:30:12Z",
-  "lastRun": "2026-12-19",
-  "lastRunNote": "fr: translated avr-replacement-vs-repair, avr-reseller-program-guide to passing ratio (1.195/1.198).",
-  "lastRunAt": "2026-12-19"
+  "last_run": "2026-12-18",
+  "lastRun": "2026-12-18",
+  "lastRunNote": "Translated fr: avr-response-time-comparison, avr-retail-distribution-channels (ratios 1.19/1.20), committed 0edc15f, deployed Cloudflare 8f0ed1d7",
+  "lastRunAt": "2026-12-19T00:58:37.474766+00:00"
 }
