@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-servo-motor-regulation"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-single-phase-vs-three-phase"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-size-comparison-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-smart-city-power"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-smart-grid-integration"
     },
     {
@@ -11770,10 +11754,30 @@
     {
       "lang": "fr",
       "slug": "avr-serial-number-lookup"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-servo-motor-regulation",
+      "ratio": 1.1962
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-single-phase-vs-three-phase",
+      "ratio": 1.1921
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-size-comparison-guide",
+      "ratio": 1.1905
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-smart-city-power",
+      "ratio": 1.2067
     }
   ],
   "last_run": "2026-12-18",
   "lastRun": "2026-12-18",
-  "lastRunNote": "Translated fr: avr-sales-incentive-plan (ratio 1.2031), avr-school-university-guide (ratio 1.2018); all 6 sections each, internal /en/->/fr/ links converted, cert tokens (IEC 60076, IEEE C57.13, CE, CB, RoHS, IEC 61000-4-30) preserved, no CJK residue. LOCAL COMMIT 9a72347 created. PUSH+DEPLOY DEFERRED: git push and git ls-remote both timed out -> GitHub/Cloudflare egress unreachable this run. Next run: HEAD is ahead of origin/main; a successful push will sync this and prior queued commits, then resume with the next 2 pending tasks.",
-  "lastRunAt": "2026-12-19T02:31:41.021362+00:00"
+  "lastRunNote": "fr: avr-servo-motor-regulation (1.1962) and avr-single-phase-vs-three-phase (1.1921) were already fully translated but left in pending by prior push-failed runs; reconciled to done. Then translated avr-size-comparison-guide (1.1905) and avr-smart-city-power (1.2067): full section bodies, /en/->/fr/ internal links, external IEA/World Bank URLs preserved, cert tokens (IEC 60076, IEEE C57.13, CE, CB, RoHS, IEC 61000-4-30, UL, KC) intact, no CJK residue, no stub markers. This run also pushes the 4 previously-deferred local commits (egress is back).",
+  "lastRunAt": "2026-12-19T05:11:40.292825+00:00"
 }
