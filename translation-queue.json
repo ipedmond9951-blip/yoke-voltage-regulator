@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-warranty-claim-savings"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-warranty-comparison"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-warranty-terms-by-brand"
     },
     {
@@ -11801,10 +11793,20 @@
       "lang": "fr",
       "slug": "avr-warranty-claim-process",
       "ratio": 1.2063
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-warranty-claim-savings",
+      "ratio": 1.2025
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-warranty-comparison",
+      "ratio": 1.2033
     }
   ],
   "last_run": "2026-12-19",
   "lastRun": "2026-12-19",
-  "lastRunNote": "fr: avr-voltage-sensing-technology & avr-warranty-claim-process translated to passing ratio (~1.21); verified no CJK, all internal links /fr/, external World Bank & IEA URLs preserved, cert tokens (IEC 60076, IEEE C57.13, CE, CB, RoHS, IEC 61000-4-30, UL, KC) intact, HTML tags balanced; headings and other-language bodies untouched.",
-  "lastRunAt": "2026-12-19T13:28:44.964359+00:00"
+  "lastRunNote": "fr: avr-warranty-claim-savings & avr-warranty-comparison translated to passing ratio (~1.20); verified no foreign-language residue, /en/ internal links rewritten to /fr/, external IEA/World Bank URLs preserved, cert tokens (IEC 60076, IEEE C57.13, CE, CB, RoHS, UL, KC, IEC 61000-4-30) all retained. Committed + pushed + cf:build OK; wrangler deploy BLOCKED - Cloudflare not authenticated in unattended session (no CLOUDFLARE_API_TOKEN). Will ship on next authenticated deploy.",
+  "lastRunAt": "2026-12-19T14:00:38.807898+00:00"
 }
