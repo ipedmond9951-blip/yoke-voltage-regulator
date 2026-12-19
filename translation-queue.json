@@ -11833,6 +11833,6 @@
   ],
   "last_run": "2026-12-19T12:28:04-08:00",
   "lastRun": "2026-12-19T12:28:04-08:00",
-  "lastRunNote": "fr: translated surge-protector-vs-avr-differences (ratio 1.1967), svc-vs-tnd-series-comparison (ratio 1.2012) to pass",
+  "lastRunNote": "fr: translated surge-protector-vs-avr-differences (ratio 1.1967), svc-vs-tnd-series-comparison (ratio 1.2012) to pass; cf:build OK, wrangler deploy BLOCKED (no CLOUDFLARE_API_TOKEN)",
   "lastRunAt": "2026-12-19T12:28:04-08:00"
 }
