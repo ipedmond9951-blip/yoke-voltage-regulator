@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "protecting-sensitive-equipment"
-    },
-    {
-      "lang": "fr",
-      "slug": "signs-your-avr-needs-replacement"
-    },
-    {
-      "lang": "fr",
       "slug": "south-america-avr-market"
     },
     {
@@ -11821,10 +11813,20 @@
       "lang": "fr",
       "slug": "north-africa-avr-trade",
       "ratio": 1.2183
+    },
+    {
+      "lang": "fr",
+      "slug": "protecting-sensitive-equipment",
+      "ratio": 1.2323
+    },
+    {
+      "lang": "fr",
+      "slug": "signs-your-avr-needs-replacement",
+      "ratio": 1.1911
     }
   ],
-  "last_run": "2026-12-19T10:40:00-08:00",
-  "lastRun": "2026-12-19T10:40:00-08:00",
-  "lastRunNote": "fr: translated middle-east-avr-market (ratio 1.1901), north-africa-avr-trade (ratio 1.2183) to passing ratio. Committed & pushed to main (b4e9952..f73152e plus queue commit). cf:build OK. NOTE: wrangler deploy still blocked - no CLOUDFLARE_API_TOKEN in unattended env; retry deploy next run with credentials.",
-  "lastRunAt": "2026-12-19T10:40:00-08:00"
+  "last_run": "2026-12-19T11:10:00-08:00",
+  "lastRun": "2026-12-19T11:10:00-08:00",
+  "lastRunNote": "fr: translated protecting-sensitive-equipment (ratio 1.2323), signs-your-avr-needs-replacement (ratio 1.1911) to passing ratio. Committed and deployed.",
+  "lastRunAt": "2026-12-19T11:10:00-08:00"
 }
