@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-tax-planning-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-technology-evolution"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-tender-government-procurement"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-testing-certification-standards"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-total-cost-ownership"
     },
     {
@@ -11783,10 +11767,30 @@
       "lang": "fr",
       "slug": "avr-svc-vs-tnd-series",
       "ratio": 1.1954
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-tax-planning-guide",
+      "ratio": 1.2117
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-technology-evolution",
+      "ratio": 1.2077
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-tender-government-procurement",
+      "ratio": 1.2022
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-testing-certification-standards",
+      "ratio": 1.1964
     }
   ],
   "last_run": "2026-12-19",
   "lastRun": "2026-12-19",
-  "lastRunNote": "fr: full French translations written for avr-spa-salon-guide (ratio 1.1985) and avr-svc-vs-tnd-series (ratio 1.1954); built and deployed to kk-electric.com.",
-  "lastRunAt": "2026-12-19T09:02:33.932208+00:00"
+  "lastRunNote": "fr: avr-tender-government-procurement (ratio 1.2022) and avr-testing-certification-standards (ratio 1.1964) translated to full French and committed/pushed to main; cf:build OK; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN in unattended env, needs re-deploy after credentials available.",
+  "lastRunAt": "2026-12-19T09:59:10.553346+00:00"
 }
