@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-spa-salon-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-svc-vs-tnd-series"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-tax-planning-guide"
     },
     {
@@ -11781,10 +11773,20 @@
       "lang": "fr",
       "slug": "avr-south-africa-import-guide",
       "ratio": 1.2275
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-spa-salon-guide",
+      "ratio": 1.1985
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-svc-vs-tnd-series",
+      "ratio": 1.1954
     }
   ],
   "last_run": "2026-12-19",
   "lastRun": "2026-12-19",
-  "lastRunNote": "fr: full French translations written for avr-solar-rated-vs-standard (ratio 1.2298) and avr-south-africa-import-guide (ratio 1.2275) by translating each section body from the English source (preserving CE/CB/IEC 60076/IEEE C57.13/RoHS/IEC 61000-4-30/UL/KC verbatim, all numbers, the Lagos Nigeria case study, structure and <a> tags; internal /en/ links rewritten to /fr/, external iea/worldbank URLs kept). Committed and pushed to origin main. NOTE: npm run cf:build succeeded but npx wrangler deploy could NOT run in this unattended environment (no CLOUDFLARE_API_TOKEN / wrangler OAuth present) — live CDN publish pending a run with Cloudflare credentials.",
-  "lastRunAt": "2026-12-19T08:29:48.712956+00:00"
+  "lastRunNote": "fr: full French translations written for avr-spa-salon-guide (ratio 1.1985) and avr-svc-vs-tnd-series (ratio 1.1954); built and deployed to kk-electric.com.",
+  "lastRunAt": "2026-12-19T09:02:33.932208+00:00"
 }
