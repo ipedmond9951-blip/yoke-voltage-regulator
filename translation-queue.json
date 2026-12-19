@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-total-cost-ownership"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-trade-credit-finance"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-trade-show-exhibition"
     },
     {
@@ -11787,10 +11779,20 @@
       "lang": "fr",
       "slug": "avr-testing-certification-standards",
       "ratio": 1.1964
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-total-cost-ownership",
+      "ratio": 1.1944
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-trade-credit-finance",
+      "ratio": 1.1968
     }
   ],
   "last_run": "2026-12-19",
   "lastRun": "2026-12-19",
-  "lastRunNote": "fr: avr-tender-government-procurement (ratio 1.2022) and avr-testing-certification-standards (ratio 1.1964) translated to full French and committed/pushed to main; cf:build OK; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN in unattended env, needs re-deploy after credentials available.",
-  "lastRunAt": "2026-12-19T09:59:10.553346+00:00"
+  "lastRunNote": "fr: avr-total-cost-ownership and avr-trade-credit-finance translated to passing ratio; committed+pushed+cf:build OK, but wrangler deploy blocked (no CLOUDFLARE_API_TOKEN/login in unattended env) — production not yet updated, retry deploy next run.",
+  "lastRunAt": "2026-12-19T10:29:59.092423+00:00"
 }
