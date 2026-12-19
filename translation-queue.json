@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-return-policy-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-risk-management-value"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-roi-calculation-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-safety-precautions"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-sales-incentive-plan"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-school-university-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-seasonal-demand-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-serial-number-lookup"
-    },
-    {
-      "lang": "fr",
       "slug": "avr-servo-motor-regulation"
     },
     {
@@ -11764,10 +11732,48 @@
       "lang": "fr",
       "slug": "avr-retail-distribution-channels",
       "ratio": 1.197
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-return-policy-guide",
+      "ratio": 1.198
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-risk-management-value",
+      "ratio": 1.2036
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-roi-calculation-guide",
+      "ratio": 1.17
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-safety-precautions",
+      "ratio": 1.1729
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-sales-incentive-plan",
+      "ratio": 1.2031
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-school-university-guide",
+      "ratio": 1.2018
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-seasonal-demand-guide"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-serial-number-lookup"
     }
   ],
   "last_run": "2026-12-18",
   "lastRun": "2026-12-18",
-  "lastRunNote": "Translated fr: avr-response-time-comparison, avr-retail-distribution-channels (ratios 1.19/1.20), committed 0edc15f, deployed Cloudflare 8f0ed1d7",
-  "lastRunAt": "2026-12-19T00:58:37.474766+00:00"
+  "lastRunNote": "Translated fr: avr-sales-incentive-plan (ratio 1.2031), avr-school-university-guide (ratio 1.2018); all 6 sections each, internal /en/->/fr/ links converted, cert tokens (IEC 60076, IEEE C57.13, CE, CB, RoHS, IEC 61000-4-30) preserved, no CJK residue. LOCAL COMMIT 9a72347 created. PUSH+DEPLOY DEFERRED: git push and git ls-remote both timed out -> GitHub/Cloudflare egress unreachable this run. Next run: HEAD is ahead of origin/main; a successful push will sync this and prior queued commits, then resume with the next 2 pending tasks.",
+  "lastRunAt": "2026-12-19T02:31:41.021362+00:00"
 }
