@@ -11835,8 +11835,8 @@
       "ratio": 1.2129
     }
   ],
-  "last_run": "2026-12-19T13:27:14-08:00",
-  "lastRun": "2026-12-19T13:27:14-08:00",
-  "lastRunNote": "fr: translated understanding-appliance-voltage-tolerance (ratio 1.2140) and understanding-avr-overload-capacity (ratio 1.2129) to pass; 2 articles committed; cf:build + wrangler deploy attempted",
-  "lastRunAt": "2026-12-19T13:27:14-08:00"
+  "last_run": "2026-12-19T13:28:42-08:00",
+  "lastRun": "2026-12-19T13:28:42-08:00",
+  "lastRunNote": "fr: translated understanding-appliance-voltage-tolerance (ratio 1.2140) and understanding-avr-overload-capacity (ratio 1.2129) to pass; both committed and pushed to main; cf:build OK, wrangler deploy BLOCKED (no CLOUDFLARE_API_TOKEN and no wrangler login profile)",
+  "lastRunAt": "2026-12-19T13:28:42-08:00"
 }
