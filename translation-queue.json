@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-wholesale-bulk-purchase"
-    },
-    {
-      "lang": "fr",
-      "slug": "choosing-avr-african-market-guide"
-    },
-    {
-      "lang": "fr",
       "slug": "choosing-right-avr-brand-quality"
     },
     {
@@ -11805,10 +11797,20 @@
       "lang": "fr",
       "slug": "avr-whatsapp-business-guide",
       "ratio": 1.188
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-wholesale-bulk-purchase",
+      "ratio": 1.2153
+    },
+    {
+      "lang": "fr",
+      "slug": "choosing-avr-african-market-guide",
+      "ratio": 1.2212
     }
   ],
-  "last_run": "2026-12-19T06:27:43-08:00",
-  "lastRun": "2026-12-19T06:27:43-08:00",
-  "lastRunNote": "fr: translated avr-warranty-terms-by-brand, avr-whatsapp-business-guide to passing ratio (1.19/1.19)",
-  "lastRunAt": "2026-12-19T06:27:43-08:00"
+  "last_run": "2026-12-19T06:59:00-08:00",
+  "lastRun": "2026-12-19T06:59:00-08:00",
+  "lastRunNote": "fr: translated avr-wholesale-bulk-purchase, choosing-avr-african-market-guide to passing ratio (1.22/1.22)",
+  "lastRunAt": "2026-12-19T06:59:00-08:00"
 }
