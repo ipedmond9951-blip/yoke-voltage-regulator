@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "southeast-asia-avr-market"
-    },
-    {
-      "lang": "fr",
-      "slug": "southern-africa-avr-trade"
-    },
-    {
-      "lang": "fr",
       "slug": "surge-protector-vs-avr-differences"
     },
     {
@@ -11825,10 +11817,20 @@
       "lang": "fr",
       "slug": "south-asia-avr-market",
       "ratio": 1.1968
+    },
+    {
+      "lang": "fr",
+      "slug": "southeast-asia-avr-market",
+      "ratio": 1.1989
+    },
+    {
+      "lang": "fr",
+      "slug": "southern-africa-avr-trade",
+      "ratio": 1.1977
     }
   ],
-  "last_run": "2026-12-19T12:27:00-08:00",
-  "lastRun": "2026-12-19T12:27:00-08:00",
-  "lastRunNote": "fr: translated south-america-avr-market (ratio 1.1971), south-asia-avr-market (ratio 1.1968) to passing ratio. Committed+pushed to main (45bea08). cf:build OK; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN in unattended env (re-run deploy manually when token available).",
-  "lastRunAt": "2026-12-19T12:27:00-08:00"
+  "last_run": "2026-12-19T11:58:19-08:00",
+  "lastRun": "2026-12-19T11:58:19-08:00",
+  "lastRunNote": "fr: translated southeast-asia-avr-market (ratio 1.1989), southern-africa-avr-trade (ratio 1.1977) to pass; cf:build OK, wrangler deploy BLOCKED (no CLOUDFLARE_API_TOKEN)",
+  "lastRunAt": "2026-12-19T11:58:19-08:00"
 }
