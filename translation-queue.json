@@ -11823,8 +11823,8 @@
       "ratio": 1.2183
     }
   ],
-  "last_run": "2026-12-19T10:35:00-08:00",
-  "lastRun": "2026-12-19T10:35:00-08:00",
-  "lastRunNote": "fr: translated middle-east-avr-market (ratio 1.1901), north-africa-avr-trade (ratio 1.2183)",
-  "lastRunAt": "2026-12-19T10:35:00-08:00"
+  "last_run": "2026-12-19T10:40:00-08:00",
+  "lastRun": "2026-12-19T10:40:00-08:00",
+  "lastRunNote": "fr: translated middle-east-avr-market (ratio 1.1901), north-africa-avr-trade (ratio 1.2183) to passing ratio. Committed & pushed to main (b4e9952..f73152e plus queue commit). cf:build OK. NOTE: wrangler deploy still blocked - no CLOUDFLARE_API_TOKEN in unattended env; retry deploy next run with credentials.",
+  "lastRunAt": "2026-12-19T10:40:00-08:00"
 }
