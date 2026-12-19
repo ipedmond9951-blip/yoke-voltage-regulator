@@ -16,22 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "industrial-applications-voltage-stabilizers"
-    },
-    {
-      "lang": "fr",
-      "slug": "industrial-avr-installation-case-studies"
-    },
-    {
-      "lang": "fr",
-      "slug": "middle-east-avr-market"
-    },
-    {
-      "lang": "fr",
-      "slug": "north-africa-avr-trade"
-    },
-    {
-      "lang": "fr",
       "slug": "protecting-sensitive-equipment"
     },
     {
@@ -11817,10 +11801,30 @@
       "lang": "fr",
       "slug": "how-to-calculate-avr-kva-requirements",
       "ratio": 1.1958
+    },
+    {
+      "lang": "fr",
+      "slug": "industrial-applications-voltage-stabilizers",
+      "ratio": 1.2375
+    },
+    {
+      "lang": "fr",
+      "slug": "industrial-avr-installation-case-studies",
+      "ratio": 1.1892
+    },
+    {
+      "lang": "fr",
+      "slug": "middle-east-avr-market",
+      "ratio": 1.1901
+    },
+    {
+      "lang": "fr",
+      "slug": "north-africa-avr-trade",
+      "ratio": 1.2183
     }
   ],
-  "last_run": "2026-12-19T09:28:51-08:00",
-  "lastRun": "2026-12-19T09:28:51-08:00",
-  "lastRunNote": "fr: translated how-power-quality-affects-manufacturing (ratio 1.2037), how-to-calculate-avr-kva-requirements (ratio 1.1958) to passing ratio. Committed & pushed to main. cf:build OK. NOTE: wrangler deploy still blocked - no CLOUDFLARE_API_TOKEN / wrangler auth in unattended env; retry deploy next run with credentials.",
-  "lastRunAt": "2026-12-19T09:28:51-08:00"
+  "last_run": "2026-12-19T10:35:00-08:00",
+  "lastRun": "2026-12-19T10:35:00-08:00",
+  "lastRunNote": "fr: translated middle-east-avr-market (ratio 1.1901), north-africa-avr-trade (ratio 1.2183)",
+  "lastRunAt": "2026-12-19T10:35:00-08:00"
 }
