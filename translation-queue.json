@@ -15,14 +15,6 @@
   "unit": "sections[].body char length ratio target/en",
   "pending": [
     {
-      "lang": "fr",
-      "slug": "whole-house-voltage-regulator-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "yoke-avr-installation-guide"
-    },
-    {
       "lang": "pt",
       "slug": "african-avr-market-analysis"
     },
@@ -11839,10 +11831,20 @@
       "lang": "fr",
       "slug": "west-africa-avr-trade",
       "ratio": 1.2167
+    },
+    {
+      "lang": "fr",
+      "slug": "whole-house-voltage-regulator-guide",
+      "ratio": 1.1555
+    },
+    {
+      "lang": "fr",
+      "slug": "yoke-avr-installation-guide",
+      "ratio": 1.2059
     }
   ],
-  "last_run": "2026-12-19T15:01:34-08:00",
-  "lastRun": "2026-12-19T15:01:34-08:00",
-  "lastRunNote": "fr: translated voltage-regulation-television-film-production (ratio 1.1975) and west-africa-avr-trade (ratio 1.2167); content committed+pushed (2a0e9e5), npm run cf:build OK. wrangler deploy blocked: CLOUDFLARE_API_TOKEN not set and no wrangler login cache in this non-interactive scheduled run (persistent env limitation, not a code error). fr now fully complete; next language pt.",
-  "lastRunAt": "2026-12-19T15:01:34-08:00"
+  "last_run": "2026-12-19T15:29:07-08:00",
+  "lastRun": "2026-12-19T15:29:07-08:00",
+  "lastRunNote": "fr: translated whole-house-voltage-regulator-guide (ratio 1.1555) and yoke-avr-installation-guide (ratio 1.2059) to passing ratio",
+  "lastRunAt": "2026-12-19T15:29:07-08:00"
 }
