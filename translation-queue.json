@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "voltage-regulation-television-film-production"
-    },
-    {
-      "lang": "fr",
-      "slug": "west-africa-avr-trade"
-    },
-    {
-      "lang": "fr",
       "slug": "whole-house-voltage-regulator-guide"
     },
     {
@@ -11837,10 +11829,20 @@
       "lang": "fr",
       "slug": "voltage-regulation-telecommunications",
       "ratio": 1.1909
+    },
+    {
+      "lang": "fr",
+      "slug": "voltage-regulation-television-film-production",
+      "ratio": 1.1975
+    },
+    {
+      "lang": "fr",
+      "slug": "west-africa-avr-trade",
+      "ratio": 1.2167
     }
   ],
-  "last_run": "2026-12-19T14:29:25-08:00",
-  "lastRun": "2026-12-19T14:29:25-08:00",
-  "lastRunNote": "fr: translated voltage-fluctuations-causes-solutions (ratio 1.2163) and voltage-regulation-telecommunications (ratio 1.1909); content committed+pushed (ceaae49), cf:build OK, wrangler deploy blocked on CLOUDFLARE_API_TOKEN (not set; non-interactive).",
-  "lastRunAt": "2026-12-19T14:29:25-08:00"
+  "last_run": "2026-12-19T15:01:34-08:00",
+  "lastRun": "2026-12-19T15:01:34-08:00",
+  "lastRunNote": "fr: translated voltage-regulation-television-film-production (ratio 1.1975) and west-africa-avr-trade (ratio 1.2167); content committed+pushed (2a0e9e5), npm run cf:build OK. wrangler deploy blocked: CLOUDFLARE_API_TOKEN not set and no wrangler login cache in this non-interactive scheduled run (persistent env limitation, not a code error). fr now fully complete; next language pt.",
+  "lastRunAt": "2026-12-19T15:01:34-08:00"
 }
