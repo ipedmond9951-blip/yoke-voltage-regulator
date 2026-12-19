@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "three-phase-vs-single-phase-avr-guide"
-    },
-    {
-      "lang": "fr",
-      "slug": "top-10-china-avr-brands-africa-2026"
-    },
-    {
-      "lang": "fr",
       "slug": "understanding-appliance-voltage-tolerance"
     },
     {
@@ -11829,10 +11821,20 @@
       "lang": "fr",
       "slug": "svc-vs-tnd-series-comparison",
       "ratio": 1.2012
+    },
+    {
+      "lang": "fr",
+      "slug": "three-phase-vs-single-phase-avr-guide",
+      "ratio": 1.1835
+    },
+    {
+      "lang": "fr",
+      "slug": "top-10-china-avr-brands-africa-2026",
+      "ratio": 1.2025
     }
   ],
-  "last_run": "2026-12-19T12:28:04-08:00",
-  "lastRun": "2026-12-19T12:28:04-08:00",
-  "lastRunNote": "fr: translated surge-protector-vs-avr-differences (ratio 1.1967), svc-vs-tnd-series-comparison (ratio 1.2012) to pass; cf:build OK, wrangler deploy BLOCKED (no CLOUDFLARE_API_TOKEN)",
-  "lastRunAt": "2026-12-19T12:28:04-08:00"
+  "last_run": "2026-12-19T13:02:20-08:00",
+  "lastRun": "2026-12-19T13:02:20-08:00",
+  "lastRunNote": "fr: translated three-phase-vs-single-phase-avr-guide (ratio 1.1835), top-10-china-avr-brands-africa-2026 (ratio 1.2025) to pass; cf:build OK, wrangler deploy BLOCKED (no CLOUDFLARE_API_TOKEN)",
+  "lastRunAt": "2026-12-19T13:02:20-08:00"
 }
