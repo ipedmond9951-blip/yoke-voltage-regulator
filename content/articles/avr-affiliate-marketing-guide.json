@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Affiliate Marketing Guide",
     "zh": "AVR联盟营销指南",
-    "es": "Regulador de Voltaje Automático Affiliate Marketing Guía",
+    "es": "Guía de Marketing de Afiliados para AVR",
     "fr": "Régulateur de Tension Automatique Affiliate Marketing Guide",
     "ar": "منظم الجهد التلقائي دليل التسويق بالعمولة",
     "pt": "Regulador de Tensão Automático Affiliate Marketing Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Affiliate Marketing Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR联盟营销指南的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Affiliate Marketing Guía. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Gane como afiliado de AVR: guía práctica para promover reguladores de voltaje rentables en mercados de red inestable, con datos de ahorro y certificación.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique Affiliate Marketing Guide. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي Affiliate Marketing دليل. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Affiliate Marketing Guia. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR联盟营销指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre los reguladores automáticos de voltaje (AVR) de YOKE.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto fluctúa el voltaje de la red en estos mercados?</strong></p><p>En muchos mercados africanos y emergentes el voltaje oscila con frecuencia de 160 V a 280 V, mientras los equipos están diseñados para 220-240 V ± 10%. Ese rango es el que obliga a dimensionar bien el AVR.</p><p><strong>¿Con qué precisión y tiempo de respuesta trabajan los AVR de YOKE?</strong></p><p>Según el modelo, los sistemas ofrecen una precisión de regulación de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms, con una eficiencia superior al 95% a carga nominal.</p><p><strong>¿Qué normas internacionales cumplen estos productos?</strong></p><p>Los AVR de YOKE cumplen IEC 60076 (transformadores de potencia), IEEE C57.13 (reguladores de voltaje), CE y el CB Scheme. Cada unidad se entrega con certificados de ensayo de tipo y garantía internacional de 1 año.</p><p><strong>¿Qué resultados reales se han observado?</strong></p><p>En una planta textil de Lagos (Nigeria), tras instalar un estabilizador trifásico YOKE SVC-50KVA se registró una reducción del 97% de los eventos de voltaje, y el sistema se amortizó en 4 meses.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي دليل التسويق بالعمولة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas às perguntas mais comuns que nossos clientes fazem. Para orientação específica de projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",

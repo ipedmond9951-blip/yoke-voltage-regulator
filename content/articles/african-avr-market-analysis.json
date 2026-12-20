@@ -7,7 +7,7 @@
   "title": {
     "en": "African AVR Market Analysis: Growth Opportunities",
     "zh": "非洲AVR市场分析：增长机会",
-    "es": "Análisis de Mercado Africano de AVR: Oportunidades de Crecimiento",
+    "es": "Mercado Africano de AVR: Oportunidades de Crecimiento",
     "fr": "Afriquen Régulateur de Tension Automatique Analyse de Marché: Opportunités de Croissance",
     "ar": "تحليل السوق لـمنظم الجهد التلقائي في الأفريقي: فرص النمو",
     "pt": "Análise de Mercado Africano de AVR: Oportunidades de Crescimento",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering African AVR Market Analysis: Growth Opportunities. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖非洲AVR市场分析：增长机会的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering African AVR Market Analysis: Growth Opportunities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Analice el mercado africano de reguladores automáticos de voltaje: oportunidades de crecimiento, ahorro y protección para redes inestables de 160 a 280 V.",
     "fr": "Comprehensive guide covering African AVR Market Analysis: Growth Opportunities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering African AVR Market Analysis: Growth Opportunities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering African AVR Market Analysis: Growth Opportunities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是非洲AVR市场分析：增长机会的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer una consulta gratuita.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre los reguladores automáticos de voltaje (AVR) de YOKE.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto fluctúa el voltaje de la red en estos mercados?</strong></p><p>En muchos mercados africanos y emergentes el voltaje oscila con frecuencia de 160 V a 280 V, mientras los equipos están diseñados para 220-240 V ± 10%. Ese rango es el que obliga a dimensionar bien el AVR.</p><p><strong>¿Con qué precisión y tiempo de respuesta trabajan los AVR de YOKE?</strong></p><p>Según el modelo, los sistemas ofrecen una precisión de regulación de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms, con una eficiencia superior al 95% a carga nominal.</p><p><strong>¿Qué normas internacionales cumplen estos productos?</strong></p><p>Los AVR de YOKE cumplen IEC 60076 (transformadores de potencia), IEEE C57.13 (reguladores de voltaje), CE y el CB Scheme. Cada unidad se entrega con certificados de ensayo de tipo y garantía internacional de 1 año.</p><p><strong>¿Qué resultados reales se han observado?</strong></p><p>En una planta textil de Lagos (Nigeria), tras instalar un estabilizador trifásico YOKE SVC-50KVA se registró una reducción del 97% de los eventos de voltaje, y el sistema se amortizó en 4 meses.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تحليل السوق لـمنظم الجهد التلقائي في الأفريقي: فرص النمو». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as perguntas mais comuns que nossos clientes fazem. Para orientação específica de projeto, nossa equipe de engenharia está disponível para consulta gratuita.</p>",
