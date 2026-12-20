@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-case-study-pharmaceutical-lab"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-case-study-rice-mill"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-case-study-south-african-mine"
     },
     {
@@ -11881,10 +11873,20 @@
       "lang": "pt",
       "slug": "avr-case-study-nigerian-factory",
       "ratio": 1.1139
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-pharmaceutical-lab",
+      "ratio": 1.1229
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-rice-mill",
+      "ratio": 1.1225
     }
   ],
-  "last_run": "2026-12-20T00:01:23-08:00",
-  "lastRun": "2026-12-20T00:01:23-08:00",
-  "lastRunNote": "pt: translated avr-case-study-manufacturing-plant (ratio 1.1138) and avr-case-study-nigerian-factory (ratio 1.1139); committed+pushed to main (dfc7c77); cf:build OK; wrangler deploy BLOCKED - non-interactive env has no CLOUDFLARE_API_TOKEN and no cached OAuth (wrangler whoami: not authenticated), needs desktop re-login; next authenticated full-state deploy picks these up. Derived from validated PT case-study boilerplate (ice-factory); only the per-article case phrase swapped: 'manufacturing plant reduces repair costs 60%' -> 'planta de manufatura que reduz os custos de reparação em 60%'; 'nigerian factory reduces downtime with avr' -> 'fábrica nigeriana que reduz o tempo de inatividade com AVR'. /en/ internal links -> /pt/; certs/standards (IEC 60076/IEEE C57.13/CE/CB Scheme/RoHS/IEC 61000-4-30/UL/KC) + all models & numbers (SVC-3000VA/TND-SVC-3000VA/SVC-10KVA/SVC-50KVA; 10.000/250.000/8.500 USD, 12.000 units, 47 countries, 15 eventos, 18 meses, 8.000-12.000h) preserved verbatim; pure PT, no CJK/EN residue; EN + other-lang bodies untouched.",
-  "lastRunAt": "2026-12-20T00:01:23-08:00"
+  "last_run": "2026-12-20T00:29:27-08:00",
+  "lastRun": "2026-12-20T00:29:27-08:00",
+  "lastRunNote": "pt: translated avr-case-study-pharmaceutical-lab (ratio 1.1229) and avr-case-study-rice-mill (ratio 1.1225); committed+pushed to main (7b71940); cf:build OK; wrangler deploy BLOCKED - non-interactive env has no CLOUDFLARE_API_TOKEN and no cached OAuth (wrangler whoami: not authenticated), next authenticated full-state deploy picks these up. Method: templated from validated sibling avr-case-study-ice-factory PT (diff-verified identical EN case-study boilerplate; only the embedded per-article case phrase differs across all case-study articles). Improved grammar vs raw phrase swap: replaced feminine segment 'uma fábrica de gelo mantém a capacidade de produção' with masculine clean clauses 'um laboratório farmacêutico que garante a precisão experimental' / 'um moinho de arroz que alcança qualidade de produção consistente', which read correctly in all 4 host contexts (No caso de / Ao avaliar / implementação de / implementações de). Internal links /en/ -> /pt/ (inherited; verified 9 /pt/ 0 /en/); certs/standards (IEC 60076 / IEEE C57.13 / CE / CB Scheme / RoHS / IEC 61000-4-30 / UL / KC) + all models & numbers (SVC-3000VA/TND-SVC-3000VA/SVC-10KVA/SVC-50KVA; 10.000/250.000/8.500 USD, 12.000 units, 47 countries, 15 eventos/dia, 18 meses, 8.000-12.000h, ±2%/±3%, 95%/97%, 23%/68%) preserved verbatim; pure PT, no CJK/EN/gelo residue; EN + other-lang bodies and all headings untouched.",
+  "lastRunAt": "2026-12-20T00:29:27-08:00"
 }
