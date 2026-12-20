@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "african-avr-market-analysis"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-5g-telecommunications"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-affiliate-marketing-guide"
     },
     {
@@ -11841,10 +11833,20 @@
       "lang": "fr",
       "slug": "yoke-avr-installation-guide",
       "ratio": 1.2059
+    },
+    {
+      "lang": "pt",
+      "slug": "african-avr-market-analysis",
+      "ratio": 1.1293
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-5g-telecommunications",
+      "ratio": 1.1211
     }
   ],
-  "last_run": "2026-12-19T15:29:07-08:00",
-  "lastRun": "2026-12-19T15:29:07-08:00",
-  "lastRunNote": "fr: translated whole-house-voltage-regulator-guide (ratio 1.1555) and yoke-avr-installation-guide (ratio 1.2059) to passing ratio",
-  "lastRunAt": "2026-12-19T15:29:07-08:00"
+  "last_run": "2026-12-19T16:03:23-08:00",
+  "lastRun": "2026-12-19T16:03:23-08:00",
+  "lastRunNote": "pt: translated african-avr-market-analysis (ratio 1.1293) and avr-5g-telecommunications (ratio 1.1211) to passing ratio; cf:build ok, wrangler deployed to kk-electric.com",
+  "lastRunAt": "2026-12-19T16:03:23-08:00"
 }
