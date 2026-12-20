@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-buying-guide-industrial-buyers"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-buying-guide-small-business"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-bypass-switch-function"
     },
     {
@@ -11857,6 +11849,18 @@
       "lang": "pt",
       "slug": "avr-buying-guide-home-users",
       "ratio": 1.1074
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-buying-guide-industrial-buyers",
+      "status": "translated-and-pushed",
+      "deploy": "pending-cloudflare-relogin"
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-buying-guide-small-business",
+      "status": "translated-and-pushed",
+      "deploy": "pending-cloudflare-relogin"
     }
   ],
   "last_run": "2026-12-19T19:29:35-08:00",
