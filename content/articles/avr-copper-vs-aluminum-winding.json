@@ -7,7 +7,7 @@
   "title": {
     "en": "Copper vs Aluminum Winding AVR Comparison",
     "zh": "铜绕组vs铝绕组AVR比较",
-    "es": "Copper vs Aluminum Winding Regulador de Voltaje Automático Comparación",
+    "es": "AVR: bobinado de cobre o aluminio, cuál conviene",
     "fr": "Copper vs Aluminum Winding Régulateur de Tension Automatique Comparaison",
     "ar": "مقارنة منظم الجهد بملف نحاسي مقابل ألمنيومي",
     "pt": "Copper vs Aluminum Winding Regulador de Tensão Automático Comparison",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Copper vs Aluminum Winding AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖铜绕组vs铝绕组AVR比较的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Copper vs Aluminum Winding AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Compare el bobinado de cobre o aluminio del AVR: elíjelo por pérdida, temperatura y durabilidad, con precisión ±2-5 % y respuesta de 10-500 ms según modelo.",
     "fr": "Comprehensive guide covering Copper vs Aluminum Winding AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Copper vs Aluminum Winding AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Copper vs Aluminum Winding AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是铜绕组vs铝绕组AVR比较的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación ofrecemos respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>A continuación, respuestas basadas en los datos de esta guía. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consulta gratuita.</p><strong>¿Qué precisión de regulación ofrece un AVR de YOKE?</strong><p>Los sistemas AVR de YOKE trabajan con una precisión de ±2 % a ±5 % según el modelo, con tiempos de respuesta que van desde 10 ms hasta 500 ms.</p><strong>¿Qué rango de voltaje de entrada cubren?</strong><p>En muchos mercados africanos el voltaje de entrada oscila entre 160 V y 280 V, mientras el equipo está diseñado para 220-240 V ± 10 %.</p><strong>¿Cómo afecta una mala calidad de voltaje al equipo?</strong><p>Las caídas de tensión hacen que el equipo consuma más corriente, lo que provoca sobrecalentamiento y fallos prematuros; las sobretensiones pueden destruir componentes sensibles de forma inmediata.</p><strong>¿Qué norma conviene usar para auditar la energía?</strong><p>Se recomienda una auditoría de calidad de energía con equipos de medición conformes con IEC 61000-4-30.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «مقارنة منظم الجهد بملف نحاسي مقابل ألمنيومي». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un conseil adapté à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Copper vs Aluminum Winding Regulador de Tensão Automático Comparison». Consulte a versão em inglês para os detalhes técnicos completos.",

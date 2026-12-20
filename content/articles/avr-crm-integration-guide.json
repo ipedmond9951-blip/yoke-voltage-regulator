@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR CRM Integration Customer Management Guide",
     "zh": "AVR CRM集成客户管理指南",
-    "es": "Regulador de Voltaje Automático CRM Integration Personalizadoer Management Guía",
+    "es": "AVR: integrar CRM y gestión de clientes",
     "fr": "Régulateur de Tension Automatique CRM Integration Customer Management Guide",
     "ar": "دليل تكامل إدارة علاقات العملاء وإدارة العملاء لمنظم الجهد",
     "pt": "Regulador de Tensão Automático CRM Integration Customer Management Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR CRM Integration Customer Management Guide. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR CRM集成客户管理指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR CRM Integration Customer Management Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Integre el CRM con su servicio de AVR: registre eventos de voltaje, controle cargas y resuelva consultas técnicas con un equipo de más de 15 años de experiencia.",
     "fr": "Comprehensive guide covering AVR CRM Integration Customer Management Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR CRM Integration Customer Management Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR CRM Integration Customer Management Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR CRM集成客户管理指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Respuestas basadas en los datos de esta guía. Para una integración específica de su proyecto, nuestro equipo de ingeniería ofrece consulta gratuita.</p><strong>¿Qué respaldo de experiencia tiene YOKE?</strong><p>Nuestro equipo de ingeniería cuenta con más de 15 años de experiencia en implantaciones sobre el terreno en los mercados de África y del mundo.</p><strong>¿Qué conviene registrar durante la auditoría?</strong><p>Documente todos los eventos de voltaje durante un período mínimo y base la auditoría en equipos de medición conformes con IEC 61000-4-30.</p><strong>¿La integración incluye soporte técnico?</strong><p>Sí, YOKE facilita manuales de instalación detallados con cada unidad y mantiene un equipo técnico disponible para consultas.</p><strong>¿Qué modelos AVR sirve gestionar?</strong><p>La guía cubre modelos habituales como el SVC 3000VA, el TND SVC 3000VA y el SVC 10KVA, usados en entornos domésticos e industriales.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل تكامل إدارة علاقات العملاء وإدارة العملاء لمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent fréquemment. Pour un conseil spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático CRM Integration Customer Management Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

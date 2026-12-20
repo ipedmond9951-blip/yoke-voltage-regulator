@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-copper-vs-aluminum-winding",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-cost-benefit-analysis",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-crm-integration-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-customer-satisfaction",
       "fails": [
         "desc-length-out-of-band",
@@ -29934,8 +29902,46 @@
       ],
       "status": "done",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-copper-vs-aluminum-winding",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-cost-benefit-analysis",
+      "fails": [
+        "desc-english-residue",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-crm-integration-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T12:00:00",
-  "lastRunNote": "es batch: avr-construction-site-guide, avr-content-marketing-guide, avr-copper-transformer-benefits -> geo_check pass (title/desc/body/faq)"
+  "last_run": "2026-12-20T13:27:26",
+  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-copper-vs-aluminum-winding, avr-cost-benefit-analysis, avr-crm-integration-guide) - title/desc/faq pass geo_check gate"
 }
