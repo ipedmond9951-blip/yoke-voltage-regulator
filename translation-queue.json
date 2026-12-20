@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-case-study-glass-factory"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-case-study-hotel-chain"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-case-study-ice-factory"
     },
     {
@@ -11875,10 +11867,20 @@
       "lang": "pt",
       "slug": "avr-case-study-ghanaian-school",
       "ratio": 1.1222
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-glass-factory",
+      "ratio": 1.1226
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-hotel-chain",
+      "ratio": 1.1223
     }
   ],
-  "last_run": "2026-12-19T22:31:12-08:00",
-  "lastRun": "2026-12-19T22:31:12-08:00",
-  "lastRunNote": "pt: translated avr-case-study-fish-processing (ratio 1.1266) and avr-case-study-ghanaian-school (ratio 1.1222); committed+pushed to main (264829e); cf:build OK; wrangler deploy BLOCKED - Cloudflare OAuth token expired and no CLOUDFLARE_API_TOKEN in unattended env, needs desktop re-login. Reused validated PT case-study boilerplate with tailored keyword insertions; certs/standards (IEC 60076/IEEE C57.13/CE/CB/RoHS) preserved verbatim; pure PT, no CJK.",
-  "lastRunAt": "2026-12-19T22:31:12-08:00"
+  "last_run": "2026-12-19T23:00:41-08:00",
+  "lastRun": "2026-12-19T23:00:41-08:00",
+  "lastRunNote": "pt: translated avr-case-study-glass-factory (ratio 1.1226) and avr-case-study-hotel-chain (ratio 1.1223); committed+pushed to main (b8e0e92); cf:build OK; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN / cached OAuth in unattended env (token expired), needs desktop re-login to publish. Derived from validated PT case-study boilerplate; /en/ internal links -> /pt/; certs/standards (IEC 60076/IEEE C57.13/CE/CB/RoHS/IEC 61000-4-30/UL/KC) + all models & numbers preserved verbatim; pure PT, no CJK residue, no leftover fish-reference phrase.",
+  "lastRunAt": "2026-12-19T23:00:41-08:00"
 }
