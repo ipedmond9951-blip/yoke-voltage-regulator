@@ -16,36 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "african-avr-market-analysis",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-5g-telecommunications",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-affiliate-marketing-guide",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-africa-manufacturing-trend",
       "fails": [
         "desc-english-residue",
@@ -30069,8 +30039,23 @@
       "lang": "pt",
       "slug": "avr-chinese-vs-western-brands",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "african-avr-market-analysis",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-5g-telecommunications",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-affiliate-marketing-guide",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T03:45:07-08:00",
-  "lastRunNote": "pt: geo-remediated avr-channel-conflict-guide (restored structured FAQ, ratio 0.790) and avr-chinese-vs-western-brands (pure-PT title/desc + structured FAQ, ratio 1.170); both PASS scripts/geo_check.py. chinese-vs-western pt moved pending->done (done=2, pending=2797). Committed+pushed ddeefda; npm run cf:build SUCCEEDED; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN in unattended env. Live publish deferred to a run with credentials (do NOT use --temporary)."
+  "last_run": "2026-12-20T03:59:30-08:00",
+  "lastRunNote": "es: geo-remediated 3 queue-head articles (african-avr-market-analysis, avr-5g-telecommunications, avr-affiliate-marketing-guide) — pure-Spanish title/desc + structured 4-Q FAQ (FAQ facts reused verbatim from each article body: 160-280V vs 220-240V±10%, ±2%~±5% acc, 10-500ms, IEC 60076/IEEE C57.13/CE/CB Scheme, Lagos SVC-50KVA 97%/4mo). All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=5, pending=2794). Committed+pushed 47078fc to main. Deploy intentionally not run (no npm run cf:build / wrangler per task)."
 }
