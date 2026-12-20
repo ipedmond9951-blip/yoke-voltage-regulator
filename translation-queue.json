@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-cybersecurity-power-systems",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-data-analytics-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-dealer-distributor-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-different-brand-comparison",
       "fails": [
         "desc-english-residue",
@@ -29943,8 +29911,43 @@
         "title-too-long"
       ],
       "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-cybersecurity-power-systems",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-data-analytics-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-dealer-distributor-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
     }
   ],
-  "last_run": "2026-12-20T14:26:40",
-  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-customer-satisfaction, avr-customer-support-guide, avr-customs-clearance-guide) - title/desc/faq pass geo_check gate"
+  "last_run": "2026-12-20T14:59:24",
+  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-cybersecurity-power-systems, avr-data-analytics-guide, avr-dealer-distributor-guide) - title/desc/faq now pass geo_check gate"
 }
