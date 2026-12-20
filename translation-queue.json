@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-ghanaian-school",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-glass-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-hotel-chain",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-ice-factory",
       "fails": [
         "desc-english-residue",
@@ -29929,8 +29898,42 @@
         "title-too-long"
       ],
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-ghanaian-school",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-glass-factory",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-hotel-chain",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-20",
-  "lastRunNote": "es x3 avr-case-study (cement-factory/data-center/fish-processing) pass geo gate, committed 90c8517 and pushed"
+  "lastRunNote": "es x3 avr-case-study (ghanaian-school/glass-factory/hotel-chain) pass geo gate, committed 2a211d8 and pushed"
 }
