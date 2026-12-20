@@ -16,40 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-nigerian-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-pharmaceutical-lab",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-rice-mill",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-south-african-mine",
       "fails": [
         "desc-english-residue",
@@ -29917,8 +29883,23 @@
       "lang": "es",
       "slug": "avr-case-study-manufacturing-plant",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-nigerian-factory",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-pharmaceutical-lab",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-rice-mill",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-20",
-  "lastRunNote": "es x3 avr-case-study (ice-factory/kenyan-hospital/manufacturing-plant) pass geo gate, committed e05e1da and pushed"
+  "lastRunNote": "es x3 avr-case-study (nigerian-factory/pharmaceutical-lab/rice-mill) pass geo gate, committed 1462ec8 and pushed"
 }
