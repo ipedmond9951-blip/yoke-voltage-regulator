@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-carbon-footprint-reduction",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-banking-branch",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-beverage-plant",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-cement-factory",
       "fails": [
         "desc-english-residue",
@@ -29942,8 +29911,23 @@
       "lang": "es",
       "slug": "avr-capacity-sizing-calculator-guide",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-carbon-footprint-reduction",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-banking-branch",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-beverage-plant",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T06:57:30-08:00",
-  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-bypass-switch-function, avr-capacitor-replacement, avr-capacity-sizing-calculator-guide). Rewrote EN-residue titles to pure Spanish (44-56c, zero EN-stop tokens), Spanish descriptions (136-138c, value-prop lead, replaced EN template sentence), full Spanish body translation preserving all EN facts/numbers/case study/standards (IEA 23%, WB 68%, 160-280V, +/-2-5%, 10-500ms, 12000 units/47 countries, IEC 60076/IEEE C57.13/CE/CB/RoHS, 30% headroom, 5 ohms), removed CJK residue (每小时->por hora), internal /en/ links -> /es/ (external worldbank.org /en/ kept), direct-answer intro per topic, authored >=3 structured FAQ from body facts only. All 3 pass scripts/geo_check.py exit 0; committed db4d0de and pushed origin main."
+  "last_run": "2026-12-20T07:28:40-08:00",
+  "lastRunNote": "i18n-geo(es): remediated 3 articles (carbon-footprint, banking-branch, beverage-plant) — all pass gate"
 }
