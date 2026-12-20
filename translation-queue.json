@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-case-study-ice-factory"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-case-study-kenyan-hospital"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-case-study-manufacturing-plant"
     },
     {
@@ -11877,10 +11869,20 @@
       "lang": "pt",
       "slug": "avr-case-study-hotel-chain",
       "ratio": 1.1223
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-ice-factory",
+      "ratio": 1.1109
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-kenyan-hospital",
+      "ratio": 1.1116
     }
   ],
-  "last_run": "2026-12-19T23:00:41-08:00",
-  "lastRun": "2026-12-19T23:00:41-08:00",
-  "lastRunNote": "pt: translated avr-case-study-glass-factory (ratio 1.1226) and avr-case-study-hotel-chain (ratio 1.1223); committed+pushed to main (b8e0e92); cf:build OK; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN / cached OAuth in unattended env (token expired), needs desktop re-login to publish. Derived from validated PT case-study boilerplate; /en/ internal links -> /pt/; certs/standards (IEC 60076/IEEE C57.13/CE/CB/RoHS/IEC 61000-4-30/UL/KC) + all models & numbers preserved verbatim; pure PT, no CJK residue, no leftover fish-reference phrase.",
-  "lastRunAt": "2026-12-19T23:00:41-08:00"
+  "last_run": "2026-12-19T23:29:08-08:00",
+  "lastRun": "2026-12-19T23:29:08-08:00",
+  "lastRunNote": "pt: translated avr-case-study-ice-factory (ratio 1.1109) and avr-case-study-kenyan-hospital (ratio 1.1116); committed+pushed to main (f26dfec); cf:build OK; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN / cached OAuth in unattended env, needs desktop re-login to publish (full-state deploy picks these up on next authed run). Derived from validated PT case-study boilerplate; /en/ internal links -> /pt/; certs/standards (IEC 60076/IEEE C57.13/CE/CB Scheme/RoHS/IEC 61000-4-30/UL/KC) + all models & numbers preserved verbatim; pure PT, no CJK/EN residue, case phrase swapped per article.",
+  "lastRunAt": "2026-12-19T23:29:08-08:00"
 }
