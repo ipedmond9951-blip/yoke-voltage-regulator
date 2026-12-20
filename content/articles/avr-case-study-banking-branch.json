@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Banking Branch Protects ATM Network",
     "zh": "案例研究：银行分行保护ATM网络",
-    "es": "Caso de Estudio: Sucursal Bancaria Protege Red de Cajeros Automáticos",
+    "es": "AVR en Sucursal Bancaria: Protección de Cajeros",
     "fr": "Case Study : Banking Branch Protects ATM Network",
     "ar": "دراسة حالة: فرع بنكي يحمي شبكة الصرافات الآلية",
     "pt": "Estudo de Caso: Agência Bancária Protege Rede de Caixas Eletrônicos",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Banking Branch Protects ATM Network. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖案例研究：银行分行保护ATM网络的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Banking Branch Protects ATM Network. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Una sucursal bancaria protegió su red de cajeros automáticos con un AVR YOKE frente a oscilaciones de 160V a 280V, eliminando caídas del servicio.",
     "fr": "Comprehensive guide covering Case Study: Banking Branch Protects ATM Network. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Banking Branch Protects ATM Network. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Banking Branch Protects ATM Network. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：银行分行保护ATM网络的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Preguntas frecuentes sobre la protección AVR aplicada a infraestructura bancaria. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué una sucursal bancaria necesita un regulador de voltaje?</strong></p><p>Los cajeros automáticos y sistemas de red son sensibles a variaciones de tensión. En regiones donde la red oscila entre 160V y 280V con respecto a la nominal de 220-240V, una caída o sobretensión puede provocar reinicios inesperados, pérdida de transacciones y daño en componentes electrónicos de los ATMs.</p><p><strong>¿Qué modelo AVR es adecuado para proteger una red de cajeros?</strong></p><p>Dependiendo de la cantidad de terminales, el modelo SVC-3000VA ofrece protección monofásica para instalaciones pequeñas, mientras que el SVC-10KVA cubre sucursales con múltiples cajeros y servidores. La precisión de ±2% y el tiempo de respuesta menor a un segundo garantizan estabilidad sin interrumpir transacciones.</p><p><strong>¿Qué ventajas tiene un AVR frente a un UPS en una sucursal bancaria?</strong></p><p>Un AVR ofrece una solución continua con eficiencia superior al 95%, vida útil de 10 a 15 años y costo total 30-50% menor que un UPS equivalente. Para protección en dos etapas, se recomienda un AVR como capa primaria complementado por UPS únicamente para cargas críticas que no toleran ni milisegundos de interrupción.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: فرع بنكي يحمي شبكة الصرافات الآلية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais comuns dos nossos clientes. Para orientação específica do projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",

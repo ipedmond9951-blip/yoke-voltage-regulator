@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Carbon Footprint Reduction Contribution",
     "zh": "AVR碳足迹减少贡献",
-    "es": "Regulador de Voltaje Automático Carbon Footprint Reduction Contribution",
+    "es": "Reducción de la Huella de Carbono con Reguladores AVR",
     "fr": "Régulateur de Tension Automatique Carbon Footprint Reduction Contribution",
     "ar": "منظم الجهد التلقائي مساهمة في تقليل البصمة الكربونية",
     "pt": "Regulador de Tensão Automático Carbon Footprint Reduction Contribution",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Carbon Footprint Reduction Contribution. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR碳足迹减少贡献的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Carbon Footprint Reduction Contribution. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Los reguladores AVR YOKE logran eficiencia superior al 95% y reducen el consumo eléctrico de equipos industriales en mercados con red inestable.",
     "fr": "Comprehensive guide covering AVR Carbon Footprint Reduction Contribution. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Carbon Footprint Reduction Contribution. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Carbon Footprint Reduction Contribution. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR碳足迹减少贡献的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se incluyen las respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes sobre la relación entre AVR y sostenibilidad ambiental. Para consultoría técnica específica, nuestro equipo de ingeniería ofrece asesoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cómo contribuye un AVR a reducir la huella de carbono?</strong></p><p>Los sistemas AVR de YOKE operan con eficiencia superior al 95% en la serie SVC y 97% en la serie TND, lo que significa menos energía desperdiciada en forma de calor. Al mantener una tensión estable de ±2% a ±5%, evitan que los equipos trabajen en condiciones de sobrecorriente que incrementan el consumo eléctrico sin necesidad.</p><p><strong>¿Qué certificaciones ambientales respaldan los productos YOKE?</strong></p><p>Todas las unidades utilizan carcasas de acero reciclable, soldadura libre de plomo y componentes compatibles con la directiva RoHS. Los AVR cumplen con las normas IEC 60076 y CE, y cada unidad se entrega con certificados de ensayo de tipo completos.</p><p><strong>¿Qué impacto tiene la inestabilidad de voltaje en el consumo energético?</strong></p><p>Cuando la tensión cae por debajo del rango nominal (220-240V), los equipos absorben mayor corriente para mantener su potencia de salida, generando sobrecalentamiento y pérdidas adicionales. En redes que oscilan entre 160V y 280V, una protección AVR reduce ese desperdicio y prolonga la vida útil de los equipos.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي مساهمة في تقليل البصمة الكربونية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénieurs propose une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais comuns dos nossos clientes. Para orientação específica do projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",

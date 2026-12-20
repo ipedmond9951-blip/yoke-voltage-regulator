@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Beverage Plant Protects Carbonation Systems",
     "zh": "案例研究：饮料厂保护碳化系统",
-    "es": "Caso de Estudio: Planta de Bebidas Protege Sistemas de Carbonatación",
+    "es": "AVR en Planta de Bebidas: Protección de Carbonatación",
     "fr": "Case Study : Beverage Plant Protects Carbonation Systems",
     "ar": "دراسة حالة: مصنع مشروبات يحمي أنظمة الكربنة",
     "pt": "Estudo de Caso: Fábrica de Bebidas Protege Sistemas de Carbonatação",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Beverage Plant Protects Carbonation Systems. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖案例研究：饮料厂保护碳化系统的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Beverage Plant Protects Carbonation Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR YOKE protegió los sistemas de carbonatación de una planta de bebidas, evitando paradas por caídas de tensión y pérdidas en lotes de producción.",
     "fr": "Comprehensive guide covering Case Study: Beverage Plant Protects Carbonation Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Beverage Plant Protects Carbonation Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Beverage Plant Protects Carbonation Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：饮料厂保护碳化系统的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Preguntas frecuentes sobre la protección AVR en plantas de bebidas y carbonatación. Para orientación sobre su proyecto específico, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cómo afectan las fluctuaciones de voltaje a un sistema de carbonatación?</strong></p><p>Los compresores de CO₂ y los controladores electrónicos de una línea de carbonatación requieren una alimentación estable dentro de 220-240V ±10%. Cuando la red cae por debajo de 200V, los compresores absorben más corriente, se sobrecalientan y pueden disparar protecciones, lo que detiene la producción y genera rechazo de botellas por presión incorrecta.</p><p><strong>¿Qué especificaciones técnicas cumple el AVR en esta aplicación?</strong></p><p>El AVR de YOKE entrega una regulación de ±2% a ±5% con tiempo de respuesta entre 10ms y 500ms. La serie TND logra eficiencia del 97%, ideal para operación continua de plantas con consumo elevado. Las unidades cumplen con IEC 60076, IEEE C57.13 y certificación CE.</p><p><strong>¿Qué mantenimiento requiere un AVR instalado en una planta de alimentos y bebidas?</strong></p><p>Según datos de más de 12.000 unidades instaladas en 47 países, el intervalo de mantenimiento es de 18 meses. En entornos industriales con polvo o alta humedad, se recomienda inspección semestral. La serie SVC necesita cambio de escobillas de carbón cada 8.000-12.000 horas de operación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: مصنع مشروبات يحمي أنظمة الكربنة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais comuns dos nossos clientes. Para orientação específica do projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",
