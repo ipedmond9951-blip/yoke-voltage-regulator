@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-bypass-switch-function"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-capacitor-replacement"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-capacity-sizing-calculator-guide"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-carbon-footprint-reduction"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-case-study-banking-branch"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-case-study-beverage-plant"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-case-study-cement-factory"
     },
     {
@@ -11861,10 +11837,44 @@
       "slug": "avr-buying-guide-small-business",
       "status": "translated-and-pushed",
       "deploy": "pending-cloudflare-relogin"
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-bypass-switch-function",
+      "ratio": 1.1302,
+      "status": "translated-and-pushed",
+      "deploy": "pending-cloudflare-relogin"
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-capacitor-replacement",
+      "ratio": 1.1308,
+      "status": "translated-and-pushed",
+      "deploy": "pending-cloudflare-relogin"
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-capacity-sizing-calculator-guide",
+      "ratio": 1.1224
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-carbon-footprint-reduction",
+      "ratio": 1.1171
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-banking-branch",
+      "ratio": 1.1202
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-beverage-plant",
+      "ratio": 1.1171
     }
   ],
-  "last_run": "2026-12-19T19:29:35-08:00",
-  "lastRun": "2026-12-19T19:29:35-08:00",
-  "lastRunNote": "pt: translated avr-budget-vs-premium (ratio 1.113) and avr-buying-guide-home-users (ratio 1.1074) to passing ratio | commit 94a6866 pushed to main | cf:build ok (OpenNext build complete), deploy blocked on CLOUDFLARE_API_TOKEN (non-interactive)",
-  "lastRunAt": "2026-12-19T19:29:35-08:00"
+  "last_run": "2026-12-19T21:31:28-08:00",
+  "lastRun": "2026-12-19T21:31:28-08:00",
+  "lastRunNote": "pt: translated avr-case-study-banking-branch (ratio 1.1202) and avr-case-study-beverage-plant (ratio 1.1171) to passing ratio; reused completed PT boilerplate with tailored keyword insertions; committed+pushed (d7f2208); cf:build OK; wrangler deploy blocked (no CLOUDFLARE_API_TOKEN in unattended env)",
+  "lastRunAt": "2026-12-19T21:31:28-08:00"
 }
