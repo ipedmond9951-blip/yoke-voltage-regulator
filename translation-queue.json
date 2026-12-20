@@ -16,39 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-cement-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-data-center",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-fish-processing",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-ghanaian-school",
       "fails": [
         "desc-english-residue",
@@ -29926,8 +29893,44 @@
       "lang": "es",
       "slug": "avr-case-study-beverage-plant",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-cement-factory",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-data-center",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-fish-processing",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T07:28:40-08:00",
-  "lastRunNote": "i18n-geo(es): remediated 3 articles (carbon-footprint, banking-branch, beverage-plant) — all pass gate"
+  "last_run": "2026-12-20",
+  "lastRunNote": "es x3 avr-case-study (cement-factory/data-center/fish-processing) pass geo gate, committed 90c8517 and pushed"
 }
