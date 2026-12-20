@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-ai-smart-grid-integration"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-audio-visual-interference"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-auto-shop-guide"
     },
     {
@@ -11845,10 +11837,20 @@
       "lang": "pt",
       "slug": "avr-africa-manufacturing-trend",
       "ratio": 1.1223
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-ai-smart-grid-integration",
+      "ratio": 1.1185
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-audio-visual-interference",
+      "ratio": 1.1181
     }
   ],
-  "last_run": "2026-12-19T16:31:28-08:00",
-  "lastRun": "2026-12-19T16:31:28-08:00",
-  "lastRunNote": "pt: translated avr-affiliate-marketing-guide (ratio 1.1308) and avr-africa-manufacturing-trend (ratio 1.1223) to passing ratio; cf:build ok, wrangler deployed to kk-electric.com",
-  "lastRunAt": "2026-12-19T16:31:28-08:00"
+  "last_run": "2026-12-19T16:56:55-08:00",
+  "lastRun": "2026-12-19T16:56:55-08:00",
+  "lastRunNote": "pt: translated avr-ai-smart-grid-integration (ratio 1.1185) and avr-audio-visual-interference (ratio 1.1181) to passing ratio",
+  "lastRunAt": "2026-12-19T16:56:55-08:00"
 }
