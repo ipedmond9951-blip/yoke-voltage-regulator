@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Textile Factory Reduces Fabric Defects. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖案例研究：纺织厂减少布料缺陷的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Textile Factory Reduces Fabric Defects. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Una fábrica textil de Lagos redujo los defectos de tela y estabilizó su producción con un AVR trifásico YOKE SVC-50KVA en una red eléctrica inestable.",
     "fr": "Comprehensive guide covering Case Study: Textile Factory Reduces Fabric Defects. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Textile Factory Reduces Fabric Defects. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Textile Factory Reduces Fabric Defects. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：纺织厂减少布料缺陷的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se ofrecen respuestas a las preguntas frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>Respuestas basadas en el caso de la fábrica textil de Lagos.</p><strong>¿Qué problema de voltaje enfrentaba la fábrica?</strong><p>La red nominal de 220 V registraba unos 15 eventos de voltaje al día, con caídas hasta 140 V y picos de 280 V, lo que causaba disparos de equipos, defectos de tela y pérdidas de unos 8.500 USD al mes.</p><strong>¿Qué solución de YOKE se instaló y qué resultados obtuvo?</strong><p>Se instaló un estabilizador trifásico YOKE SVC-50KVA, con rango de entrada de 140-260 V y precisión de salida de ±2 %. La fábrica logró una reducción del 97 % de los eventos de voltaje y amortizó el sistema en 4 meses.</p><strong>¿Qué certificaciones respaldan los AVR de YOKE?</strong><p>Los equipos cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y se entregan con certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año sobre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: مصنع نسيج يقلل عيوب الأقمشة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>A seguir estão as respostas para as perguntas mais comuns que nossos clientes fazem. Para orientação específica de projeto, nossa equipe de engenharia está disponível para uma consultoria gratuita.</p>",

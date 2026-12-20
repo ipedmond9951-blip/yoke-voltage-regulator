@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Water Treatment Plant Ensures Clean Water Supply",
     "zh": "案例研究：水处理厂确保清洁供水",
-    "es": "Caso de Estudio: Planta de Tratamiento de Agua Garantiza Suministro de Agua Limpia",
+    "es": "Caso de estudio: planta de agua garantiza su suministro",
     "fr": "Case Study : Water Treatment Plant Ensures Clean Water Supply",
     "ar": "دراسة حالة: محطة معالجة مياه تضمن إمداد مياه نظيفة",
     "pt": "Estudo de Caso: Estação de Tratamento Garante Fornecimento de Água Limpa",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Water Treatment Plant Ensures Clean Water Supply. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖案例研究：水处理厂确保清洁供水的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Water Treatment Plant Ensures Clean Water Supply. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR trifásico YOKE SVC-50KVA estabiliza el voltaje de una planta de agua y sostiene un suministro continuo ante las fluctuaciones de la red.",
     "fr": "Comprehensive guide covering Case Study: Water Treatment Plant Ensures Clean Water Supply. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Water Treatment Plant Ensures Clean Water Supply. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Water Treatment Plant Ensures Clean Water Supply. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：水处理厂确保清洁供水的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Respuestas basadas en el caso documentado por YOKE.</p><strong>¿Por qué una planta de tratamiento necesita un AVR?</strong><p>Las bombas y sistemas de control son sensibles a las fluctuaciones. En redes que oscilan entre 160 V y 280 V, las caídas y los picos provocan paradas que interrumpen el suministro de agua; un AVR de YOKE mantiene el voltaje de salida con una precisión de ±2 % a ±5 % según el modelo.</p><strong>¿Qué resultados aportó la instalación del YOKE SVC-50KVA?</strong><p>Tras el estabilizador trifásico YOKE SVC-50KVA, con rango de entrada de 140-260 V, se logró una reducción del 97 % de los eventos de voltaje que afectaban la operación, y el sistema se amortizó en 4 meses.</p><strong>¿Qué normas y garantías respaldan el equipo?</strong><p>Los AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y se entregan con certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: محطة معالجة مياه تضمن إمداد مياه نظيفة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Segue-se a resposta às questões mais frequentes dos nossos clientes. Para orientações específicas de cada projeto, a nossa equipa de engenharia está disponível para uma consulta gratuita.</p>",

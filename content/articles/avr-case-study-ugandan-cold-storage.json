@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Ugandan Cold Storage Facility Energy Savings",
     "zh": "案例研究：乌干达冷库设施节能",
-    "es": "Caso de Estudio: Instalación de Almacenamiento en Frío de Uganda Ahorra Energía",
+    "es": "Caso de estudio: cámara fría en Uganda ahorra energía",
     "fr": "Case Study : Ugandan Cold Storage Facility Energy Savings",
     "ar": "دراسة حالة: منشأة تخزين مبردة أوغندية توفر الطاقة",
     "pt": "Estudo de Caso: Instalação de Armazenamento a Frio de Uganda Economiza Energia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Ugandan Cold Storage Facility Energy Savings. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖案例研究：乌干达冷库设施节能的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Ugandan Cold Storage Facility Energy Savings. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR trifásico YOKE SVC-50KVA estabiliza el voltaje de una cámara fría en Uganda, recorta las incidencias de la red y favorece el ahorro energético.",
     "fr": "Comprehensive guide covering Case Study: Ugandan Cold Storage Facility Energy Savings. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Ugandan Cold Storage Facility Energy Savings. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Ugandan Cold Storage Facility Energy Savings. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：乌干达冷库设施节能的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Respuestas basadas en el caso documentado por YOKE.</p><strong>¿Cómo afecta un voltaje inestable a una cámara fría?</strong><p>Las caídas de voltaje obligan a los compresores a absorber más corriente y sobrecalentarse, y los picos dañan componentes sensibles. En redes que oscilan entre 160 V y 280 V, esto provoca paradas y pérdida de producto, además de un mayor consumo energético.</p><strong>¿Qué beneficio aportó el YOKE SVC-50KVA?</strong><p>El estabilizador trifásico YOKE SVC-50KVA, con rango de entrada de 140-260 V y precisión de ±2 %, redujo el 97 % de los eventos de voltaje y amortizó la inversión en 4 meses, favoreciendo el ahorro energético.</p><strong>¿Qué mantenimiento requieren estos AVR?</strong><p>Con base en unidades instaladas en 47 países, el intervalo medio de mantenimiento es de 18 meses. Los AVR cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, e incluyen una garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: منشأة تخزين مبردة أوغندية توفر الطاقة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Segue-se a resposta às questões mais frequentes dos nossos clientes. Para orientações específicas de cada projeto, a nossa equipa de engenharia está disponível para uma consulta gratuita.</p>",
