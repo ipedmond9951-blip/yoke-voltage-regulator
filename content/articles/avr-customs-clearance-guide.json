@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Customs Clearance Import Duty Guide",
     "zh": "AVR清关进口关税指南",
-    "es": "Regulador de Voltaje Automático Personalizados Clearance Importación Duty Guía",
+    "es": "Guía de Despacho Aduanero y Aranceles de Importación",
     "fr": "Régulateur de Tension Automatique Customs Clearance Import Duty Guide",
     "ar": "دليل تخليص الجمارك والرسوم الجمركية لاستيراد منظم الجهد",
     "pt": "Regulador de Tensão Automático Customs Clearance Import Duty Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Customs Clearance Import Duty Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR清关进口关税指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Customs Clearance Import Duty Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Despacho aduanero de reguladores AVR: documentos, códigos arancelarios, certificaciones CE/CB Scheme y estrategias para reducir costos de importación en mercados emergentes.",
     "fr": "Comprehensive guide covering AVR Customs Clearance Import Duty Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Customs Clearance Import Duty Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Customs Clearance Import Duty Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR清关进口关税指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de cada proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>La información a continuación proviene de los certificados de producto y las especificaciones técnicas publicadas por YOKE para la exportación.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué certificaciones acompañan la exportación de un AVR YOKE?</strong></p><p>Cada unidad se despacha con certificación CE y CB Scheme conforme a IEC 60076; además, los modelos industriales cumplen IEEE C57.13 y RoHS, y YOKE opera bajo ISO. Esto facilita el trámite aduanero en la mayoría de mercados.</p><p><strong>¿Cuál es el rango de voltaje de entrada que soportan estos equipos?</strong></p><p>Las unidades monofásicas operan en un rango de 140-260 V o 150-250 V, adaptándose a redes que fluctúan entre 160 V y 280 V, una condición común en mercados africanos y del sudeste asiático donde se concentra la demanda de importación.</p><p><strong>¿Qué eficiencia de transformación tienen los AVR de YOKE?</strong></p><p>Los modelos SVC y TND-SVC presentan eficiencia superior al 95% bajo carga nominal, un dato relevante para calcular el costo total de propiedad durante la evaluación arancelaria y la declaración de importación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل تخليص الجمارك والرسوم الجمركية لاستيراد منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions les plus fréquentes que nos clients nous posent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Customs Clearance Import Duty Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

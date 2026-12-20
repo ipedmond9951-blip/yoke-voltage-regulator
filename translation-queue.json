@@ -16,35 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-customer-satisfaction",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-customer-support-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-customs-clearance-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-cybersecurity-power-systems",
       "fails": [
         "desc-english-residue",
@@ -29940,8 +29911,40 @@
       ],
       "status": "done",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-customer-satisfaction",
+      "fails": [
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-customer-support-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-customs-clearance-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
     }
   ],
-  "last_run": "2026-12-20T13:27:26",
-  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-copper-vs-aluminum-winding, avr-cost-benefit-analysis, avr-crm-integration-guide) - title/desc/faq pass geo_check gate"
+  "last_run": "2026-12-20T14:26:40",
+  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-customer-satisfaction, avr-customer-support-guide, avr-customs-clearance-guide) - title/desc/faq pass geo_check gate"
 }

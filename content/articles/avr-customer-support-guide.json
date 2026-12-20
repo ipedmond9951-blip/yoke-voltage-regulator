@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Customer Support Technical Support Guide",
     "zh": "AVR客户支持技术支持指南",
-    "es": "Regulador de Voltaje Automático Personalizadoer Support Técnico Support Guía",
+    "es": "Guía de Soporte Técnico y Atención al Cliente AVR",
     "fr": "Régulateur de Tension Automatique Customer Support Technique Support Guide",
     "ar": "دليل دعم العملاء والدعم الفني لمنظم الجهد",
     "pt": "Regulador de Tensão Automático Customer Support Técnico Support Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Customer Support Technical Support Guide. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR客户支持技术支持指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Customer Support Technical Support Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Obtenga soporte técnico especializado para AVR: instalación, mantenimiento y resolución de fallas con equipos YOKE certificados. Consulta de ingeniería gratuita.",
     "fr": "Comprehensive guide covering AVR Customer Support Technical Support Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Customer Support Technical Support Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Customer Support Technical Support Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR客户支持技术支持指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de cada proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Las respuestas siguientes se basan en datos técnicos de los manuales de producto y la experiencia en campo de más de 15 años del equipo YOKE.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué normas debe cumplir un AVR para garantizar soporte técnico adecuado?</strong></p><p>Las mediciones de calidad de energía deben realizarse con equipos conformes a la norma IEC 61000-4-30. Los AVR de YOKE cuentan con certificaciones CE, CB Scheme e IEC 60076 para facilitar la trazabilidad en reclamaciones de garantía.</p><p><strong>¿Cada cuánto se recomienda la inspección de mantenimiento?</strong></p><p>El fabricante recomienda inspecciones trimestrales y una verificación completa del sistema una vez al año. En climas tropicales con temperatura ambiente superior a 40 °C, los intervalos deben acortarse.</p><p><strong>¿Es necesaria una línea dedicada para conectar el AVR?</strong></p><p>Sí. El regulador debe conectarse a un circuito exclusivo, sin compartir con electrodomésticos de alta carga como aires acondicionados, para evitar interferencias y garantizar un rendimiento estable.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل دعم العملاء والدعم الفني لمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions les plus fréquentes que nos clients nous posent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Customer Support Técnico Support Guia». Consulte a versão em inglês para os detalhes técnicos completos.",
