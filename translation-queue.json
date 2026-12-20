@@ -11861,6 +11861,6 @@
   ],
   "last_run": "2026-12-19T19:29:35-08:00",
   "lastRun": "2026-12-19T19:29:35-08:00",
-  "lastRunNote": "pt: translated avr-budget-vs-premium (ratio 1.113) and avr-buying-guide-home-users (ratio 1.1074) to passing ratio | commit 94a6866 pushed to main",
+  "lastRunNote": "pt: translated avr-budget-vs-premium (ratio 1.113) and avr-buying-guide-home-users (ratio 1.1074) to passing ratio | commit 94a6866 pushed to main | cf:build ok (OpenNext build complete), deploy blocked on CLOUDFLARE_API_TOKEN (non-interactive)",
   "lastRunAt": "2026-12-19T19:29:35-08:00"
 }
