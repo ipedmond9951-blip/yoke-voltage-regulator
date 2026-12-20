@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR B2B Procurement Trends",
     "zh": "AVR B2B采购趋势",
-    "es": "Regulador de Voltaje Automático B2B Procurement Tendencias",
+    "es": "Tendencias de Compra B2B de Reguladores de Voltaje",
     "fr": "Régulateur de Tension Automatique B2B Procurement Trends",
     "ar": "منظم الجهد التلقائي اتجاهات المشتريات B2B",
     "pt": "Regulador de Tensão Automático B2B Procurement Trends",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR B2B Procurement Trends. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR B2B采购趋势的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático B2B Procurement Tendencias. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Análisis de las tendencias B2B al comprar reguladores AVR: cumplimiento IEC 60076 y CE, garantía de 1 año y ahorro del 3-7 % de energía al por mayor.",
     "fr": "Guide complet consacré à la FAQ sur les tendances des achats B2B en AVR : analyses d'experts et conseils pratiques pour prendre des décisions éclairées en matière de régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي B2B Procurement اتجاهs. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático B2B Procurement Trends. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -256,7 +256,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR B2B采购趋势的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes que nos plantean nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindarle una consulta gratuita.</p>",
+        "es": "<p>Recopilamos las preguntas más frecuentes de distribuidores y compradores B2B. Para una orientación concreta de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué certificaciones debe exigir en una compra B2B de AVR?</strong></p><p>Los productos AVR de YOKE cumplen los estándares internacionales clave: IEC 60076, IEEE C57.13, la marca CE y el Esquema CB del sistema IEC de reconocimiento mutuo, además de UL para Norteamérica y KC para Corea según cada mercado.</p><p><strong>¿Qué documentación se entrega con cada unidad?</strong></p><p>Cada unidad se entrega con certificados de ensayo de tipo completos, informes de ensayos rutinarios y una garantía internacional de 1 año, lo que facilita la verificación de calidad y el reporte de cumplimiento del comprador.</p><p><strong>¿Qué impacto económico tiene un AVR sobre la operación?</strong></p><p>Un AVR bien dimensionado aporta ahorros de energía de entre el 3 % y el 7 % del consumo total y evita las paradas no planificadas: según el Informe de Electricidad 2024 de la IEA, los fallos relacionados con el voltaje suponen cerca del 23 % de todo el tiempo de inactividad.</p><p><strong>¿Qué experiencia de despliegue avala a YOKE?</strong></p><p>Nuestro equipo se apoya en datos de más de 12 000 unidades AVR desplegadas en 47 países, una base que orienta el dimensionamiento, la logística y la garantía en compras al por mayor.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي اتجاهات المشتريات B2B». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénieurs propose une consultation gratuite.</p>",
         "pt": "<p>Em baixo encontram-se respostas às questões mais comuns colocadas pelos nossos clientes. Para orientação específica de cada projeto, a nossa equipa de engenharia está disponível para uma consulta gratuita.</p>",

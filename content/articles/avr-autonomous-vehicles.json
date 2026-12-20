@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Autonomous Vehicle Infrastructure",
     "zh": "自动驾驶基础设施AVR",
-    "es": "Regulador de Voltaje Automático for Autonomous Vehicle Infraestructura",
+    "es": "AVR para Infraestructura de Vehículos Autónomos",
     "fr": "Régulateur de Tension Automatique for Autonomous Vehicle Infrastructure",
     "ar": "منظم الجهد التلقائي للبنية التحتية للمركبات ذاتية القيادة",
     "pt": "Regulador de Tensão Automático for Autonomous Vehicle Infrastructure",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Autonomous Vehicle Infrastructure. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖自动驾驶基础设施AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Autonomous Vehicle Infrastructure. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Proteja la infraestructura de vehículos autónomos con un AVR que estabiliza redes de 160 a 280 V con ±2 % y cumple IEC 60076, IEEE C57.13 y CE.",
     "fr": "Comprehensive guide covering AVR for Autonomous Vehicle Infrastructure. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Autonomous Vehicle Infrastructure. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Autonomous Vehicle Infrastructure. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是自动驾驶基础设施AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Estas son las preguntas más habituales de nuestros clientes sobre la protección de infraestructura para vehículos autónomos. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué problema resuelve un AVR en la infraestructura de vehículos autónomos?</strong></p><p>Un regulador automático de voltaje mantiene un voltaje de salida estable aunque el suministro de entrada varíe. En muchos mercados de África y economías emergentes la red oscila entre 160 V y 280 V frente a un voltaje nominal de 220-240 V ± 10 %, y esos picos y caídas dañan cargadores y sensores críticos.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrecen los AVR de YOKE?</strong></p><p>Según el modelo, los sistemas YOKE entregan una precisión de regulación de ±2 % a ±5 % y tiempos de respuesta de entre 10 ms y 500 ms, lo que protege los equipos frente a caídas y picos antes de que provoquen sobrecalentamiento o fallos prematuros.</p><p><strong>¿Qué normativas cumplen estas unidades?</strong></p><p>Los productos AVR de YOKE cumplen los principales estándares internacionales, entre ellos IEC 60076, IEEE C57.13, la marca CE y el Esquema CB del sistema IEC de reconocimiento mutuo, con homologación UL y certificación KC según los requisitos de cada proyecto.</p><p><strong>¿Cómo dimensionar correctamente el AVR para esta instalación?</strong></p><p>Recomendamos elegir una unidad con al menos un 30 % de capacidad adicional por encima de la carga máxima calculada, conectarla a un circuito dedicado y garantizar una puesta a tierra con una resistencia inferior a 5 ohmios para evitar inestabilidad del voltaje de salida.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي للبنية التحتية للمركبات ذاتية القيادة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão respostas às perguntas mais comuns que nossos clientes fazem. Para orientação específica do projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",

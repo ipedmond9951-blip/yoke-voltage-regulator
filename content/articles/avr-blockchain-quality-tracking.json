@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Quality Tracking with Blockchain",
     "zh": "用区块链进行AVR质量追踪",
-    "es": "Regulador de Voltaje Automático Quality Tracking with Blockchain",
+    "es": "Seguimiento de Calidad de AVR con Blockchain",
     "fr": "Régulateur de Tension Automatique Quality Tracking with Blockchain",
     "ar": "تتبع جودة منظم الجهد باستخدام البلوك تشين",
     "pt": "Regulador de Tensão Automático Quality Tracking with Blockchain",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Quality Tracking with Blockchain. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖用区块链进行AVR质量追踪的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Quality Tracking with Blockchain. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Trazabilidad de la calidad de AVR con blockchain: cada unidad incluye certificados de ensayo y cumple IEC 60076, IEEE C57.13 y CE para verificar su origen.",
     "fr": "Comprehensive guide covering AVR Quality Tracking with Blockchain. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Quality Tracking with Blockchain. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Quality Tracking with Blockchain. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是用区块链进行AVR质量追踪的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes que nos plantean nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindarle una consulta gratuita.</p>",
+        "es": "<p>Respondemos a las dudas más comunes sobre el seguimiento de la calidad de los AVR mediante blockchain. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué registros de calidad acompañan a cada AVR?</strong></p><p>Cada unidad se entrega con certificados de ensayo de tipo completos e informes de ensayos rutinarios, respaldados por el cumplimiento de IEC 60076, IEEE C57.13, la marca CE y el Esquema CB del sistema IEC de reconocimiento mutuo.</p><p><strong>¿Por qué importa la trazabilidad de la calidad en redes inestables?</strong></p><p>En regiones donde la red oscila entre 160 V y 280 V y los equipos están diseñados para 220-240 V ± 10 %, garantizar el origen y los resultados de cada AVR reduce el riesgo de fallos: los problemas de voltaje causan cerca del 23 % del tiempo de inactividad no planificado según el Informe de Electricidad 2024 de la IEA.</p><p><strong>¿Qué materiales respaldan la durabilidad declarada?</strong></p><p>Todas las unidades emplean carcasas de acero reciclables, soldadura sin plomo y componentes conformes con RoHS, datos verificables que una trazabilidad sólida permite documentar a lo largo del ciclo de vida del producto.</p><p><strong>¿Con qué experiencia cuenta YOKE en campo?</strong></p><p>Nuestras enseñanzas operativas se apoyan en más de 12 000 unidades AVR desplegadas en 47 países, una base de datos que sustenta las garantías de calidad y su seguimiento.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تتبع جودة منظم الجهد باستخدام البلوك تشين». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Em baixo encontram-se respostas às questões mais comuns colocadas pelos nossos clientes. Para orientação específica de cada projeto, a nossa equipa de engenharia está disponível para uma consulta gratuita.</p>",
