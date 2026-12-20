@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-welding-shop",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-ce-cb-certification-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-certification-comparison",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-certification-requirements",
       "fails": [
         "desc-english-residue",
@@ -29910,8 +29879,45 @@
       ],
       "status": "done",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-welding-shop",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-ce-cb-certification-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-certification-comparison",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T10:27:59",
-  "lastRunNote": "es batch: 3 case-study articles (textile-factory, ugandan-cold-storage, water-treatment) passed geo_check gate (title/desc/faq fixed); committed 20b0277 and pushed."
+  "last_run": "2026-12-20T11:26:56",
+  "lastRunNote": "es batch: welding-shop, ce-cb-certification-guide, certification-comparison passed geo_check gate (title/desc/faq fixed); committed 1620409 and pushed."
 }
