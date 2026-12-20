@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-brand-reputation-value"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-budget-guide-affordable-protection"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-budget-vs-premium"
     },
     {
@@ -11853,10 +11845,20 @@
       "lang": "pt",
       "slug": "avr-blockchain-quality-tracking",
       "ratio": 1.1203
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-brand-reputation-value",
+      "ratio": 1.1233
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-budget-guide-affordable-protection",
+      "ratio": 1.1188
     }
   ],
-  "last_run": "2026-12-19T18:29:27-08:00",
-  "lastRun": "2026-12-19T18:29:27-08:00",
-  "lastRunNote": "pt: translated avr-b2b-procurement-trends (ratio 1.1213) and avr-blockchain-quality-tracking (ratio 1.1203) to passing ratio ; cf:build OK, deploy blocked on CLOUDFLARE_API_TOKEN (non-interactive)",
-  "lastRunAt": "2026-12-19T18:29:27-08:00"
+  "last_run": "2026-12-19T18:58:04-08:00",
+  "lastRun": "2026-12-19T18:58:04-08:00",
+  "lastRunNote": "pt: translated avr-brand-reputation-value (ratio 1.1233) and avr-budget-guide-affordable-protection (ratio 1.1188) to passing ratio",
+  "lastRunAt": "2026-12-19T18:58:04-08:00"
 }
