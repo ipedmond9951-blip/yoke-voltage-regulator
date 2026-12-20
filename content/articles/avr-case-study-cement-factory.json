@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Cement Factory Improves Kiln Efficiency",
     "zh": "案例研究：水泥厂改善窑效率",
-    "es": "Caso de Estudio: Fábrica de Cemento Mejora Eficiencia del Horno",
+    "es": "Caso de estudio: cementera mejora la eficiencia del horno",
     "fr": "Case Study : Cement Factory Improves Kiln Efficiency",
     "ar": "دراسة حالة: مصنع إسمنت يحسن كفاءة الفرن",
     "pt": "Estudo de Caso: Fábrica de Cimento Melhora Eficiência do Forno",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Cement Factory Improves Kiln Efficiency. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖案例研究：水泥厂改善窑效率的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Cement Factory Improves Kiln Efficiency. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Descubra cómo una cementera estabilizó su red con un AVR YOKE SVC-50KVA, precisión de salida de ±2% y una reducción del 97% de los eventos de voltaje.",
     "fr": "Comprehensive guide covering Case Study: Cement Factory Improves Kiln Efficiency. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Cement Factory Improves Kiln Efficiency. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Cement Factory Improves Kiln Efficiency. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：水泥厂改善窑效率的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para consultoría gratuita.</p>",
+        "es": "<strong>¿Qué rango de voltaje de entrada admite el estabilizador instalado?</strong><p>El YOKE SVC-50KVA trifásico del caso admite una entrada de 140-260 V y mantiene la salida con una precisión de ±2%, incluso cuando la red nominal de 220 V fluctúa entre 140 V y 280 V.</p><strong>¿Qué certificaciones cumplen los AVR de YOKE?</strong><p>Los AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y CB Scheme. Cada unidad se entrega con certificados de ensayos de tipo, informes de ensayos de rutina y una garantía internacional de 1 año.</p><strong>¿Qué capacidad de AVR se recomienda frente a la carga máxima?</strong><p>Se recomienda elegir un equipo con al menos un 30% de capacidad adicional sobre la carga máxima calculada, para cubrir corrientes de arranque y futuras ampliaciones.</p><strong>¿Cada cuánto conviene mantener un AVR en climas cálidos?</strong><p>El intervalo medio de servicio es de 18 meses, pero en climas tropicales (más de 35 °C) o ambientes con polvo se recomienda inspección semestral; las escobillas de carbón se sustituyen tras 8.000-12.000 horas.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: مصنع إسمنت يحسن كفاءة الفرن». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais comuns dos nossos clientes. Para orientação específica do projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",

@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Fish Processing Plant Reduces Spoilage",
     "zh": "案例研究：鱼类加工厂减少损耗",
-    "es": "Caso de Estudio: Planta de Procesamiento de Pescado Reduce Desperdicio",
+    "es": "Caso de estudio: procesadora de pescado reduce desperdicio",
     "fr": "Case Study : Fish Processing Plant Reduces Spoilage",
     "ar": "دراسة حالة: مصنع معالجة الأسماك يقلل التلف",
     "pt": "Estudo de Caso: Fábrica de Processamento de Peixe Reduz Desperdício",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Fish Processing Plant Reduces Spoilage. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖案例研究：鱼类加工厂减少损耗的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Fish Processing Plant Reduces Spoilage. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Aprenda cómo una procesadora de pescado reduce el desperdicio con un AVR YOKE: precisión de ±2%, eficiencia sobre el 95% y protección ante caídas y picos.",
     "fr": "Comprehensive guide covering Case Study: Fish Processing Plant Reduces Spoilage. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Fish Processing Plant Reduces Spoilage. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Fish Processing Plant Reduces Spoilage. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：鱼类加工厂减少损耗的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes que nos plantean nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<strong>¿Por qué las caídas y picos de voltaje dañan los equipos de proceso?</strong><p>Las caídas de voltaje obligan al equipo a consumir más corriente, lo que provoca sobrecalentamiento y fallos prematuros, mientras que los picos de exceso de voltaje pueden destruir al instante componentes sensibles.</p><strong>¿Qué certificaciones cumplen los AVR de YOKE?</strong><p>Los AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y CB Scheme, y cada unidad incluye certificados de ensayos de tipo, informes de rutina y una garantía internacional de 1 año.</p><strong>¿Cada cuánto se debe mantener un AVR en clima tropical?</strong><p>El intervalo medio de servicio es de 18 meses, con mantenimiento preventivo de menos de 90 minutos; en ambientes tropicales o con polvo se recomienda inspección semestral.</p><strong>¿Qué capacidad de AVR conviene frente a la carga máxima?</strong><p>Se recomienda elegir un equipo con al menos un 30% de capacidad adicional sobre la carga máxima calculada, para cubrir corrientes de arranque y futuras ampliaciones.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: مصنع معالجة الأسماك يقلل التلف». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour un conseil propre à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais comuns dos nossos clientes. Para orientação específica do projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",

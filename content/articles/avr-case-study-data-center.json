@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Data Center Achieves 99.99% Uptime with AVR",
     "zh": "案例研究：数据中心通过AVR实现99.99%正常运行时间",
-    "es": "Case Study: Centro de Datos Achieves 99.99% Uptime with Regulador de Voltaje Automático",
+    "es": "Caso de estudio: 99,99% de disponibilidad en centro de datos",
     "fr": "Case Study: Centre de Données Achieves 99.99% Uptime with Régulateur de Tension Automatique",
     "ar": "دراسة حالة: مركز بيانات يحقق وقت تشغيل 99.99% باستخدام منظم الجهد",
     "pt": "Case Study: Centro de Dados Achieves 99.99% Uptime with Regulador de Tensão Automático",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Data Center Achieves 99.99% Uptime with AVR. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖案例研究：数据中心通过AVR实现99.99%正常运行时间的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Data Center Achieves 99.99% Uptime with AVR. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Vea cómo un AVR YOKE ayuda a un centro de datos a sostener la disponibilidad: regulación ±2%, respuesta inferior a 1 segundo y eficiencia sobre el 95%.",
     "fr": "Comprehensive guide covering Case Study: Data Center Achieves 99.99% Uptime with AVR. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Data Center Achieves 99.99% Uptime with AVR. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Data Center Achieves 99.99% Uptime with AVR. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：数据中心通过AVR实现99.99%正常运行时间的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para consultoría gratuita.</p>",
+        "es": "<strong>¿Qué precisión y tiempo de respuesta ofrecen los AVR de YOKE?</strong><p>Los modelos SVC responden en menos de 1 segundo y los TND en menos de 0,5 segundos, con precisión de salida de ±2% a ±3% según la serie y eficiencia superior al 95% a carga nominal.</p><strong>¿Cómo combinar un AVR con los sistemas UPS de un centro de datos?</strong><p>La recomendación es una protección en dos etapas: el AVR como capa principal de estabilización de voltaje y un UPS más pequeño para soportar instantáneamente los cortes de las cargas más sensibles.</p><strong>¿Qué capacidad de AVR se recomienda frente a la carga máxima?</strong><p>Conviene seleccionar un equipo con al menos un 30% de capacidad adicional sobre la carga máxima calculada, para absorber corrientes de arranque y permitir futuras ampliaciones.</p><strong>¿Qué auditoría previa se sugiere antes de instalar un AVR?</strong><p>Un análisis de calidad de energía con equipos conformes a IEC 61000-4-30, registrando todos los eventos de voltaje durante un mínimo de 7 días para captar los ciclos operativos semanales.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: مركز بيانات يحقق وقت تشغيل 99.99% باستخدام منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais comuns dos nossos clientes. Para orientação específica do projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",
