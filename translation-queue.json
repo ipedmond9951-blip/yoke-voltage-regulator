@@ -16,40 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-auto-shop-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-automatic-manual-mode",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-automatic-vs-manual-regulator",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-autonomous-vehicles",
       "fails": [
         "desc-english-residue",
@@ -30035,8 +30001,23 @@
       "lang": "es",
       "slug": "avr-audio-visual-interference",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-auto-shop-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-automatic-manual-mode",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-automatic-vs-manual-regulator",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T04:31:10-08:00",
-  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-africa-manufacturing-trend, avr-ai-smart-grid-integration, avr-audio-visual-interference) - pure-Spanish title (<=55) + desc (139-144 chars) + full body translation (ratio ~1.15) + 4-Q structured FAQ; facts reused verbatim from each article body (160-280V vs 220-240V±10%, ±2%~±5% acc, 10-500ms, IEC 60076/IEEE C57.13/CE/CB Scheme, Lagos SVC-50KVA 97%/4mo, IEC 61000-4-30/EMC, <5 ohm grounding). All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=8, pending=2791). Committed+pushed 548c5cd to main. Deploy intentionally not run (no npm run cf:build / wrangler per task)."
+  "last_run": "2026-12-20T04:59:24-08:00",
+  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-auto-shop-guide, avr-automatic-manual-mode, avr-automatic-vs-manual-regulator) - pure-Spanish title (<=58) + desc (137-152 chars) + direct-answer intro lead (full es body already translated, ratio ~1.23) + 4-Q structured FAQ; facts reused verbatim from each article body (220-240V +/-10%, 160-280V, +/-2%~+/-5% acc, 10-500ms, >95%/97% eff, IEC 60076/IEEE C57.13/CE/CB Scheme/RoHS/UL/KC, 18-month median, 8.000-12.000h brushes, +35C semi-annual, 30% capacity headroom, Lagos 160-280V case). All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=11, pending=2788). Committed+pushed 7e5cb6f to main. Deploy intentionally not run (no npm run cf:build / wrangler per task)."
 }
