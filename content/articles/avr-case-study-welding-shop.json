@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Welding Shop Improves Arc Stability",
     "zh": "案例研究：焊接车间改善电弧稳定性",
-    "es": "Caso de Estudio: Taller de Soldadura Mejora Estabilidad del Arco",
+    "es": "Caso de estudio: AVR que estabiliza el arco de soldadura",
     "fr": "Case Study : Welding Shop Improves Arc Stability",
     "ar": "دراسة حالة: ورشة لحام تحسن استقرار القوس",
     "pt": "Estudo de Caso: Oficina de Soldagem Melhora Estabilidade do Arco",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Welding Shop Improves Arc Stability. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖案例研究：焊接车间改善电弧稳定性的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Welding Shop Improves Arc Stability. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR trifásico YOKE SVC-50KVA estabiliza el voltaje de un taller de soldadura, sostiene la estabilidad del arco y recorta los eventos de la red.",
     "fr": "Comprehensive guide covering Case Study: Welding Shop Improves Arc Stability. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Welding Shop Improves Arc Stability. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Welding Shop Improves Arc Stability. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：焊接车间改善电弧稳定性的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se presentan respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<p>Respuestas basadas en el caso documentado por YOKE.</p><strong>¿Cómo afecta un voltaje inestable a un taller de soldadura?</strong><p>Las caídas de voltaje obligan a los equipos a absorber más corriente y sobrecalentarse, mientras que los picos dañan componentes sensibles. En redes que oscilan entre 160 V y 280 V, esto desestabiliza el arco de soldadura y provoca disparos e inactividad.</p><strong>¿Qué AVR de YOKE se recomienda y con qué precisión responde?</strong><p>El estabilizador trifásico YOKE SVC-50KVA, con rango de entrada de 140-260 V y precisión de salida de ±2 %, mantiene el arco estable. Según el modelo, los AVR regulan con ±2 % a ±5 % y tiempos de respuesta de 10 ms a 500 ms.</p><strong>¿Qué resultados y respaldos aporta esta instalación?</strong><p>El sistema redujo un 97 % los eventos de voltaje y se amortizó en 4 meses. Los AVR cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, e incluyen una garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: ورشة لحام تحسن استقرار القوس». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions les plus fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais frequentes dos nossos clientes. Para orientação específica do seu projeto, nossa equipe de engenharia está disponível para uma consultoria gratuita.</p>",

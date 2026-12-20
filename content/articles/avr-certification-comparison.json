@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Certification Comparison: CE CB UL Standards",
     "zh": "AVR认证比较：CE、CB、UL标准",
-    "es": "Regulador de Voltaje Automático Certificación Comparación: CE CB UL Normas",
+    "es": "Comparación de certificaciones AVR: CE, CB y UL",
     "fr": "Régulateur de Tension Automatique Certification Comparaison: CE CB UL Standards",
     "ar": "منظم الجهد التلقائي الشهادة مقارنة: CE CB UL المعايير",
     "pt": "Regulador de Tensão Automático Certification Comparison: CE CB UL Standards",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Certification Comparison: CE CB UL Standards. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR认证比较：CE、CB、UL标准的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Certification Comparison: CE CB UL Standards. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Compare las certificaciones CE, CB y UL de los AVR de YOKE, que cumplen IEC 60076 e IEEE C57.13, con ensayos de tipo e informes de rutina.",
     "fr": "Comprehensive guide covering AVR Certification Comparison: CE CB UL Standards. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Certification Comparison: CE CB UL Standards. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Certification Comparison: CE CB UL Standards. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR认证比较：CE、CB、UL标准的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Respuestas para comparar las certificaciones de los AVR de YOKE.</p><strong>¿Qué cubren las certificaciones CE, CB y UL?</strong><p>CE acredita la Conformidad Europea, el Esquema CB es el sistema IEC de reconocimiento mutuo y el listado UL se aplica a instalaciones en Norteamérica. Los AVR de YOKE cumplen CE y el Esquema CB de serie y pueden tramitar UL por proyecto.</p><strong>¿Qué normas técnicas respaldan la comparación?</strong><p>Los equipos cumplen IEC 60076 (transformadores de potencia) e IEEE C57.13 (reguladores de voltaje), y se entregan con certificados de ensayo de tipo e informes de ensayos de rutina.</p><strong>¿Ofrecen otras homologaciones además de CE, CB y UL?</strong><p>Sí, además de la certificación KC para Corea del Sur, el equipo de ingeniería ha completado proyectos de certificación personalizados para más de 30 normativas específicas por país en los últimos cinco años.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي الشهادة مقارنة: CE CB UL المعايير». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais frequentes dos nossos clientes. Para orientação específica do seu projeto, nossa equipe de engenharia está disponível para uma consultoria gratuita.</p>",

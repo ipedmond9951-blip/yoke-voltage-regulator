@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR CE CB Certification Complete Guide",
     "zh": "AVR CE CB认证完整指南",
-    "es": "Regulador de Voltaje Automático CE CB Certificación Complete Guía",
+    "es": "Guía de certificación CE y CB para reguladores AVR",
     "fr": "Régulateur de Tension Automatique CE CB Certification Complete Guide",
     "ar": "دليل شهادات CE وCB لمنظم الجهد الشامل",
     "pt": "Regulador de Tensão Automático CE CB Certification Complete Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR CE CB Certification Complete Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR CE CB认证完整指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR CE CB Certification Complete Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Los AVR de YOKE cumplen CE y el Esquema CB según IEC 60076 e IEEE C57.13, con ensayos de tipo y de rutina, además de cobertura UL y KC bajo pedido.",
     "fr": "Comprehensive guide covering AVR CE CB Certification Complete Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR CE CB Certification Complete Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR CE CB Certification Complete Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR CE CB认证完整指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se presentan respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<p>Respuestas sobre la certificación de los AVR de YOKE.</p><strong>¿Qué certificaciones internacionales cumplen los AVR de YOKE?</strong><p>Los productos cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y cada unidad se entrega con certificados de ensayo de tipo e informes de ensayos de rutina.</p><strong>¿Pueden obtenerse certificación UL o KC para mercados concretos?</strong><p>Sí. Para requisitos específicos como el listado UL para Norteamérica o la certificación KC para Corea del Sur, el equipo de ingeniería prepara la documentación y se coordina con los organismos locales; en cinco años se completaron proyectos para más de 30 normativas por país.</p><strong>¿Qué garantía y verificación de calidad acompañan al equipo?</strong><p>Cada AVR incluye una garantía internacional de 1 año sobre piezas y mano de obra, y la auditoría de la instalación se realiza con equipos de medición conformes con IEC 61000-4-30.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل شهادات CE وCB لمنظم الجهد الشامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions les plus fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais frequentes dos nossos clientes. Para orientação específica do seu projeto, nossa equipe de engenharia está disponível para uma consultoria gratuita.</p>",
