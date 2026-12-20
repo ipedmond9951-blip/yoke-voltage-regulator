@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-case-study-manufacturing-plant"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-case-study-nigerian-factory"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-case-study-pharmaceutical-lab"
     },
     {
@@ -11879,10 +11871,20 @@
       "lang": "pt",
       "slug": "avr-case-study-kenyan-hospital",
       "ratio": 1.1116
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-manufacturing-plant",
+      "ratio": 1.1138
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-case-study-nigerian-factory",
+      "ratio": 1.1139
     }
   ],
-  "last_run": "2026-12-19T23:29:08-08:00",
-  "lastRun": "2026-12-19T23:29:08-08:00",
-  "lastRunNote": "pt: translated avr-case-study-ice-factory (ratio 1.1109) and avr-case-study-kenyan-hospital (ratio 1.1116); committed+pushed to main (f26dfec); cf:build OK; wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN / cached OAuth in unattended env, needs desktop re-login to publish (full-state deploy picks these up on next authed run). Derived from validated PT case-study boilerplate; /en/ internal links -> /pt/; certs/standards (IEC 60076/IEEE C57.13/CE/CB Scheme/RoHS/IEC 61000-4-30/UL/KC) + all models & numbers preserved verbatim; pure PT, no CJK/EN residue, case phrase swapped per article.",
-  "lastRunAt": "2026-12-19T23:29:08-08:00"
+  "last_run": "2026-12-20T00:01:23-08:00",
+  "lastRun": "2026-12-20T00:01:23-08:00",
+  "lastRunNote": "pt: translated avr-case-study-manufacturing-plant (ratio 1.1138) and avr-case-study-nigerian-factory (ratio 1.1139); committed+pushed to main (dfc7c77); cf:build OK; wrangler deploy BLOCKED - non-interactive env has no CLOUDFLARE_API_TOKEN and no cached OAuth (wrangler whoami: not authenticated), needs desktop re-login; next authenticated full-state deploy picks these up. Derived from validated PT case-study boilerplate (ice-factory); only the per-article case phrase swapped: 'manufacturing plant reduces repair costs 60%' -> 'planta de manufatura que reduz os custos de reparação em 60%'; 'nigerian factory reduces downtime with avr' -> 'fábrica nigeriana que reduz o tempo de inatividade com AVR'. /en/ internal links -> /pt/; certs/standards (IEC 60076/IEEE C57.13/CE/CB Scheme/RoHS/IEC 61000-4-30/UL/KC) + all models & numbers (SVC-3000VA/TND-SVC-3000VA/SVC-10KVA/SVC-50KVA; 10.000/250.000/8.500 USD, 12.000 units, 47 countries, 15 eventos, 18 meses, 8.000-12.000h) preserved verbatim; pure PT, no CJK/EN residue; EN + other-lang bodies untouched.",
+  "lastRunAt": "2026-12-20T00:01:23-08:00"
 }
