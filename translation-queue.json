@@ -16,36 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-ice-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-kenyan-hospital",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-manufacturing-plant",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-nigerian-factory",
       "fails": [
         "desc-english-residue",
@@ -29932,8 +29902,23 @@
         "faq-unstructured"
       ],
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-ice-factory",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-kenyan-hospital",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-manufacturing-plant",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-20",
-  "lastRunNote": "es x3 avr-case-study (ghanaian-school/glass-factory/hotel-chain) pass geo gate, committed 2a211d8 and pushed"
+  "lastRunNote": "es x3 avr-case-study (ice-factory/kenyan-hospital/manufacturing-plant) pass geo gate, committed e05e1da and pushed"
 }
