@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Distributor Margin Profitability Guide",
     "zh": "AVR分销商利润率指南",
-    "es": "Regulador de Voltaje Automático Distribuidor Margin Profitability Guía",
+    "es": "Guía de Margen y Rentabilidad para Distribuidores de AVR",
     "fr": "Régulateur de Tension Automatique Distributor Margin Profitability Guide",
     "ar": "دليل هامش ربحية موزع منظم الجهد",
     "pt": "Regulador de Tensão Automático Distributor Margin Profitability Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Distributor Margin Profitability Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR分销商利润率指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Distributor Margin Profitability Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Guía de márgenes para distribuidores de AVR: precios de canal, certificaciones CE e IEC 60076 y garantía de 1 año. Fortalezca la rentabilidad de su red.",
     "fr": "Comprehensive guide covering AVR Distributor Margin Profitability Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Distributor Margin Profitability Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Distributor Margin Profitability Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR分销商利润率指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se presentan respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Estas son las preguntas más habituales de distribuidores y mayoristas que evalúan la línea de reguladores automáticos de voltaje de YOKE. Nuestro equipo comercial y técnico acompaña cada proyecto.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué certificaciones respaldan a los AVR de YOKE?</strong></p><p>Los equipos cumplen las normas internacionales IEC 60076, IEEE C57.13, CE y el esquema CB, y cada unidad incluye certificados de ensayo de tipo y una garantía internacional de 1 año sobre piezas y mano de obra.</p><p><strong>¿Cuánto puede costar una falla provocada por el voltaje?</strong></p><p>Un solo incidente de daño por voltaje puede costar entre 5 y 20 veces el costo anual de la protección con AVR; en entornos industriales, el costo del tiempo de inactividad por hora supera con facilidad los 1.000 dólares.</p><p><strong>¿Qué vida útil y eficiencia ofrecen frente a un SAI?</strong></p><p>Los AVR de YOKE aportan una vida útil operativa de 10 a 15 años, eficiencia superior al 95% (hasta 97% en la serie TND) y un costo total de propiedad entre un 30% y un 50% menor que soluciones SAI equivalentes para la regulación continua.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل هامش ربحية موزع منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Distributor Margin Profitability Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

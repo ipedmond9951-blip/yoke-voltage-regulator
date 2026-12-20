@@ -7,7 +7,7 @@
   "title": {
     "en": "DIY AVR Maintenance: What You Can Do Yourself",
     "zh": "DIY AVR维护：您可以自己做些什么",
-    "es": "DIY Regulador de Voltaje Automático Mantenimiento: What You Can Do Yourself",
+    "es": "Mantenimiento del AVR por Cuenta Propia: Guía Práctica",
     "fr": "DIY Régulateur de Tension Automatique Entretien: What You Can Do Yourself",
     "ar": "صيانة منظم الجهد بنفسك: ما يمكنك فعله",
     "pt": "DIY Regulador de Tensão Automático Manutenção: What You Can Do Yourself",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering DIY AVR Maintenance: What You Can Do Yourself. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖DIY AVR维护：您可以自己做些什么的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering DIY AVR Maintenance: What You Can Do Yourself. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Mantenimiento del AVR por cuenta propia: revisión cada 18 meses, cambio de escobillas y puesta a tierra menor a 5 ohmios. Prolongue la vida útil.",
     "fr": "Comprehensive guide covering DIY AVR Maintenance: What You Can Do Yourself. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering DIY AVR Maintenance: What You Can Do Yourself. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering DIY AVR Maintenance: What You Can Do Yourself. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是DIY AVR维护：您可以自己做些什么的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de proyectos, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Respondemos a las consultas más comunes de usuarios que realizan mantenimiento preventivo básico a sus reguladores automáticos de voltaje. Para intervenciones mayores, consulte siempre al fabricante.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cada cuánto se debe hacer mantenimiento al AVR?</strong></p><p>El intervalo medio recomendado es de 18 meses, y la mayoría de las tareas preventivas toman menos de 90 minutos por sesión. En climas tropicales con ambiente superior a 35 °C conviene pasar a revisiones semestrales.</p><p><strong>¿Qué pieza de desgaste se suele reemplazar?</strong></p><p>La escobilla de carbón de la serie SVC es el elemento de desgaste más frecuente: su recambio suele requerirse tras 8.000 a 12.000 horas de funcionamiento, según el perfil de carga y las condiciones ambientales.</p><p><strong>¿Qué aspectos de la instalación conviene vigilar?</strong></p><p>Garantice una ventilación con al menos 30 cm de separación en cada lado y una puesta a tierra dedicada con resistencia inferior a 5 ohmios; las temperaturas ambiente por encima de 40 °C reducen de forma importante la vida útil de los componentes.</p><p><strong>¿Cómo evitar el dimensionamiento insuficiente?</strong></p><p>Seleccione una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada, para cubrir corrientes de arranque y ampliaciones futuras.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «صيانة منظم الجهد بنفسك: ما يمكنك فعله». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un conseil adapté à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «DIY Regulador de Tensão Automático Manutenção: What You Can Do Yourself». Consulte a versão em inglês para os detalhes técnicos completos.",

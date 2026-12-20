@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Display Error Codes: Complete Reference",
     "zh": "AVR显示错误代码：完整参考",
-    "es": "Regulador de Voltaje Automático Display Error Codes: Complete Reference",
+    "es": "Códigos de Error de Pantalla del AVR: Guía Completa",
     "fr": "Régulateur de Tension Automatique Display Error Codes: Complete Reference",
     "ar": "رموز أخطاء شاشة منظم الجهد: مرجع شامل",
     "pt": "Regulador de Tensão Automático Display Error Codes: Complete Reference",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Display Error Codes: Complete Reference. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR显示错误代码：完整参考的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Display Error Codes: Complete Reference. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Códigos de error en pantalla del AVR: rango de 140-260 V, precisión de ±2% y normas IEC 60076 y CE. Diagnostique fallas y reduzca el tiempo de inactividad.",
     "fr": "Comprehensive guide covering AVR Display Error Codes: Complete Reference. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Display Error Codes: Complete Reference. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Display Error Codes: Complete Reference. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR显示错误代码：完整参考的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se presentan respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes que nos plantean técnicos y usuarios sobre la lectura de indicaciones y el diagnóstico de un regulador automático de voltaje. Para orientaciones específicas de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de voltaje de entrada puede manejar el AVR?</strong></p><p>Según la serie, el rango de entrada habitual es de 140-260 V o de 150-250 V en equipos monofásicos, frente a una red que en muchos mercados oscila entre 160 V y 280 V cuando el voltaje nominal es de 220-240 V.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrecen los AVR de YOKE?</strong></p><p>Dependiendo del modelo, entregan una precisión de regulación de ±2% a ±5% y tiempos de respuesta de entre 10 ms y 500 ms, con una eficiencia superior al 95% a carga nominal.</p><p><strong>¿Con qué frecuencia conviene revisar el equipo?</strong></p><p>Con base en más de 12.000 unidades instaladas en 47 países, el intervalo medio de servicio es de 18 meses; el recambio de las escobillas de carbón (serie SVC) suele requerirse tras 8.000 a 12.000 horas de operación.</p><p><strong>¿Contra qué normas cumplen estos reguladores?</strong></p><p>Los productos YOKE cumplen IEC 60076, IEEE C57.13, CE y el esquema CB, y se entregan con certificados de ensayo, informes de ensayo de rutina y una garantía internacional de 1 año que cubre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «رموز أخطاء شاشة منظم الجهد: مرجع شامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Display Error Codes: Complete Reference». Consulte a versão em inglês para os detalhes técnicos completos.",
