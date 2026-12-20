@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Cybersecurity for Connected Power Systems",
     "zh": "连接电力系统的AVR网络安全",
-    "es": "Regulador de Voltaje Automático Cybersecurity for Connected Power Systems",
+    "es": "Ciberseguridad de AVR en Redes Eléctricas Conectadas",
     "fr": "Régulateur de Tension Automatique Cybersecurity for Connected Power Systems",
     "ar": "الأمن السيبراني لمنظم الجهد في أنظمة الطاقة المتصلة",
     "pt": "Regulador de Tensão Automático Cybersecurity for Connected Power Systems",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Cybersecurity for Connected Power Systems. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖连接电力系统的AVR网络安全的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Cybersecurity for Connected Power Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Guía de los AVR de YOKE para redes eléctricas estables: precisión de ±2 % a ±5 %, respuesta de 10 ms y normas IEC 60076, IEEE C57.13, CE.",
     "fr": "Comprehensive guide covering AVR Cybersecurity for Connected Power Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Cybersecurity for Connected Power Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Cybersecurity for Connected Power Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是连接电力系统的AVR网络安全的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más habituales que nos plantean nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué normas internacionales cumplen los AVR de YOKE?</strong></p><p>Los productos AVR de YOKE cumplen IEC 60076 (transformadores de potencia), IEEE C57.13 (reguladores de voltaje), CE (Conformidad Europea) y el Esquema CB. Cada unidad se entrega con certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año que cubre repuestos y mano de obra.</p><p><strong>¿Qué certificaciones por país puede gestionar YOKE?</strong></p><p>El equipo de ingeniería aporta documentación para la lista UL en Norteamérica y la certificación KC en Corea del Sur, y se coordina con los organismos locales. En los últimos cinco años se han completado proyectos de certificación personalizados para más de 30 normativas específicas de país.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrecen los sistemas?</strong></p><p>Dependiendo del modelo, los AVR de YOKE entregan una precisión de regulación de ±2 % a ±5 % y tiempos de respuesta de 10 ms a 500 ms, con una eficiencia superior al 95 % en la serie SVC y del 97 % en la serie TND.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأمن السيبراني لمنظم الجهد في أنظمة الطاقة المتصلة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un conseil adapté à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Cybersecurity for Connected Power Systems». Consulte a versão em inglês para os detalhes técnicos completos.",
