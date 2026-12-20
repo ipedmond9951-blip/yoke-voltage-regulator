@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Budget Guide: Getting Maximum Protection at Minimum Cost",
     "zh": "AVR预算指南：以最低成本获得最大保护",
-    "es": "Regulador de Voltaje Automático Budget Guía: Getting Maximum Protección at Minimum Cost",
+    "es": "Guía de Presupuesto AVR: Máxima Protección al Menor Costo",
     "fr": "Régulateur de Tension Automatique Budget Guide: Getting Maximum Protection at Minimum Cost",
     "ar": "منظم الجهد التلقائي دليل الميزانية: أقصى حماية بأقل تكلفة",
     "pt": "Regulador de Tensão Automático Budget Guia: Getting Maximum Proteção at Minimum Cost",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Budget Guide: Getting Maximum Protection at Minimum Cost. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖AVR预算指南：以最低成本获得最大保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Budget Guide: Getting Maximum Protection at Minimum Cost. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Elija el regulador AVR según su presupuesto: protección fiable frente a redes de 160 a 280 V, precisión de ±2% a ±5% y el menor costo total de propiedad.",
     "fr": "Comprehensive guide covering AVR Budget Guide: Getting Maximum Protection at Minimum Cost. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Budget Guide: Getting Maximum Protection at Minimum Cost. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Budget Guide: Getting Maximum Protection at Minimum Cost. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR预算指南：以最低成本获得最大保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación, presentamos respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Estas son las dudas más habituales de quienes buscan máxima protección con un presupuesto ajustado. Para dimensionar su caso concreto, nuestro equipo comercial ofrece asesoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Se puede lograr una protección completa con poco presupuesto?</strong></p><p>Sí. El argumento económico es contundente: un solo incidente de falla por voltaje puede costar entre 5 y 20 veces el costo anual de la protección con AVR, por lo que invertir en un regulador adecuado desde el inicio evita gastos mayores.</p><p><strong>¿Qué especificaciones debo priorizar según mi presupuesto?</strong></p><p>Revise el rango de voltaje de entrada (normalmente 140-260V o 150-250V monofásico), la precisión de salida (±2% a ±3%), el tiempo de respuesta (inferior a 1 segundo en la serie SVC e inferior a 0,5 segundos en la serie TND) y una eficiencia superior al 95%.</p><p><strong>¿Cómo reduzco el costo total de propiedad?</strong></p><p>Un AVR de YOKE ofrece una vida útil de 10 a 15 años y un costo total de propiedad entre un 30% y un 50% menor que soluciones UPS equivalentes, lo que lo sitúa entre las inversiones de mayor retorno de la instalación.</p><p><strong>¿Cuándo conviene combinar AVR y UPS?</strong></p><p>Para cargas críticas se recomienda un enfoque en dos etapas: un AVR como capa primaria de estabilización y una UPS más pequeña para aportar continuidad instantánea ante cortes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي دليل الميزانية: أقصى حماية بأقل تكلفة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as perguntas mais comuns que nossos clientes fazem. Para orientação específica do projeto, nossa equipe de engenharia está disponível para uma consultoria gratuita.</p>",

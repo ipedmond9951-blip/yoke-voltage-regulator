@@ -7,7 +7,7 @@
   "title": {
     "en": "Budget vs Premium AVR: When to Pay More",
     "zh": "经济型vs高端AVR：什么时候值得花更多钱",
-    "es": "Budget vs Premium Regulador de Voltaje Automático: When to Pay More",
+    "es": "Regulador AVR Económico o Premium: Cuándo Pagar Más",
     "fr": "Budget vs Premium Régulateur de Tension Automatique: When to Pay More",
     "ar": "اقتصادي مقابل فاخر AVR: متى تدفع أكثر",
     "pt": "Budget vs Premium Regulador de Tensão Automático: When to Pay More",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Budget vs Premium AVR: When to Pay More. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖经济型vs高端AVR：什么时候值得花更多钱的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Budget vs Premium AVR: When to Pay More. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Compare un AVR económico frente a uno premium: cuándo invertir más según la precisión ±2% a ±5%, la respuesta de 10 a 500 ms y el costo de cada parada.",
     "fr": "Comprehensive guide covering Budget vs Premium AVR: When to Pay More. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Budget vs Premium AVR: When to Pay More. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Budget vs Premium AVR: When to Pay More. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是经济型vs高端AVR：什么时候值得花更多钱的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p>Recogemos las preguntas que más ayudan a decidir entre un regulador de voltaje económico y uno premium. Para su carga específica, nuestro equipo técnico puede orientarle sin costo.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuándo justifica pagar por un AVR premium?</strong></p><p>Cuando protege equipos sensibles frente a oscilaciones de 160V a 280V. Los modelos de mayor gama ofrecen precisión de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms, reduciendo el riesgo de sobrecalentamiento y fallas prematuras.</p><p><strong>¿Qué diferencia hay entre un AVR económico y uno premium?</strong></p><p>Sobre todo la precisión del voltaje de salida (de ±2% a ±3% según la serie) y el tiempo de respuesta, habitualmente inferior a 1 segundo en la serie SVC e inferior a 0,5 segundos en la serie TND, así como la durabilidad de los componentes.</p><p><strong>¿Conviene sobre-dimensionar la capacidad?</strong></p><p>Sin excesos. El error más común es quedarse corto al dimensionar; recomendamos seleccionar una unidad con al menos un 30% de capacidad adicional por encima de la carga máxima para cubrir corrientes de arranque y ampliaciones futuras.</p><p><strong>¿Cuánto se ahorra frente a una UPS?</strong></p><p>El costo total de propiedad de un AVR es entre un 30% y un 50% menor que una UPS equivalente, con una vida útil operativa de 10 a 15 años y una eficiencia superior al 95%.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «اقتصادي مقابل فاخر AVR: متى تدفع أكثر». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "FAQ. Cette section résume « Budget vs Premium Régulateur de Tension Automatique: When to Pay More ». Consultez la version anglaise pour les détails techniques complets.",
         "pt": "<p>Abaixo estão as respostas para as perguntas mais frequentes dos nossos clientes. Para orientação específica de projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p>",

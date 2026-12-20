@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Brand Reputation Value for Dealers",
     "zh": "AVR经销商品牌声誉价值",
-    "es": "Regulador de Voltaje Automático Brand Reputation Value for Dealers",
+    "es": "Valor de Marca del Regulador AVR para Distribuidores",
     "fr": "Régulateur de Tension Automatique Brand Reputation Value for Dealers",
     "ar": "منظم الجهد التلقائي قيمة السمعة التجارية للموزعين",
     "pt": "Regulador de Tensão Automático Brand Reputation Value for Dealers",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Brand Reputation Value for Dealers. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR经销商品牌声誉价值的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Brand Reputation Value for Dealers. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "La reputación de marca de un AVR protege al distribuidor: precisión de ±2% a ±5%, respuesta de 10 a 500 ms y respaldo técnico para redes de 160 a 280 V.",
     "fr": "Comprehensive guide covering AVR Brand Reputation Value for Dealers. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Brand Reputation Value for Dealers. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Brand Reputation Value for Dealers. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR经销商品牌声誉价值的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación, presentamos respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes de distribuidores que evalúan la reputación de marca antes de revender un regulador. Para una orientación concreta de su proyecto, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué riesgo corre un distribuidor al ofrecer un AVR de marca poco reconocida?</strong></p><p>En muchos mercados el voltaje de red oscila de 160V a 280V aunque los equipos están diseñados para 220-240V ± 10%. Si el AVR no mantiene el voltaje de salida estable, los equipos fallan y la reputación del distribuidor se resiente ante el cliente final.</p><p><strong>¿Qué precisión y tiempo de respuesta debe exigir al AVR que revende?</strong></p><p>Los sistemas AVR de YOKE ofrecen una precisión de regulación de ±2% a ±5% según el modelo, tiempos de respuesta de 10 ms a 500 ms y una eficiencia superior al 95% bajo carga nominal.</p><p><strong>¿Cuánto cuesta una falla relacionada con el voltaje?</strong></p><p>Un solo incidente de falla provocada por el voltaje puede costar entre 5 y 20 veces el costo anual de la protección con AVR; las paradas van desde 10 000 USD por hora en entornos comerciales ligeros hasta más de 250 000 USD en plantas de semiconductores.</p><p><strong>¿Qué respaldo debe ofrecer una marca de confianza?</strong></p><p>Manuales de instalación detallados, asistencia del equipo técnico, una vida útil operativa de 10 a 15 años y un costo total de propiedad entre un 30% y un 50% menor que una UPS equivalente.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي قيمة السمعة التجارية للموزعين». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as perguntas mais comuns que nossos clientes fazem. Para orientação específica do projeto, nossa equipe de engenharia está disponível para uma consultoria gratuita.</p>",
