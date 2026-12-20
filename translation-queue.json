@@ -16,39 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-brand-reputation-value",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-budget-guide-affordable-protection",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-budget-vs-premium",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-buying-guide-home-users",
       "fails": [
         "desc-english-residue",
@@ -30001,8 +29968,23 @@
       "lang": "es",
       "slug": "avr-blockchain-quality-tracking",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-brand-reputation-value",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-budget-guide-affordable-protection",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-budget-vs-premium",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T05:29:46-08:00",
-  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-autonomous-vehicles, avr-b2b-procurement-trends, avr-blockchain-quality-tracking). Replaced mixed-EN titles with pure-Spanish (44-50c, no EN-stop residue) + Spanish descriptions (143-155c, value-prop lead, not the english template) + 4-item structured FAQ (<strong>?...</strong><p>body-only facts</p>). Body already fully translated (ratio 1.284-1.289), intro direct-answer, no CJK. FAQ facts reused verbatim from each article body: 160-280V vs 220-240V +/-10%, +/-2%~+/-5% acc, 10-500ms, IEA 2024 ~23% downtime, IEC 60076/IEEE C57.13/CE/CB Scheme/UL/KC/RoHS, 12,000+ units in 47 countries, 30% capacity headroom, <5 ohm grounding, SVC-50KVA 140-260V, 3-7% energy saving, 1-year intl warranty. All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=14, pending=2785). Committed 1262d8a. Deploy intentionally not run (no cf:build / wrangler per task)."
+  "last_run": "2026-12-20T05:59:52-08:00",
+  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-brand-reputation-value, avr-budget-guide-affordable-protection, avr-budget-vs-premium). Replaced EN-residue titles with pure-Spanish (51-57c, no EN-stop tokens) + Spanish descriptions (151-153c, value-prop lead, not the english template) + 4-item structured FAQ (<strong>...?</strong><p>body-only facts</p>). Body already fully translated (ratio 1.269-1.290), intro direct-answer, no CJK. FAQ facts reused verbatim from each article body: 160-280V vs 220-240V +/-10%, +/-2%~+/-5% acc, 10-500ms, efficiency >95%, 5-20x annual-cost incident, USD 10k-250k/hr downtime, 30% capacity headroom, <5 ohm grounding, 10-15yr life, TCO 30-50% lower than UPS, IEC 61000-4-30. All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=17, pending=2782). Deploy not run per task (no cf:build / wrangler)."
 }
