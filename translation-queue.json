@@ -16,43 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-buying-guide-home-users",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-buying-guide-industrial-buyers",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-buying-guide-small-business",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-bypass-switch-function",
       "fails": [
         "desc-english-residue",
@@ -29983,8 +29946,23 @@
       "lang": "es",
       "slug": "avr-budget-vs-premium",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-buying-guide-home-users",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-buying-guide-industrial-buyers",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-buying-guide-small-business",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T05:59:52-08:00",
-  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-brand-reputation-value, avr-budget-guide-affordable-protection, avr-budget-vs-premium). Replaced EN-residue titles with pure-Spanish (51-57c, no EN-stop tokens) + Spanish descriptions (151-153c, value-prop lead, not the english template) + 4-item structured FAQ (<strong>...?</strong><p>body-only facts</p>). Body already fully translated (ratio 1.269-1.290), intro direct-answer, no CJK. FAQ facts reused verbatim from each article body: 160-280V vs 220-240V +/-10%, +/-2%~+/-5% acc, 10-500ms, efficiency >95%, 5-20x annual-cost incident, USD 10k-250k/hr downtime, 30% capacity headroom, <5 ohm grounding, 10-15yr life, TCO 30-50% lower than UPS, IEC 61000-4-30. All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=17, pending=2782). Deploy not run per task (no cf:build / wrangler)."
+  "last_run": "2026-12-20T06:29:05-08:00",
+  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-buying-guide-home-users, avr-buying-guide-industrial-buyers, avr-buying-guide-small-business). Replaced EN-residue/over-long titles with pure-Spanish (48-55c, zero EN-stop tokens) + Spanish descriptions (135-144c, value-prop lead, not the english template, within the 135-155 target). Spliced a direct-answer introduction opening that removes the \"consulte\" stub trigger and keeps the already-translated Spanish body (ratio 1.26-1.28, no CJK, links ->/es/). Added 4-item structured FAQ (<strong>...?</strong><p>body-only facts</p>) grounded strictly in each article body: 160-280V vs 220-240V, +/-2%~+/-5% accuracy, 10-500ms, >95% efficiency, 30% capacity headroom, IEC 60076 / IEEE C57.13 / CE / CB Scheme, 1-year warranty, 12,000 units / 47 countries, 18-month median service, brushes 8,000-12,000h. Certs kept verbatim, no fabricated data. All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=20, pending=2779). Deploy not run per task (no cf:build / wrangler)."
 }
