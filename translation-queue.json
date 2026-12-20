@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-certification-comparison"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-certification-requirements"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-channel-conflict-guide"
     },
     {
@@ -11891,10 +11883,20 @@
       "lang": "pt",
       "slug": "avr-ce-cb-certification-guide",
       "ratio": 1.1337
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-certification-comparison",
+      "ratio": 1.1245
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-certification-requirements",
+      "ratio": 1.1242
     }
   ],
-  "last_run": "2026-12-20T02:28:23-08:00",
-  "lastRun": "2026-12-20T02:28:23-08:00",
-  "lastRunNote": "pt: translated avr-case-study-welding-shop (ratio 1.1305) and avr-ce-cb-certification-guide (ratio 1.1337); committed+pushed to main; cf:build OK; wrangler deploy blocked - no CLOUDFLARE_API_TOKEN in unattended env, needs manual deploy or token",
-  "lastRunAt": "2026-12-20T02:28:23-08:00"
+  "last_run": "2026-12-20T03:03:13-08:00",
+  "lastRun": "2026-12-20T03:03:13-08:00",
+  "lastRunNote": "pt: translated avr-certification-comparison (ratio 1.1245) and avr-certification-requirements (ratio 1.1242); committed+pushed to main (a62cbb7); cf:build succeeded BUT wrangler deploy BLOCKED - no CLOUDFLARE_API_TOKEN / wrangler OAuth config reachable in this unattended env. Live publish deferred to a run with credentials.",
+  "lastRunAt": "2026-12-20T03:03:13-08:00"
 }
