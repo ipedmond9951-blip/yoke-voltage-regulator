@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Certification Requirements by Market",
     "zh": "各市场AVR认证要求",
-    "es": "Regulador de Voltaje Automático Certificación Requirements by Market",
+    "es": "Requisitos de Certificación AVR por Mercado",
     "fr": "Régulateur de Tension Automatique Certification Requirements by Market",
     "ar": "منظم الجهد التلقائي متطلبات الشهادة حسب السوق",
     "pt": "Regulador de Tensão Automático Certification Requirements by Market",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Certification Requirements by Market. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖各市场AVR认证要求的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Certification Requirements by Market. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Requisitos de certificación AVR por mercado: normas IEC 60076, IEEE C57.13, CE, CB Scheme, UL y KC, adaptadas a más de 30 países distintos.",
     "fr": "Comprehensive guide covering AVR Certification Requirements by Market. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Certification Requirements by Market. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Certification Requirements by Market. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是各市场AVR认证要求的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes sobre los requisitos de certificación de reguladores automáticos de voltaje (AVR).</p><p><strong>¿Qué normas internacionales cumplen los AVR de YOKE?</strong></p><p>Los productos AVR de YOKE cumplen las principales normas internacionales: <strong>IEC 60076</strong> (transformadores de potencia), <strong>IEEE C57.13</strong> (reguladores de voltaje), <strong>CE</strong> (Conformidad Europea) y el <strong>CB Scheme</strong> (Sistema IEC de reconocimiento mutuo).</p><p><strong>¿Pueden acreditarse requisitos específicos de cada mercado?</strong></p><p>Sí. Para proyectos concretos se gestionan certificaciones como el listado <strong>UL</strong> para Norteamérica o la certificación <strong>KC</strong> para Corea del Sur; YOKE ha completado proyectos de certificación personalizados para más de 30 normativas específicas de distintos países.</p><p><strong>¿Qué documentación y respaldo incluye cada unidad?</strong></p><p>Cada unidad se envía con certificados completos de ensayo de tipo, informes de ensayos de rutina y una <strong>garantía internacional de 1 año</strong> que cubre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي متطلبات الشهادة حسب السوق». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas para as dúvidas mais frequentes dos nossos clientes. Para orientação específica do seu projeto, nossa equipe de engenharia está disponível para uma consultoria gratuita.</p>",

@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Channel Conflict Distribution Tiers Guide",
     "zh": "AVR渠道冲突分销层级指南",
-    "es": "Regulador de Voltaje Automático Channel Conflict Distribution Tiers Guía",
+    "es": "Guía de Conflictos de Canales y Distribución AVR",
     "fr": "Régulateur de Tension Automatique Channel Conflict Distribution Tiers Guide",
     "ar": "دليل تعارض القنوات ومستويات توزيع منظم الجهد",
     "pt": "Guia de Conflito de Canais e Níveis de Distribuição de AVR",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Channel Conflict Distribution Tiers Guide. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR渠道冲突分销层级指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Channel Conflict Distribution Tiers Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Cómo ordenar los niveles de distribución y evitar conflictos entre canales de venta de AVR: precios, garantías y soporte del fabricante.",
     "fr": "Comprehensive guide covering AVR Channel Conflict Distribution Tiers Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Channel Conflict Distribution Tiers Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Guia completo de regulação de tensão AVR: redes de 160 a 280 V, precisão de ±2% e normas IEC 60076 e CE. Proteja equipamentos e reduza paradas não planejadas.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR渠道冲突分销层级指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Preguntas frecuentes sobre la gestión de niveles de distribución y la prevención de conflictos de canales en productos AVR.</p><p><strong>¿Qué modelos componen la familia de AVR de YOKE?</strong></p><p>La familia de productos AVR de YOKE incluye las series <strong>SVC-3000VA</strong>, <strong>TND-SVC-3000VA</strong> y <strong>SVC-10KVA</strong>, cada una diseñada para perfiles de carga y escenarios de aplicación distintos.</p><p><strong>¿Qué respaldo ofrece el fabricante a los canales?</strong></p><p>Cada unidad se entrega con certificados de ensayo de tipo, informes de pruebas de rutina y una <strong>garantía internacional de 1 año</strong> sobre piezas y mano de obra, lo que protege la reputación del distribuidor ante el cliente final.</p><p><strong>¿Cómo se amortiza la inversión en un AVR frente a otras opciones?</strong></p><p>Los sistemas AVR de YOKE combinan una eficiencia superior al 95%, una vida útil operativa de 10 a 15 años y un costo total de propiedad entre un <strong>30% y un 50% menor</strong> frente a soluciones UPS equivalentes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل تعارض القنوات ومستويات توزيع منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Reunimos abaixo as perguntas mais frequentes de distribuidores e clientes. Para orientação específica do seu projeto, nossa equipe de engenharia está disponível para consultoria gratuita.</p><h3>Perguntas frequentes</h3><p><strong>Com que intensidade a tensão da rede oscila nesses mercados?</strong></p><p>Em muitos mercados africanos e emergentes a tensão oscila regularmente de 160V a 280V, embora os equipamentos sejam projetados para 220-240V ± 10%. É essa amplitude que motiva o dimensionamento correto do AVR em cada nível de distribuição.</p><p><strong>Qual a precisão e o tempo de resposta dos AVR da YOKE?</strong></p><p>Dependendo do modelo, os sistemas entregam precisão de regulação de ±2% a ±5% e tempos de resposta entre 10ms e 500ms, com eficiência acima de 95% sob carga nominal.</p><p><strong>Com que frequência devo programar a manutenção?</strong></p><p>Com base em mais de 12.000 unidades instaladas em 47 países, o intervalo mediano é de 18 meses; a troca das escovas de carvão (série SVC) costuma ser necessária após 8.000 a 12.000 horas de operação. Em climas tropicais acima de 35°C, prefira inspeções semestrais.</p>",

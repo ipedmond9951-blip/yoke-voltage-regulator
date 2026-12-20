@@ -7,7 +7,7 @@
   "title": {
     "en": "Chinese vs Western AVR Brands: Value Comparison",
     "zh": "中国vs西方AVR品牌：价值比较",
-    "es": "Chinese vs Western Regulador de Voltaje Automático Brands: Value Comparación",
+    "es": "Comparativa de AVR Chinos y Occidentales por Valor",
     "fr": "Chinese vs Western Régulateur de Tension Automatique Brands: Value Comparaison",
     "ar": "العلامات التجارية الصينية مقابل الغربية لمنظم الجهد: مقارنة القيمة",
     "pt": "AVR: Marcas Chinesas versus Ocidentais e Custo-Benefício",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Chinese vs Western AVR Brands: Value Comparison. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖中国vs西方AVR品牌：价值比较的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Chinese vs Western AVR Brands: Value Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Comparativa de valor entre AVR chinos y occidentales: certificaciones IEC 60076, CE y CB, eficiencia, vida útil de 10 a 15 años y soporte.",
     "fr": "Comprehensive guide covering Chinese vs Western AVR Brands: Value Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Chinese vs Western AVR Brands: Value Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comparativo entre marcas chinesas e ocidentais de AVR: precisão de ±2%, normas IEC 60076 e CE, eficiência acima de 95% e menor custo total em redes de 160 a 280 V.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是中国vs西方AVR品牌：价值比较的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Consultas habituales al comparar marcas de AVR según su relación valor-precio.</p><p><strong>¿Qué experiencia de campo respalda a YOKE?</strong></p><p>Los análisis se apoyan en datos de más de <strong>12.000 unidades AVR</strong> implementadas en <strong>47 países</strong> y en más de 15 años de despliegues en campo de su equipo de ingeniería.</p><p><strong>¿Qué certificaciones avalan la calidad del producto?</strong></p><p>Los AVR de YOKE cumplen las principales normativas internacionales, entre ellas <strong>IEC 60076</strong>, <strong>IEEE C57.13</strong>, <strong>CE</strong> y el <strong>CB Scheme</strong>, y cada unidad incluye certificados de ensayo de tipo y una garantía internacional de 1 año.</p><p><strong>¿Cómo se compara el costo total de propiedad frente a un UPS?</strong></p><p>Frente a soluciones UPS equivalentes, los AVR de YOKE ofrecen eficiencia superior al 95%, vida útil de 10 a 15 años y un costo total de propiedad entre un <strong>30% y un 50% menor</strong>.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «العلامات التجارية الصينية مقابل الغربية لمنظم الجهد: مقارنة القيمة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Reunimos as dúvidas mais frequentes de distribuidores e compradores técnicos. Para orientação específica do seu projeto, nossa equipe de engenharia oferece consultoria gratuita.</p><h3>Perguntas frequentes</h3><p><strong>As marcas chinesas entregam a mesma precisão que as ocidentais?</strong></p><p>Os sistemas YOKE AVR oferecem precisão de regulação de ±2% a ±5% e tempo de resposta entre 10ms e 500ms, atendendo às faixas de 140-260V comuns em redes instáveis de 160V a 280V.</p><p><strong>Qual o retorno econômico de optar por um AVR?</strong></p><p>Um único incidente de falha causada por tensão pode custar de 5 a 20 vezes o custo anual da proteção por AVR; em operações industriais, cada hora de parada pode superar US$ 1.000.</p><p><strong>Com que frequência devo programar a manutenção?</strong></p><p>Com base em mais de 12.000 unidades instaladas em 47 países, o intervalo mediano é de 18 meses, e a troca das escovas de carvão (série SVC) costuma ocorrer após 8.000 a 12.000 horas de operação.</p>",
