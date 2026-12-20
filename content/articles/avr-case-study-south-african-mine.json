@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: South African Mining Operation Power Protection",
     "zh": "案例研究：南非矿业运营电力保护",
-    "es": "Case Study: Sudáfrican Minería Operation Power Protección",
+    "es": "Caso de estudio: protección eléctrica en minería sudafricana",
     "fr": "Case Study: South Afriquen Mining Operation Power Protection",
     "ar": "دراسة حالة: حماية الطاقة لعملية تعدين جنوب أفريقية",
     "pt": "Estudo de Caso: South African Mining Operation Power Protection",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: South African Mining Operation Power Protection. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖案例研究：南非矿业运营电力保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: South African Mining Operation Power Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Estudio real de cómo un estabilizador de tensión YOKE protege la operación minera en Sudáfrica: datos de eventos de tensión, ahorros y normas IEC 60076.",
     "fr": "Comprehensive guide covering Case Study: South African Mining Operation Power Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: South African Mining Operation Power Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: South African Mining Operation Power Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：南非矿业运营电力保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas habituales de nuestros clientes. Para orientación específica de cada proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p><strong>¿Cuánto dura normalmente un estabilizador de tensión?</strong></p><p>Con un mantenimiento adecuado, un estabilizador de calidad puede durar entre 5 y 10 años. La vida útil depende de la intensidad de uso, las condiciones ambientales y el patrón de carga. Las unidades que operan en entornos duros con cargas elevadas pueden requerir sustitución a los 5 años.</p><p><strong>¿Se puede usar un estabilizador de tensión junto a un generador?</strong></p><p>Sí, un estabilizador y un generador funcionan bien juntos. Los generadores suelen producir tensión inestable, especialmente durante las transiciones de carga. Un estabilizador instalado aguas abajo del generador garantiza que el equipo reciba energía limpia y estable, independientemente de las variaciones del generador.</p><p><strong>¿Necesito un estabilizador si ya tengo un SAI (UPS)?</strong></p><p>Sí, en la mayoría de los casos. Los sistemas SAI están diseñados principalmente para respaldo con baterías durante cortes de suministro, no para regulación continua de tensión. Muchos SAI simplemente dejan pasar la tensión de entrada con un acondicionamiento mínimo. Un estabilizador situado aguas arriba del SAI reduce el trabajo de sus baterías y prolonga su vida útil.</p><p><strong>¿Cuánto cuesta mantener un estabilizador de tensión?</strong></p><p>El consumo de un estabilizador suele representar entre el 2 % y el 5 % de su capacidad nominal. Para una unidad de 10KVA esto significa 200-500 vatios de autoconsumo continuo, unos 20-50 dólares al mes según la tarifa eléctrica, un coste insignificante frente al valor del equipo protegido.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: حماية الطاقة لعملية تعدين جنوب أفريقية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas às perguntas mais frequentes dos nossos clientes. Para orientação específica de projeto, a nossa equipa de engenharia está disponível para consulta gratuita.</p>\n",
