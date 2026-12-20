@@ -16,36 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-autonomous-vehicles",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-b2b-procurement-trends",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-blockchain-quality-tracking",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-brand-reputation-value",
       "fails": [
         "desc-english-residue",
@@ -30016,8 +29986,23 @@
       "lang": "es",
       "slug": "avr-automatic-vs-manual-regulator",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-autonomous-vehicles",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-b2b-procurement-trends",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-blockchain-quality-tracking",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T04:59:24-08:00",
-  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-auto-shop-guide, avr-automatic-manual-mode, avr-automatic-vs-manual-regulator) - pure-Spanish title (<=58) + desc (137-152 chars) + direct-answer intro lead (full es body already translated, ratio ~1.23) + 4-Q structured FAQ; facts reused verbatim from each article body (220-240V +/-10%, 160-280V, +/-2%~+/-5% acc, 10-500ms, >95%/97% eff, IEC 60076/IEEE C57.13/CE/CB Scheme/RoHS/UL/KC, 18-month median, 8.000-12.000h brushes, +35C semi-annual, 30% capacity headroom, Lagos 160-280V case). All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=11, pending=2788). Committed+pushed 7e5cb6f to main. Deploy intentionally not run (no npm run cf:build / wrangler per task)."
+  "last_run": "2026-12-20T05:29:46-08:00",
+  "lastRunNote": "es: geo-remediated 3 queue-head articles (avr-autonomous-vehicles, avr-b2b-procurement-trends, avr-blockchain-quality-tracking). Replaced mixed-EN titles with pure-Spanish (44-50c, no EN-stop residue) + Spanish descriptions (143-155c, value-prop lead, not the english template) + 4-item structured FAQ (<strong>?...</strong><p>body-only facts</p>). Body already fully translated (ratio 1.284-1.289), intro direct-answer, no CJK. FAQ facts reused verbatim from each article body: 160-280V vs 220-240V +/-10%, +/-2%~+/-5% acc, 10-500ms, IEA 2024 ~23% downtime, IEC 60076/IEEE C57.13/CE/CB Scheme/UL/KC/RoHS, 12,000+ units in 47 countries, 30% capacity headroom, <5 ohm grounding, SVC-50KVA 140-260V, 3-7% energy saving, 1-year intl warranty. All 3 exit 0 via scripts/geo_check.py. Moved 3 pending->done (done=14, pending=2785). Committed 1262d8a. Deploy intentionally not run (no cf:build / wrangler per task)."
 }
