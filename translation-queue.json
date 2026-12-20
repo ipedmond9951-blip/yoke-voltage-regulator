@@ -16,14 +16,6 @@
   "pending": [
     {
       "lang": "pt",
-      "slug": "avr-budget-vs-premium"
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-buying-guide-home-users"
-    },
-    {
-      "lang": "pt",
       "slug": "avr-buying-guide-industrial-buyers"
     },
     {
@@ -11855,10 +11847,20 @@
       "lang": "pt",
       "slug": "avr-budget-guide-affordable-protection",
       "ratio": 1.1188
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-budget-vs-premium",
+      "ratio": 1.113
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-buying-guide-home-users",
+      "ratio": 1.1074
     }
   ],
-  "last_run": "2026-12-19T18:58:04-08:00",
-  "lastRun": "2026-12-19T18:58:04-08:00",
-  "lastRunNote": "pt: translated avr-brand-reputation-value (ratio 1.1233) and avr-budget-guide-affordable-protection (ratio 1.1188) to passing ratio | cf:build ok, deploy blocked on CLOUDFLARE_API_TOKEN (non-interactive)",
-  "lastRunAt": "2026-12-19T18:58:04-08:00"
+  "last_run": "2026-12-19T19:29:35-08:00",
+  "lastRun": "2026-12-19T19:29:35-08:00",
+  "lastRunNote": "pt: translated avr-budget-vs-premium (ratio 1.113) and avr-buying-guide-home-users (ratio 1.1074) to passing ratio | commit 94a6866 pushed to main",
+  "lastRunAt": "2026-12-19T19:29:35-08:00"
 }
