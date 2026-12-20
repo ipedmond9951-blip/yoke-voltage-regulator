@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-case-study-south-african-mine",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-supermarket-chain",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-case-study-tanzanian-telecom",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-case-study-textile-factory",
       "fails": [
         "desc-english-residue",
@@ -29898,8 +29867,45 @@
       "lang": "es",
       "slug": "avr-case-study-rice-mill",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-south-african-mine",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-supermarket-chain",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-case-study-tanzanian-telecom",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "status": "done",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20",
-  "lastRunNote": "es x3 avr-case-study (nigerian-factory/pharmaceutical-lab/rice-mill) pass geo gate, committed 1462ec8 and pushed"
+  "last_run": "2026-12-20T09:56:41",
+  "lastRunNote": "es batch: 3 case-study articles passed geo_check gate (title/desc/faq fixed); committed 96acb27 and pushed."
 }
