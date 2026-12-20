@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Nigerian Factory Reduces Downtime with AVR",
     "zh": "案例研究：尼日利亚工厂通过AVR减少停机",
-    "es": "Case Study: Nigerian Factory Reduces Downtime with Regulador de Voltaje Automático",
+    "es": "Caso de estudio: fábrica nigeriana reduce paradas con AVR",
     "fr": "Case Study: Nigerian Factory Reduces Downtime with Régulateur de Tension Automatique",
     "ar": "دراسة حالة: مصنع نيجيري يقلل وقت التوقف باستخدام منظم الجهد",
     "pt": "Case Study: Nigérian Factory Reduces Downtime with Regulador de Tensão Automático",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Nigerian Factory Reduces Downtime with AVR. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖案例研究：尼日利亚工厂通过AVR减少停机的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Nigerian Factory Reduces Downtime with AVR. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Una fábrica textil de Lagos redujo un 97 % sus incidencias de voltaje al instalar un AVR trifásico YOKE SVC-50KVA y recuperó la inversión en cuatro meses.",
     "fr": "Comprehensive guide covering Case Study: Nigerian Factory Reduces Downtime with AVR. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Nigerian Factory Reduces Downtime with AVR. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Nigerian Factory Reduces Downtime with AVR. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：尼日利亚工厂通过AVR减少停机的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Respuestas basadas en el caso de la fábrica textil de Lagos.</p><strong>¿Qué problema de voltaje enfrentaba la fábrica?</strong><p>La red nominal de 220 V registraba unos 15 eventos de voltaje al día, con caídas hasta 140 V y picos de 280 V, lo que causaba disparos de equipos y pérdidas de producción de unos 8.500 USD al mes.</p><strong>¿Qué solución de YOKE se instaló y qué resultados obtuvo?</strong><p>Se instaló un estabilizador trifásico YOKE SVC-50KVA, con rango de entrada de 140-260 V y precisión de salida de ±2 %. La fábrica logró una reducción del 97 % de los eventos de voltaje y amortizó el sistema en cuatro meses.</p><strong>¿Qué certificaciones respaldan los AVR de YOKE?</strong><p>Los equipos cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y se entregan con certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año sobre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: مصنع نيجيري يقلل وقت التوقف باستخدام منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à un projet, notre bureau d'études est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas às perguntas mais frequentes dos nossos clientes. Para orientação específica de projeto, a nossa equipa de engenharia está disponível para consulta gratuita.</p>\n",

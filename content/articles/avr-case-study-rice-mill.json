@@ -7,7 +7,7 @@
   "title": {
     "en": "Case Study: Rice Mill Achieves Consistent Production Quality",
     "zh": "案例研究：碾米厂实现一致的生产质量",
-    "es": "Caso de Estudio: Molino de Arroz Logra Calidad de Producción Consistente",
+    "es": "Caso de estudio: molino de arroz con producción estable",
     "fr": "Case Study : Rice Mill Achieves Consistent Production Quality",
     "ar": "دراسة حالة: مطحن أرز يحقق جودة إنتاج متسقة",
     "pt": "Estudo de Caso: Moinho de Arroz Alcança Qualidade de Produção Consistente",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Case Study: Rice Mill Achieves Consistent Production Quality. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖案例研究：碾米厂实现一致的生产质量的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Case Study: Rice Mill Achieves Consistent Production Quality. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR de YOKE mantiene un voltaje constante en un molino de arroz y sostiene una calidad de producción uniforme ante una red eléctrica inestable.",
     "fr": "Comprehensive guide covering Case Study: Rice Mill Achieves Consistent Production Quality. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Case Study: Rice Mill Achieves Consistent Production Quality. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Case Study: Rice Mill Achieves Consistent Production Quality. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是案例研究：碾米厂实现一致的生产质量的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas habituales de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Respuestas basadas en el caso documentado por YOKE.</p><strong>¿Cómo afecta un voltaje inestable a un molino de arroz?</strong><p>Las caídas de voltaje obligan a los motores a absorber más corriente y sobrecalentarse, y los picos pueden dañar los equipos. En mercados donde la red oscila entre 160 V y 280 V, esto provoca paradas y defectos que reducen la calidad de producción.</p><strong>¿Qué beneficio aportó el YOKE SVC-50KVA?</strong><p>En la instalación documentada de 220 V nominales, el estabilizador trifásico YOKE SVC-50KVA redujo un 97 % los eventos de voltaje y se amortizó en cuatro meses, frente a pérdidas de unos 8.500 USD mensuales.</p><strong>¿Qué certificaciones tienen estos AVR?</strong><p>Cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y se entregan con certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دراسة حالة: مطحن أرز يحقق جودة إنتاج متسقة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "<p>Abaixo estão as respostas às perguntas mais frequentes dos nossos clientes. Para orientação específica de projeto, a nossa equipa de engenharia está disponível para consulta gratuita.</p>\n",
