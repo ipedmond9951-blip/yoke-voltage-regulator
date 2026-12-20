@@ -7031,19 +7031,6 @@
     },
     {
       "lang": "pt",
-      "slug": "avr-chinese-vs-western-brands",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "pt",
       "slug": "avr-cleaning-maintenance",
       "fails": [
         "body-ratio-low",
@@ -30077,8 +30064,13 @@
       "lang": "pt",
       "slug": "avr-channel-conflict-guide",
       "geo": "pass"
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-chinese-vs-western-brands",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20T03:26:42-08:00",
-  "lastRunNote": "queue rebuilt on GEO/SEO gate: 1 pass / 2798 pending of 2799 combos; backup _bak_queue_pre_geo_20261220032641.json"
+  "last_run": "2026-12-20T03:45:07-08:00",
+  "lastRunNote": "pt: geo-remediated avr-channel-conflict-guide (restored structured FAQ, ratio 0.790) and avr-chinese-vs-western-brands (title/desc/structured-FAQ, ratio 1.170); both PASS scripts/geo_check.py. Moved chinese-vs-western pt pending->done."
 }
