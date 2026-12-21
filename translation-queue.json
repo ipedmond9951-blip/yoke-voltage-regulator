@@ -16,39 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-environmental-sustainability",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-equipment-lifespan",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-export-import-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-extreme-environment",
       "fails": [
         "desc-english-residue",
@@ -29959,8 +29926,47 @@
       ],
       "status": "done",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-environmental-sustainability",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-equipment-lifespan",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-export-import-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-20",
-  "lastRunNote": "es batch: 3 articles passed geo gate (energy-storage-systems, environmental-factors, environmental-rating); committed 7854b03 and pushed."
+  "lastRunNote": "es batch: 3 articles passed geo gate (environmental-sustainability, equipment-lifespan, export-import-guide); committed 3c0d4ce and pushed."
 }
