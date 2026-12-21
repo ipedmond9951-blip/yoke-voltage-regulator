@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Commercial Kitchens: Protecting Kitchen Equipment",
     "zh": "商业厨房稳压器：保护厨房设备",
-    "es": "Regulador de Voltaje Automático for Comercial Kitchens: Protecting Kitchen Equipment",
+    "es": "AVR para Cocinas Comerciales: Protege Equipos de Cocina",
     "fr": "Régulateur de Tension Automatique for Commercial Kitchens: Protecting Kitchen Equipment",
     "ar": "منظم الجهد التلقائي للمطابخ التجارية: حماية معدات المطبخ",
     "pt": "Regulador de Tensão Automático for Comercial Kitchens: Protecting Kitchen Equipment",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Restaurant and hotel kitchens have heavy loads and complex electrical demands. Learn how AVR protects ovens, refrigeration, and smart kitchen appliances.",
     "zh": "餐厅和酒店厨房有重型负载和复杂的电力需求。了解稳压器如何保护烤箱、制冷和智能厨房电器。",
-    "es": "Regulador de Voltaje Automático for Comercial Kitchens: Protecting Kitchen Equipment - Guía completa con análisis experto y orientación práctica",
+    "es": "Hornos, refrigeración y equipos de cocina sufren con redes que oscilan de 160V a 280V. El AVR de precisión ±2% estabiliza el voltaje y reduce fallas.",
     "fr": "Régulateur de Tension Automatique for Commercial Kitchens: Protecting Kitchen Equipment - Guide complet avec analyse experte et conseils pratiques",
     "ar": "منظم الجهد التلقائي for تجاري Kitchens: Protecting Kitchen Equipment - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Regulador de Tensão Automático for Comercial Kitchens: Protecting Kitchen Equipment - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是商业厨房稳压器：保护厨房设备的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se presentan respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultoría gratuita.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes de propietarios de cocinas comerciales, restaurantes y hoteles sobre la protección de sus equipos con reguladores automáticos de voltaje. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de fluctuación de voltaje debe cubrir un AVR en una cocina comercial?</strong></p><p>En mercados africanos y economías emergentes la red puede oscilar de 160V a 280V sobre una tensión nominal de 220-240V, mientras que los equipos están diseñados para ±10%. Los AVR de YOKE mantienen la salida dentro de una precisión de ±2% a ±5% según el modelo, con tiempos de respuesta entre 10 ms y 500 ms.</p><p><strong>¿Qué modelos de YOKE cubren hornos, refrigeración y equipos inteligentes de cocina?</strong></p><p>La familia AVR de YOKE incluye el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA, cada uno diseñado para perfiles de carga y condiciones ambientales específicos. Las especificaciones clave son rango de entrada 140-260V o 150-250V monofásico, precisión de salida ±2% a ±3% según la serie, tiempo de respuesta &lt;1 s en SVC y &lt;0,5 s en TND, con eficiencia superior al 95% bajo carga nominal.</p><p><strong>¿Cuánto cuesta una parada no planificada por fallas de voltaje?</strong></p><p>Según el Informe de Electricidad 2024 de la IEA, las fallas relacionadas con el voltaje representan cerca del 23% de todo el tiempo de inactividad no planificado en plantas de manufactura. El costo por hora va desde 10.000 USD en entornos comerciales ligeros hasta más de 250.000 USD en plantas de semiconductores, y un solo incidente por voltaje puede costar entre 5 y 20 veces el costo anual de la protección AVR.</p><p><strong>¿Cómo debe instalarse un AVR en una cocina comercial?</strong></p><p>Monte el AVR en una zona bien ventilada con un espacio libre mínimo de 30 cm en todos los lados, sobre un circuito dedicado no compartido con equipos de alta carga como aires acondicionados, con puesta a tierra según los códigos eléctricos locales y resistencia inferior a 5 ohmios. En instalaciones trifásicas, verifique que las tres fases estén equilibradas antes de conectar la unidad y seleccione una capacidad al menos un 30% por encima de la carga máxima calculada.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي للمطابخ التجارية: حماية معدات المطبخ». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Comercial Kitchens: Protecting Kitchen Equipment». Consulte a versão em inglês para os detalhes técnicos completos.",

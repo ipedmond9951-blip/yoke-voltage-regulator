@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Data Centers and IT Equipment: Enterprise...",
     "zh": "数据中心和IT设备稳压器：企业保护指南",
-    "es": "AVR for Data Centers and IT Equipment: Enterprise Protection Guide",
+    "es": "AVR para Centros de Datos y Equipos de TI: Guía Empresarial",
     "fr": "AVR for Data Centers and IT Equipment: Enterprise Protection Guide",
     "ar": "منظم الجهد التلقائي لمراكز البيانات ومعدات تكنولوجيا المعلومات: حلول المؤسسات...",
     "pt": "AVR for Data Centers and IT Equipment: Enterprise Protection Guide",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Data centers cannot afford downtime. Learn why AVR is a critical first line of defense for servers, network equipment, and mission-critical IT infrastructure.",
     "zh": "数据中心不能停机。了解为什么稳压器是服务器、网络设备和关键IT基础设施的重要防线。",
-    "es": "AVR for Data Centers and IT Equipment: Enterprise Protection Guide - Guía completa con análisis experto y orientación práctica",
+    "es": "Los centros de datos no pueden permitirse caídas. El AVR estabiliza el voltaje de servidores, switches y almacenamiento 24/7 frente a sags y picos.",
     "fr": "AVR for Data Centers and IT Equipment: Enterprise Protection Guide - Guide complet avec analyse experte et conseils pratiques",
     "ar": "AVR for Data Centers and IT Equipment: Enterprise Protection Guide - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "AVR for Data Centers and IT Equipment: Enterprise Protection Guide - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是数据中心和IT设备稳压器：企业保护指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se presentan respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultoría gratuita.</p>",
+        "es": "<p>Recopilamos las consultas más habituales de operadores de centros de datos y responsables de infraestructura de TI sobre cómo el AVR protege servidores, switches y matrices de almacenamiento. Nuestro equipo de ingeniería está disponible para una consultoría gratuita sobre su caso concreto.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué un centro de datos necesita un AVR como primera capa de defensa?</strong></p><p>Los equipos de servidores, los switches de red y las matrices de almacenamiento son extremadamente sensibles a las irregularidades de voltaje y, a diferencia de las computadoras de escritorio, operan 24/7 expuestos de forma continua a la calidad de energía de la red. Cualquier perturbación puede afectar una infraestructura que representa miles de millones de dólares en inversión de capital, por lo que el AVR es la base de cualquier estrategia integral de protección eléctrica en entornos de TI.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrece un AVR para cargas críticas?</strong></p><p>Los sistemas AVR de YOKE trabajan con precisión de regulación de ±2% a ±5% según el modelo, tiempos de respuesta entre 10 ms y 500 ms y eficiencias superiores al 95% bajo carga nominal. Las familias disponibles son SVC-3000VA, TND-SVC-3000VA y SVC-10KVA, con rangos de entrada típicos de 140-260V o 150-250V monofásico.</p><p><strong>¿Qué ocurre durante un sag o un surge en un rack de servidores?</strong></p><p>Un sag obliga a los equipos a absorber una corriente más alta, lo que provoca sobrecalentamiento y fallas prematuras. Un surge puede destruir de inmediato componentes sensibles. Los AVR de YOKE corrigen ambas situaciones manteniendo el voltaje de salida dentro de la precisión indicada; los costos de tiempo de inactividad por hora pueden superar fácilmente los 1.000 USD en operaciones industriales.</p><p><strong>¿Cómo se dimensiona un AVR para una sala de servidores?</strong></p><p>Los ingenieros evalúan el rango de voltaje de entrada (típicamente 140-260V o 150-250V monofásico), la precisión del voltaje de salida (±2% a ±3% según la serie), el tiempo de respuesta (&lt;1 segundo para la serie SVC, &lt;0,5 segundos para la serie TND) y la eficiencia, superior al 95% en carga nominal. YOKE recomienda seleccionar una unidad con al menos un 30% de capacidad adicional por encima de la carga máxima calculada, para absorber corrientes de arranque de fuentes y ventiladores y permitir ampliaciones futuras.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لمراكز البيانات ومعدات تكنولوجيا المعلومات: حلول المؤسسات...». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre bureau d'études est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «AVR for Data Centers and IT Equipment: Enterprise Protection Guide». Consulte a versão em inglês para os detalhes técnicos completos.",

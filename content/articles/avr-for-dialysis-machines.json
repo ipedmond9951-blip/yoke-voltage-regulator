@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Dialysis Machines: Life-Saving Equipment Protection",
     "zh": "透析机AVR：救命设备保护",
-    "es": "Regulador de Voltaje Automático for Dialysis Machines: Life-Saving Equipment Protección",
+    "es": "AVR para Máquinas de Diálisis: Equipos que Salvan Vidas",
     "fr": "Régulateur de Tension Automatique for Dialysis Machines: Life-Saving Equipment Protection",
     "ar": "منظم الجهد التلقائي لأجهزة غسيل الكلى: حماية المعدات المنقذة للحياة",
     "pt": "Regulador de Tensão Automático for Dialysis Machines: Life-Saving Equipment Proteção",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Dialysis Machines: Life-Saving Equipment Protection. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖透析机AVR：救命设备保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Dialysis Machines: Life-Saving Equipment Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Las máquinas de diálisis requieren una red estable. El AVR de YOKE entrega voltaje con precisión ±2% a ±5% y respuesta de 10-500 ms frente a fluctuaciones.",
     "fr": "Comprehensive guide covering AVR for Dialysis Machines: Life-Saving Equipment Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Dialysis Machines: Life-Saving Equipment Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Dialysis Machines: Life-Saving Equipment Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是透析机AVR：救命设备保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Recopilamos las preguntas más frecuentes de clínicas y centros de tratamiento renal sobre cómo el AVR protege equipos médicos críticos como las máquinas de diálisis. Nuestro equipo de ingeniería puede orientar su proyecto sin costo.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué protege un AVR cuando se alimenta a una máquina de diálisis?</strong></p><p>El AVR mantiene un voltaje de salida estable frente a las variaciones de la red. En muchos mercados africanos y economías emergentes el voltaje de entrada oscila entre 160V y 280V sobre una nominal de 220-240V, mientras que los equipos están diseñados para ±10% de tolerancia, rango que el AVR corrige de forma continua.</p><p><strong>¿Qué precisión de regulación ofrece YOKE para equipos críticos?</strong></p><p>Los sistemas AVR de YOKE entregan una precisión de regulación de ±2% a ±5% según el modelo, tiempos de respuesta entre 10 ms y 500 ms y una eficiencia superior al 95% bajo carga nominal, valores que permiten mantener la operación de equipos médicos sensibles durante fluctuaciones prolongadas de la red.</p><p><strong>¿Qué modelos de YOKE se consideran en este tipo de aplicación?</strong></p><p>La familia incluye SVC-3000VA, TND-SVC-3000VA y SVC-10KVA. Las especificaciones de referencia son rango de entrada típico 140-260V o 150-250V monofásico, precisión de salida ±2% a ±3% según la serie, y tiempo de respuesta &lt;1 s en SVC o &lt;0,5 s en TND, elegidas por los ingenieros en función del perfil de carga y las condiciones ambientales.</p><p><strong>¿Cómo debe instalarse un AVR para un entorno clínico?</strong></p><p>El AVR debe montarse en una zona bien ventilada, con al menos 30 cm de separación libre por lado, nunca bajo luz solar directa, conectado a un circuito dedicado no compartido con equipos de alta carga como aires acondicionados, con puesta a tierra según los códigos eléctricos locales (resistencia inferior a 5 ohmios) y, en instalaciones trifásicas, verificando que las tres fases estén equilibradas antes de conectar. Se recomienda una capacidad al menos un 30% superior a la carga máxima calculada.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لأجهزة غسيل الكلى: حماية المعدات المنقذة للحياة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre bureau d'études est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Dialysis Machines: Life-Saving Equipment Proteção». Consulte a versão em inglês para os detalhes técnicos completos.",
