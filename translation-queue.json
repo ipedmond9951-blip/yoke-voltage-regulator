@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-extreme-environment",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-fan-replacement",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-applications",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-faq-beginners",
       "fails": [
         "desc-english-residue",
@@ -29965,8 +29934,26 @@
       ],
       "status": "done",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-extreme-environment",
+      "geo": "pass",
+      "completed": "2026-12-20"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-fan-replacement",
+      "geo": "pass",
+      "completed": "2026-12-20"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-applications",
+      "geo": "pass",
+      "completed": "2026-12-20"
     }
   ],
   "last_run": "2026-12-20",
-  "lastRunNote": "es batch: 3 articles passed geo gate (environmental-sustainability, equipment-lifespan, export-import-guide); committed 3c0d4ce and pushed."
+  "lastRunNote": "es batch: 3 articles passed geo gate (avr-extreme-environment, avr-fan-replacement, avr-faq-applications); title/desc/faq/intro remediated."
 }
