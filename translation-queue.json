@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-faq-vs-stabilizer",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-vs-surge-protector",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-warranty-support",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-fixed-vs-adjustable-output",
       "fails": [
         "desc-english-residue",
@@ -29871,8 +29839,23 @@
       "lang": "es",
       "slug": "avr-faq-ups-combo",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-vs-stabilizer",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-vs-surge-protector",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-warranty-support",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20 es: remediated avr-faq-technical-specs, avr-faq-troubleshooting, avr-faq-ups-combo (title/desc/faq pass geo_check gate)",
-  "lastRunNote": "2026-12-20 es: remediated avr-faq-technical-specs, avr-faq-troubleshooting, avr-faq-ups-combo (title/desc/faq pass geo_check gate)"
+  "last_run": "2026-12-20 es: remediated avr-faq-vs-stabilizer, avr-faq-vs-surge-protector, avr-faq-warranty-support (title/desc/faq+intro pass geo_check); pushed 60e4f22",
+  "lastRunNote": "2026-12-20 es: remediated avr-faq-vs-stabilizer, avr-faq-vs-surge-protector, avr-faq-warranty-support (title/desc/faq+intro pass geo_check); pushed 60e4f22"
 }
