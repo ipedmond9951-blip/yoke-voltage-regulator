@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Electronic Circuit Analysis: How Regulation Circuits...",
     "zh": "AVR电子电路分析：调节电路如何工作",
-    "es": "AVR Electronic Circuit Analysis: How Regulation Circuits Work",
+    "es": "Circuitos Electrónicos del AVR: Cómo Funciona la Regulación",
     "fr": "AVR Electronic Circuit Analysis: How Regulation Circuits Work",
     "ar": "تحليل الدوائر الإلكترونية لمنظم الجهد: دوائر التنظيم...",
     "pt": "AVR Electronic Circuit Analysis: How Regulation Circuits Work",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Electronic Circuit Analysis: How Regulation Circuits Work. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖AVR电子电路分析：调节电路如何工作的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Electronic Circuit Analysis: How Regulation Circuits Work. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Cómo regulan los circuitos electrónicos del AVR: precisión de ±2% a ±5%, respuesta de 10 ms a 500 ms y eficiencia superior al 95% en las series SVC y TND.",
     "fr": "Comprehensive guide covering AVR Electronic Circuit Analysis: How Regulation Circuits Work. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Electronic Circuit Analysis: How Regulation Circuits Work. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Electronic Circuit Analysis: How Regulation Circuits Work. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR电子电路分析：调节电路如何工作的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más habituales de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer una consulta gratuita.</p>",
+        "es": "<p>Estas son las consultas técnicas más habituales sobre el análisis de los circuitos electrónicos de regulación. Nuestro equipo de ingeniería puede ampliar cualquier detalle bajo consulta gratuita.</p><p><strong>¿Qué precisión y tiempo de respuesta entrega el circuito de regulación del AVR?</strong></p><p>Según el modelo, los sistemas YOKE ofrecen una precisión de regulación de ±2 % a ±5 % y tiempos de respuesta de 10 ms a 500 ms, con menos de 1 segundo en la serie SVC y menos de 0,5 segundos en la serie TND.</p><p><strong>¿Cómo influye el circuito de control en el consumo del equipo?</strong></p><p>Los circuitos de control inteligentes reducen el consumo en reposo a menos de 5 W. La serie SVC alcanza una eficiencia superior al 95 % y la serie TND llega al 97 %.</p><p><strong>¿Qué normas y componentes sustentan el diseño electrónico?</strong></p><p>El diseño cumple IEC 60076, IEEE C57.13, CE y el Esquema CB, y emplea soldadura sin plomo y componentes conformes con RoHS en carcasas de acero reciclable.</p><p><strong>¿Cuándo conviene combinar el AVR con un sistema UPS?</strong></p><p>Para cargas críticas se recomienda un enfoque por capas: un YOKE SVC-3000VA realiza el acondicionamiento principal del voltaje y un UPS más pequeño aporta respaldo instantáneo, cuya autonomía habitual es de 5 a 30 minutos.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تحليل الدوائر الإلكترونية لمنظم الجهد: دوائر التنظيم...». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «AVR Electronic Circuit Analysis: How Regulation Circuits Work». Consulte a versão em inglês para os detalhes técnicos completos.",

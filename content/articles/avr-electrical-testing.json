@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Electrical Testing: Measurement Procedures",
     "zh": "AVR电气测试：测量程序",
-    "es": "Regulador de Voltaje Automático Electrical Pruebas: Measurement Procedures",
+    "es": "Pruebas Eléctricas de AVR y Procedimientos de Medición",
     "fr": "Régulateur de Tension Automatique Electrical Testing: Measurement Procedures",
     "ar": "الاختبار الكهربائي لمنظم الجهد: إجراءات القياس",
     "pt": "Regulador de Tensão Automático Electrical Testing: Measurement Procedures",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Electrical Testing: Measurement Procedures. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR电气测试：测量程序的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Electrical Testing: Measurement Procedures. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Procedimientos de medición y pruebas de reguladores AVR: verifique rango 140-260V, precisión ±2% y normas IEC 60076, IEEE C57.13 y CE en cada unidad YOKE.",
     "fr": "Comprehensive guide covering AVR Electrical Testing: Measurement Procedures. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Electrical Testing: Measurement Procedures. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Electrical Testing: Measurement Procedures. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR电气测试：测量程序的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más habituales de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer una consulta gratuita.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes sobre pruebas eléctricas y medición de reguladores de voltaje. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><p><strong>¿Qué rango de voltaje de entrada deben confirmar las pruebas de un AVR?</strong></p><p>En muchos mercados el voltaje de entrada oscila entre 160 V y 280 V mientras los equipos están diseñados para 220-240 V ± 10 %. Las unidades YOKE cubren un rango de entrada de 140-260 V o 150-250 V monofásico, con precisión de salida de ±2 % a ±3 %.</p><p><strong>¿Con qué norma debe ejecutarse una auditoría de calidad de la energía?</strong></p><p>La auditoría debe realizarse con equipos de medición conformes con IEC 61000-4-30 y registrar todos los eventos de voltaje durante un mínimo de 7 días para captar los ciclos operativos semanales.</p><p><strong>¿Qué certificaciones acompañan a cada unidad AVR de YOKE?</strong></p><p>Cada unidad se entrega con certificados completos de ensayos de tipo e informes de ensayos de rutina, cumple IEC 60076, IEEE C57.13, CE y el Esquema CB, e incluye garantía internacional de 1 año. Las certificaciones UL y KC pueden coordinarse bajo demanda.</p><p><strong>¿Qué margen de capacidad y puesta a tierra exigen las pruebas de instalación?</strong></p><p>Seleccione una unidad con al menos un 30 % de capacidad adicional por encima de la carga máxima y emplee electrodos de puesta a tierra dedicados con una resistencia inferior a 5 ohmios para evitar inestabilidad en el voltaje de salida.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الاختبار الكهربائي لمنظم الجهد: إجراءات القياس». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Electrical Testing: Measurement Procedures». Consulte a versão em inglês para os detalhes técnicos completos.",
