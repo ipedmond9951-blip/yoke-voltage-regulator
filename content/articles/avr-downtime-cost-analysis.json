@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR and Downtime Cost Analysis",
     "zh": "AVR和停机成本分析",
-    "es": "Regulador de Voltaje Automático and Downtime Cost Análisis",
+    "es": "Coste del Tiempo de Inactividad por AVR",
     "fr": "Régulateur de Tension Automatique and Downtime Cost Analyse",
     "ar": "تحليل تكلفة وقت التوقف ومنظم الجهد",
     "pt": "Regulador de Tensão Automático and Downtime Cost Análise",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR and Downtime Cost Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR和停机成本分析的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático and Downtime Cost Análisis. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Analizamos el coste de la inactividad por voltaje inestable y cómo un AVR reduce paradas, pérdidas de producción y reparaciones en plantas y negocios.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique and Downtime Cost Analyse. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي and Downtime Cost تحليل. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático and Downtime Cost Análise. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR和停机成本分析的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Respondemos las dudas más habituales sobre el coste del tiempo de inactividad y el retorno de un AVR.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué peso tienen los fallos de voltaje en el tiempo de inactividad?</strong></p><p>Las fallas relacionadas con el voltaje causan cerca del 23% de todo el tiempo de inactividad no planificado, y las caídas, picos y variaciones de frecuencia afectan a alrededor del 68% de los clientes industriales en mercados emergentes.</p><p><strong>¿Compensa económicamente instalar un AVR?</strong></p><p>Sí: un solo incidente de fallo provocado por el voltaje puede costar de 5 a 20 veces el coste anual de la protección con AVR, y en operaciones industriales el coste por hora de parada supera fácilmente los 1.000 USD.</p><p><strong>¿Qué nivel de protección ofrecen los AVR de YOKE?</strong></p><p>Corrigen oscilaciones de 160 V a 280 V con precisión de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms, protegiendo los equipos frente a sobrecalentamiento y daño por picos.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تحليل تكلفة وقت التوقف ومنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático and Downtime Cost Análise». Consulte a versão em inglês para os detalhes técnicos completos.",

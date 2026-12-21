@@ -7,7 +7,7 @@
   "title": {
     "en": "Domestic vs Industrial AVR: Choosing the Right Class",
     "zh": "家用vs工业AVR：选择正确的等级",
-    "es": "Domestic vs Industrial Regulador de Voltaje Automático: Choosing the Right Class",
+    "es": "AVR Doméstico o Industrial: Cómo Elegir la Clase",
     "fr": "Domestic vs Industriel Régulateur de Tension Automatique: Choosing the Right Class",
     "ar": "Domestic مقابل Industrial AVR: Choosing the Right Class",
     "pt": "Domestic vs Industrial Regulador de Tensão Automático: Choosing the Right Class",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Domestic vs Industrial AVR: Choosing the Right Class. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖家用vs工业AVR：选择正确的等级的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Domestic vs Industrial AVR: Choosing the Right Class. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Comparamos AVR doméstico e industrial: rango de entrada, precisión, capacidad y uso en redes inestables. Elige la clase correcta para proteger tus equipos.",
     "fr": "Comprehensive guide covering Domestic vs Industrial AVR: Choosing the Right Class. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Domestic vs Industrial AVR: Choosing the Right Class. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Domestic vs Industrial AVR: Choosing the Right Class. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是家用vs工业AVR：选择正确的等级的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de proyectos, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes sobre la elección de clase de AVR. Para orientación de tu proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué hace exactamente un AVR cuando la red es inestable?</strong></p><p>Un regulador automático de voltaje mantiene un voltaje de salida estable aunque la entrada oscile de 160 V a 280 V en redes cuyo nominal es de 220-240 V, evitando sobrecalentamiento y fallos prematuros.</p><p><strong>¿Con qué precisión y rapidez responden los AVR de YOKE?</strong></p><p>Según el modelo, ofrecen una precisión de regulación de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms, con una eficiencia superior al 95%.</p><p><strong>¿Cuánta capacidad adicional conviene dejar en el AVR?</strong></p><p>Recomendamos seleccionar una unidad con al menos un 30% de capacidad extra sobre la carga máxima calculada, para cubrir corrientes de arranque y ampliaciones futuras.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «Domestic مقابل Industrial AVR: Choosing the Right Class». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un conseil adapté à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Domestic vs Industrial Regulador de Tensão Automático: Choosing the Right Class». Consulte a versão em inglês para os detalhes técnicos completos.",

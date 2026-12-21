@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Dropshipping Remote Sales Guide",
     "zh": "AVR代发货远程销售指南",
-    "es": "Regulador de Voltaje Automático Dropshipping Remote Sales Guía",
+    "es": "Manual de Dropshipping de AVR para Venta Remota",
     "fr": "Régulateur de Tension Automatique Dropshipping Remote Sales Guide",
     "ar": "دليل الدروبشيبينغ والمبيعات عن بعد لمنظم الجهد",
     "pt": "Regulador de Tensão Automático Dropshipping Remote Sales Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Dropshipping Remote Sales Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR代发货远程销售指南的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Dropshipping Remote Sales Guía. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Manual práctico de dropshipping de AVR: cómo vender reguladores de voltaje sin stock, gestionar envíos internacionales, márgenes y proveedores confiables.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique Dropshipping Remote Sales Guide. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي Dropshipping Remote Sales دليل. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Dropshipping Remote Sales Guia. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR代发货远程销售指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Resolvemos las preguntas más comunes de distribuidores que venden AVR a distancia.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de voltaje de entrada cubren los AVR que se pueden vender?</strong></p><p>Corrigen redes que oscilan de 160 V a 280 V, con series cuyo rango de entrada es de 140-260 V o 150-250 V monofásico, pensadas para mercados con red inestable.</p><p><strong>¿Por qué hay demanda de AVR en mercados emergentes?</strong></p><p>La inestabilidad de la red afecta a cerca del 68% de los clientes industriales, y los fallos de voltaje causan alrededor del 23% del tiempo de inactividad no planificado, lo que convierte al AVR en infraestructura esencial.</p><p><strong>¿Qué precisión y modelos puedo ofrecer?</strong></p><p>Los AVR de YOKE entregan una precisión de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms; la familia incluye el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل الدروبشيبينغ والمبيعات عن بعد لمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Dropshipping Remote Sales Guia». Consulte a versão em inglês para os detalhes técnicos completos.",
