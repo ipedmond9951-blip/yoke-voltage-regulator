@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-domestic-vs-industrial",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-downtime-cost-analysis",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-dropshipping-guide",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-durban-harbor-logistics",
       "fails": [
         "desc-length-out-of-band",
@@ -29952,8 +29921,42 @@
         "title-too-long"
       ],
       "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-domestic-vs-industrial",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-downtime-cost-analysis",
+      "fails": [
+        "desc-english-residue",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-dropshipping-guide",
+      "fails": [
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
     }
   ],
-  "last_run": "2026-12-20T15:59:29",
-  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-display-error-codes, avr-distributor-margin-guide, avr-diy-maintenance-guide) - title<=60 pure-ES, desc 135-155 pure-ES non-template, faq >=3 structured <strong>?/p grounded in body; geo_check exit 0; pushed 095a1e8"
+  "last_run": "2026-12-20T16:28:59",
+  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-domestic-vs-industrial, avr-downtime-cost-analysis, avr-dropshipping-guide) - title<=60 pure-ES, desc 135-155 pure-ES non-template, faq >=3 structured <strong>?/p grounded in body; geo_check exit 0; pushed 4ed3bca"
 }
