@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Purchasing FAQ: Buyers Questions Answered",
     "zh": "AVR购买常见问题：买家问题解答",
-    "es": "Regulador de Voltaje Automático Purchasing FAQ: Buyers Questions Answered",
+    "es": "FAQ de Compra de AVR: Preguntas Clave del Comprador",
     "fr": "Régulateur de Tension Automatique Purchasing FAQ: Buyers Questions Answered",
     "ar": "الأسئلة الشائعة عن شراء منظم الجهد: إجابات للمشترين",
     "pt": "Regulador de Tensão Automático Purchasing FAQ: Buyers Questions Answered",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Purchasing FAQ: Buyers Questions Answered. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR购买常见问题：买家问题解答的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Purchasing FAQ: Buyers Questions Answered. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Respuestas para comprar un AVR: entrada de 160-280 V, precisión de ±2% y normas IEC 60076, CE y CB. Elija la capacidad correcta y evite paradas no planificadas.",
     "fr": "Comprehensive guide covering AVR Purchasing FAQ: Buyers Questions Answered. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Purchasing FAQ: Buyers Questions Answered. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Purchasing FAQ: Buyers Questions Answered. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR购买常见问题：买家问题解答的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará las respuestas a las preguntas más habituales de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes de compradores y distribuidores. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué capacidad de AVR debo comprar?</strong></p><p>Seleccione una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada. El error más común es dimensionar justo al pico medido, sin margen para crecimiento futuro ni corrientes de arranque.</p><p><strong>¿Qué normas cumplen los AVR de YOKE?</strong></p><p>Los productos cumplen IEC 60076, IEEE C57.13, CE y el CB Scheme. Cada unidad se envía con certificados de ensayo de tipo, informes de ensayo de rutina y una garantía internacional de 1 año sobre piezas y mano de obra.</p><p><strong>¿Cuánto se ahorra frente a una parada?</strong></p><p>Un solo incidente de falla causada por el voltaje puede costar de 5 a 20 veces el costo anual de la protección con AVR. En operaciones industriales, el costo por hora de inactividad supera fácilmente los US$ 1.000.</p><p><strong>¿Cada cuánto requiere mantenimiento?</strong></p><p>Con base en más de 12.000 unidades instaladas en 47 países, el intervalo mediano es de 18 meses y la mayoría del mantenimiento preventivo toma menos de 90 minutos. El cambio de escobillas de carbón (serie SVC) suele requerirse tras 8.000 a 12.000 horas de operación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن شراء منظم الجهد: إجابات للمشترين». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquemment posées par nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Purchasing FAQ: Buyers Questions Answered». Consulte a versão em inglês para os detalhes técnicos completos.",

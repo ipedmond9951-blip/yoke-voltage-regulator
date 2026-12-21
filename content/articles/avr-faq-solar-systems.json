@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Solar Systems FAQ",
     "zh": "AVR太阳能系统常见问题",
-    "es": "Regulador de Voltaje Automático for Solar Systems FAQ",
+    "es": "FAQ del AVR para Sistemas Solares",
     "fr": "Régulateur de Tension Automatique for Solar Systems FAQ",
     "ar": "الأسئلة الشائعة عن منظم الجهد للأنظمة الشمسية",
     "pt": "Regulador de Tensão Automático for Solar Systems FAQ",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Solar Systems FAQ. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR太阳能系统常见问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático for Solar Systems FAQ. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Estabilice la tensión con un AVR: entrada de 160-280 V, precisión de ±2% a ±3%, eficiencia superior al 95% y normas IEC 60076 y CE. Cuide equipos críticos de caídas y picos.",
     "fr": "Guide complet consacré à la FAQ sur les AVR pour systèmes solaires : analyses d'experts et conseils pratiques pour prendre des décisions éclairées en matière de régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي for Solar Systems FAQ. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático for Solar Systems FAQ. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -256,7 +256,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR太阳能系统常见问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Recopilamos las preguntas más comunes sobre el uso de AVR en sistemas con energía solar. Para su configuración concreta, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Un AVR protege los equipos sensibles del sistema?</strong></p><p>Sí. Los picos de tensión pueden destruir componentes sensibles y las caídas hacen que el equipo absorba más corriente y se sobrecaliente. El AVR corrige ambas situaciones con una precisión de regulación de ±2% a ±3% según la serie.</p><p><strong>¿Qué eficiencia ofrecen los AVR de YOKE?</strong></p><p>La serie SVC alcanza una eficiencia superior al 95% a carga nominal y la serie TND llega al 97%. Las pérdidas en reposo se minimizan mediante circuitos de control inteligente que reducen el consumo en espera a menos de 5 W.</p><p><strong>¿Qué tiempo de respuesta tiene?</strong></p><p>Los sistemas responden en un rango de 10 ms a 500 ms según el modelo: la serie SVC corrige en menos de 1 segundo y la serie TND en menos de 0,5 segundo.</p><p><strong>¿Con qué normativa cumple el equipo?</strong></p><p>Los AVR cumplen IEC 60076, IEEE C57.13, CE y el CB Scheme, y se entregan con certificados de ensayo de tipo, informes de ensayo de rutina y una garantía internacional de 1 año sobre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن منظم الجهد للأنظمة الشمسية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénieurs propose une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Solar Systems FAQ». Consulte a versão em inglês para os detalhes técnicos completos.",
