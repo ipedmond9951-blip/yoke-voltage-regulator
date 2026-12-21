@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-commercial-kitchens",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-data-centers-it-equipment",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-dialysis-machines",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-elevator-escalator",
       "fails": [
         "desc-english-residue",
@@ -29890,8 +29859,42 @@
         "title-too-long"
       ],
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-commercial-kitchens",
+      "fails": [
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-data-centers-it-equipment",
+      "fails": [
+        "desc-english-residue",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-dialysis-machines",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-21 es: remediated avr-for-broadcasting-stations, avr-for-cnc-machines, avr-for-cold-storage-refrigeration (title/desc/faq pass geo_check); pushed 6e43950",
-  "lastRunNote": "2026-12-21 es: remediated avr-for-broadcasting-stations, avr-for-cnc-machines, avr-for-cold-storage-refrigeration (title/desc/faq pass geo_check); pushed 6e43950"
+  "last_run": "2026-12-21 es: remediated avr-for-commercial-kitchens, avr-for-data-centers-it-equipment, avr-for-dialysis-machines (title/desc/body/faq pass geo_check); pushed 6a66843",
+  "lastRunNote": "2026-12-21 es: remediated avr-for-commercial-kitchens, avr-for-data-centers-it-equipment, avr-for-dialysis-machines (title/desc/body/faq pass geo_check); pushed 6a66843"
 }
