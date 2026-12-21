@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Banking and ATM Networks",
     "zh": "银行和ATM网络AVR",
-    "es": "Regulador de Voltaje Automático for Banking and ATM Networks",
+    "es": "AVR para Bancos y Redes de Cajeros Automáticos",
     "fr": "Régulateur de Tension Automatique for Banking and ATM Networks",
     "ar": "منظم الجهد التلقائي للبنوك وشبكات الصراف الآلي",
     "pt": "Regulador de Tensão Automático for Banking and ATM Networks",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Banking and ATM Networks. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖银行和ATM网络AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático for Banking and ATM Networks. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Los AVR de YOKE estabilizan la energía de cajeros y sistemas bancarios frente a redes de 160–280 V, con precisión de ±2% y cumplimiento de IEC 60076 y CE.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique for Banking and ATM Networks. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي for Banking and ATM Networks. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático for Banking and ATM Networks. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是银行和ATM网络AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos las consultas más habituales sobre protección de voltaje en entornos bancarios. Para su instalación concreta, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué un banco o una red de cajeros necesita un AVR?</strong></p><p>Porque la red puede oscilar entre 160 V y 280 V sobre un nominal de 220-240 V. Las caídas hacen que los equipos absorban más corriente y se sobrecalienten, y los picos pueden dañar componentes sensibles, provocando tiempos de inactividad muy costosos.</p><p><strong>¿Qué modelo YOKE conviene para esta aplicación?</strong></p><p>La familia incluye el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA, con rangos de entrada típicos de 140-260 V o 150-250 V monofásico, precisión de salida de ±2% a ±3% y tiempo de respuesta menor a un segundo en la serie SVC.</p><p><strong>¿Qué normas cumplen estos reguladores?</strong></p><p>Los productos YOKE cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y se entregan con certificados de ensayo de tipo, informes de ensayos de rutina y garantía internacional de 1 año; UL y KC pueden gestionarse según el país.</p><p><strong>¿Es mejor un AVR o un UPS para un cajero?</strong></p><p>El UPS da respaldo con batería pero autonomía limitada de 5 a 30 minutos y mayor coste. Para regular de forma continua, el AVR ofrece un costo total entre un 30% y un 50% menor; en cargas críticas se recomienda combinar ambos por capas.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي للبنوك وشبكات الصراف الآلي». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes posées par nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Banking and ATM Networks». Consulte a versão em inglês para os detalhes técnicos completos.",

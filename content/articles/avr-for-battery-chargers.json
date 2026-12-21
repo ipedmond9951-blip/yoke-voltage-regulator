@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Battery Charging Systems",
     "zh": "电池充电系统AVR",
-    "es": "Regulador de Voltaje Automático for Battery Charging Systems",
+    "es": "AVR para Sistemas de Carga de Baterías",
     "fr": "Régulateur de Tension Automatique for Battery Charging Systems",
     "ar": "منظم الجهد التلقائي لأنظمة شحن البطاريات",
     "pt": "Regulador de Tensão Automático for Battery Charging Systems",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Battery Charging Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖电池充电系统AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático for Battery Charging Systems. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Los AVR de YOKE protegen cargadores de baterías en redes de 160–280 V, con precisión de ±2%, respuesta inmediata y cumplimiento de IEC 60076 y CE.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique for Battery Charging Systems. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي for Battery Charging Systems. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático for Battery Charging Systems. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是电池充电系统AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Recopilamos las dudas más frecuentes sobre la protección de sistemas de carga de baterías. Para su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué riesgo corre un cargador de baterías sin AVR?</strong></p><p>En muchas redes el voltaje oscila entre 160 V y 280 V sobre un nominal de 220-240 V. Las caídas provocan sobrecalentamiento y fallas prematuras, y los picos pueden destruir instantáneamente componentes sensibles del cargador.</p><p><strong>¿Cuánta precisión y rapidez ofrece un AVR de YOKE?</strong></p><p>Según el modelo, los sistemas AVR entregan una precisión de regulación de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms, con una eficiencia superior al 95% a carga nominal.</p><p><strong>¿Qué estándares cumplen los reguladores?</strong></p><p>Los productos YOKE cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, se entregan con certificados de ensayo de tipo y garantía internacional de 1 año; las certificaciones UL y KC se coordinan por país.</p><p><strong>¿Cuándo conviene un AVR en lugar de un UPS?</strong></p><p>Para el acondicionamiento continuo de voltaje, el AVR tiene un costo total entre un 30% y un 50% menor que un UPS equivalente y vida útil de 10 a 15 años; el UPS aporta respaldo instantáneo con autonomía de 5 a 30 minutos.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لأنظمة شحن البطاريات». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Battery Charging Systems». Consulte a versão em inglês para os detalhes técnicos completos.",
