@@ -16,40 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-broadcasting-stations",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-cnc-machines",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-cold-storage-refrigeration",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-commercial-kitchens",
       "fails": [
         "faq-unstructured",
@@ -29887,8 +29853,45 @@
         "title-too-long"
       ],
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-broadcasting-stations",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-cnc-machines",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-cold-storage-refrigeration",
+      "fails": [
+        "desc-english-residue",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-21 es: remediated avr-for-banking-atms, avr-for-battery-chargers, avr-for-beginners-complete-guide (title/desc/faq pass geo_check); pushed 529015f",
-  "lastRunNote": "2026-12-21 es: remediated avr-for-banking-atms, avr-for-battery-chargers, avr-for-beginners-complete-guide (title/desc/faq pass geo_check); pushed 529015f"
+  "last_run": "2026-12-21 es: remediated avr-for-broadcasting-stations, avr-for-cnc-machines, avr-for-cold-storage-refrigeration (title/desc/faq pass geo_check); pushed 6e43950",
+  "lastRunNote": "2026-12-21 es: remediated avr-for-broadcasting-stations, avr-for-cnc-machines, avr-for-cold-storage-refrigeration (title/desc/faq pass geo_check); pushed 6e43950"
 }
