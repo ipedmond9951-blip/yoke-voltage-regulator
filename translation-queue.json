@@ -16,70 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-agricultural-equipment",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-amusement-parks",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-audio-recording-studios",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-banking-atms",
       "fails": [
         "desc-english-residue",
@@ -3245,39 +3181,6 @@
     },
     {
       "lang": "fr",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-for-agricultural-equipment",
       "fails": [
         "faq-unstructured",
@@ -6635,44 +6538,6 @@
         "faq-unstructured",
         "intro-is-stub",
         "title-english-residue"
-      ]
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "pt",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-too-long"
       ]
     },
     {
@@ -10318,40 +10183,6 @@
     },
     {
       "lang": "ru",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "ru",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "ru",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "ru",
       "slug": "avr-for-agricultural-equipment",
       "fails": [
         "body-ratio-low",
@@ -13671,41 +13502,6 @@
         "desc-length-out-of-band",
         "faq-unstructured",
         "title-english-residue"
-      ]
-    },
-    {
-      "lang": "de",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "de",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "de",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
       ]
     },
     {
@@ -17114,40 +16910,6 @@
     },
     {
       "lang": "hi",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "hi",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "hi",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "hi",
       "slug": "avr-for-agricultural-equipment",
       "fails": [
         "body-ratio-low",
@@ -20537,44 +20299,6 @@
     },
     {
       "lang": "ja",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "body-cjk-residue",
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-no-native-script",
-        "faq-unstructured",
-        "title-no-native-script"
-      ]
-    },
-    {
-      "lang": "ja",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "body-cjk-residue",
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "ja",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "body-cjk-residue",
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "ja",
       "slug": "avr-for-agricultural-equipment",
       "fails": [
         "body-cjk-residue",
@@ -23817,33 +23541,6 @@
     },
     {
       "lang": "zh",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "body-ratio-low",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "zh",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "body-ratio-low",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "zh",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "body-ratio-low",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "zh",
       "slug": "avr-for-agricultural-equipment",
       "fails": [
         "body-ratio-low",
@@ -26816,40 +26513,6 @@
       "slug": "avr-faq-warranty-support",
       "fails": [
         "body-ratio-low",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "ar",
-      "slug": "avr-fixed-vs-adjustable-output",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "ar",
-      "slug": "avr-fixing-voltage-drift",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-no-native-script",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "ar",
-      "slug": "avr-fleet-management-guide",
-      "fails": [
-        "body-ratio-low",
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "desc-no-native-script",
         "faq-unstructured"
       ]
     },
@@ -29854,8 +29517,375 @@
       "lang": "es",
       "slug": "avr-faq-warranty-support",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "intro-is-stub",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "intro-is-stub",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "pt",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "intro-is-stub",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ru",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ru",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ru",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "de",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "de",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "de",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "hi",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "hi",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "hi",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ja",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "body-cjk-residue",
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-no-native-script",
+        "faq-unstructured",
+        "title-no-native-script"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ja",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "body-cjk-residue",
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ja",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "body-cjk-residue",
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "zh",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "body-ratio-low",
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "zh",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "body-ratio-low",
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "zh",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "body-ratio-low",
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ar",
+      "slug": "avr-fixed-vs-adjustable-output",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ar",
+      "slug": "avr-fixing-voltage-drift",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "ar",
+      "slug": "avr-fleet-management-guide",
+      "fails": [
+        "body-ratio-low",
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "desc-no-native-script",
+        "faq-unstructured"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-agricultural-equipment",
+      "fails": [
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-amusement-parks",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-audio-recording-studios",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20 es: remediated avr-faq-vs-stabilizer, avr-faq-vs-surge-protector, avr-faq-warranty-support (title/desc/faq+intro pass geo_check); pushed 60e4f22",
-  "lastRunNote": "2026-12-20 es: remediated avr-faq-vs-stabilizer, avr-faq-vs-surge-protector, avr-faq-warranty-support (title/desc/faq+intro pass geo_check); pushed 60e4f22"
+  "last_run": "2026-12-21 es: remediated avr-for-agricultural-equipment, avr-for-amusement-parks, avr-for-audio-recording-studios (title/desc/faq pass geo_check); pushed d5235a4",
+  "lastRunNote": "2026-12-21 es: remediated avr-for-agricultural-equipment, avr-for-amusement-parks, avr-for-audio-recording-studios (title/desc/faq pass geo_check); pushed d5235a4"
 }
