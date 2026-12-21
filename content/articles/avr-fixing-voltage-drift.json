@@ -7,7 +7,7 @@
   "title": {
     "en": "Fixing AVR Voltage Drift: Calibration Guide",
     "zh": "修复AVR电压漂移：校准指南",
-    "es": "Fixing Regulador de Voltaje Automático Voltage Drift: Calibración Guía",
+    "es": "Deriva de voltaje del AVR: guía de calibración y ajuste",
     "fr": "Fixing Régulateur de Tension Automatique Voltage Drift: Calibration Guide",
     "ar": "إصلاح انحراف جهد منظم الجهد: دليل المعايرة",
     "pt": "Fixing Regulador de Tensão Automático Voltage Drift: Calibration Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Fixing AVR Voltage Drift: Calibration Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖修复AVR电压漂移：校准指南的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Fixing AVR Voltage Drift: Calibration Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "La deriva de voltaje del AVR se corrige calibrando la referencia y verificando la carga; YOKE restaura una salida de ±2 % a ±3 % según la serie.",
     "fr": "Comprehensive guide covering Fixing AVR Voltage Drift: Calibration Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Fixing AVR Voltage Drift: Calibration Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Fixing AVR Voltage Drift: Calibration Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是修复AVR电压漂移：校准指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<p><strong>¿Por qué se produce la deriva de voltaje en un AVR?</strong></p><p>En muchos mercados emergentes la red oscila entre 160 V y 280 V cuando el nominal es de 220-240 V, mientras los equipos están diseñados para ±10 %. Las caídas de tensión obligan a los equipos a absorber más corriente y los picos pueden destruir componentes sensibles, por lo que el AVR debe recalibrarse y mantenerse dentro de su precisión nominal.</p><p><strong>¿Qué precisión debe conservar la salida tras la calibración?</strong></p><p>La precisión del voltaje de salida debe mantenerse entre ±2 % y ±3 % según la serie, con un tiempo de respuesta inferior a 1 segundo para la serie SVC y de menos de 0,5 segundos para la serie TND, en eficiencias superiores al 95 % a carga nominal.</p><p><strong>¿Con qué frecuencia conviene revisar el AVR para evitar la deriva?</strong></p><p>Las recomendaciones del fabricante contemplan inspecciones trimestrales y una verificación anual completa del sistema. El intervalo de mantenimiento mediano de los AVR de YOKE correctamente instalados es de 18 meses, y en climas tropicales con ambiente superior a 35 °C o entornos con mucho polvo conviene inspeccionar semestralmente.</p><p><strong>¿Qué modelos de YOKE sirven para corregir la deriva de voltaje?</strong></p><p>La familia incluye el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA, diseñados para distintos perfiles de carga y condiciones ambientales. Para cargas críticas recomendamos un enfoque por capas: el AVR como acondicionamiento principal del voltaje, más un UPS de menor tamaño para el respaldo instantáneo ante cortes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «إصلاح انحراف جهد منظم الجهد: دليل المعايرة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus courantes posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Fixing Regulador de Tensão Automático Voltage Drift: Calibration Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

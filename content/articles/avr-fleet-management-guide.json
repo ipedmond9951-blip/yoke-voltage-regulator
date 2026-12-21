@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Fleet Management: Protecting Multiple Locations",
     "zh": "AVR车队管理：保护多个地点",
-    "es": "Regulador de Voltaje Automático Fleet Management: Protecting Multiple Locations",
+    "es": "Gestión de flotas de AVR: protección de varias sedes",
     "fr": "Régulateur de Tension Automatique Fleet Management: Protecting Multiple Locations",
     "ar": "إدارة أسطول منظم الجهد: حماية مواقع متعددة",
     "pt": "Regulador de Tensão Automático Fleet Management: Protecting Multiple Locations",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Fleet Management: Protecting Multiple Locations. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR车队管理：保护多个地点的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Fleet Management: Protecting Multiple Locations. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "La gestión de flotas de AVR estandariza la protección de varias sedes ante redes de 160-280 V, con respuesta subsegundo y eficiencia superior al 95 %.",
     "fr": "Comprehensive guide covering AVR Fleet Management: Protecting Multiple Locations. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Fleet Management: Protecting Multiple Locations. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Fleet Management: Protecting Multiple Locations. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR车队管理：保护多个地点的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará las respuestas a las preguntas que suelen hacernos nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p><strong>¿Cómo proteger varias ubicaciones con AVR de forma estandarizada?</strong></p><p>Comience con una auditoría de calidad de la energía conforme a IEC 61000-4-30, registrando los eventos de voltaje durante un mínimo de 7 días. Luego estandarice las especificaciones de flota: rango de entrada de 140-260 V o 150-250 V, precisión de salida de ±2 % a ±3 % y arquitectura híbrida AVR más UPS para las cargas críticas.</p><p><strong>¿Qué modelo conviene como capa principal de protección?</strong></p><p>El YOKE SVC-3000VA actúa como capa principal de estabilización de voltaje, complementado con sistemas UPS para el respaldo instantáneo ante cortes. El modelo TND-SVC-3000VA está diseñado específicamente para escenarios de misión crítica, y el SVC-10KVA cubre perfiles de mayor carga.</p><p><strong>¿Qué mantenimiento requiere una flota de AVR repartida en varias sedes?</strong></p><p>El intervalo de mantenimiento mediano es de 18 meses y la mayoría del mantenimiento preventivo requiere menos de 90 minutos por intervención. La sustitución de escobillas de carbono de la serie SVC suele ser necesaria tras 8.000-12.000 horas de operación, y la red mundial de distribuidores de YOKE mantiene inventario de repuestos comunes.</p><p><strong>¿Cuánto cuesta no proteger varias sedes ante fluctuaciones de voltaje?</strong></p><p>El costo promedio por hora de inactividad va desde 10.000 USD en entornos comerciales ligeros hasta más de 250.000 USD en plantas de semiconductores. En una planta textil de Lagos, un YOKE SVC-50KVA logró una reducción del 97 % en los eventos de voltaje y se amortizó en 4 meses.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «إدارة أسطول منظم الجهد: حماية مواقع متعددة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus courantes posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Fleet Management: Protecting Multiple Locations». Consulte a versão em inglês para os detalhes técnicos completos.",

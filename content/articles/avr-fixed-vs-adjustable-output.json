@@ -7,7 +7,7 @@
   "title": {
     "en": "Fixed vs Adjustable Output AVR Comparison",
     "zh": "固定vs可调输出AVR比较",
-    "es": "Fixed vs Adjustable Output Regulador de Voltaje Automático Comparación",
+    "es": "AVR de salida fija y ajustable: comparación técnica B2B",
     "fr": "Fixed vs Adjustable Output Régulateur de Tension Automatique Comparaison",
     "ar": "مقارنة منظم الجهد بخرج ثابت مقابل قابل للتعديل",
     "pt": "Fixed vs Adjustable Output Regulador de Tensão Automático Comparison",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Fixed vs Adjustable Output AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖固定vs可调输出AVR比较的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Fixed vs Adjustable Output AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El comparativo entre AVR de salida fija y ajustable define precisión y costo: regulación de ±2 % a ±5 % y respuesta de 10 a 500 ms según el modelo.",
     "fr": "Comprehensive guide covering Fixed vs Adjustable Output AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Fixed vs Adjustable Output AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Fixed vs Adjustable Output AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是固定vs可调输出AVR比较的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<p><strong>¿Cuál es la diferencia entre un AVR de salida fija y uno ajustable?</strong></p><p>La salida fija entrega un voltaje estabilizado predefinido, mientras que la ajustable permite fijar el punto de consigna según la aplicación. En ambos casos los sistemas YOKE mantienen la salida dentro de una precisión de regulación de ±2 % a ±5 % según el modelo, con tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrecen los AVR de YOKE?</strong></p><p>La precisión del voltaje de salida es de ±2 % a ±5 % según la serie, con tiempos de respuesta de 10 ms a 500 ms. El rango de voltaje de entrada habitual es de 140-260 V o 150-250 V para unidades monofásicas, adecuado para redes que oscilan entre 160 V y 280 V con nominal de 220-240 V.</p><p><strong>¿Qué capacidad debo elegir para no subdimensionar el AVR?</strong></p><p>Recomendamos seleccionar una unidad con al menos un 30 % de capacidad adicional por encima de la carga máxima calculada, dejando margen para la ampliación futura y las corrientes de arranque. Muchos instaladores eligen solo la carga pico medida, lo que es el error más común identificado en más de 15 años de despliegue.</p><p><strong>¿Qué normas y certificaciones cumplen los AVR de YOKE?</strong></p><p>Los productos AVR de YOKE cumplen IEC 60076 (Transformadores de Potencia), IEEE C57.13 (Reguladores de Voltaje), CE y CB Scheme. Cada unidad se entrega con certificados de ensayo de tipo e informes de ensayos rutinarios, con garantía internacional de 1 año. Para UL o KC, el equipo de ingeniería coordina con los organismos locales.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «مقارنة منظم الجهد بخرج ثابت مقابل قابل للتعديل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent fréquemment. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Fixed vs Adjustable Output Regulador de Tensão Automático Comparison». Consulte a versão em inglês para os detalhes técnicos completos.",
