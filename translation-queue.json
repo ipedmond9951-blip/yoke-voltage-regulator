@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-banking-atms",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-battery-chargers",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-beginners-complete-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-broadcasting-stations",
       "fails": [
         "desc-english-residue",
@@ -29884,8 +29853,42 @@
         "title-too-long"
       ],
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-banking-atms",
+      "fails": [
+        "desc-english-residue",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-battery-chargers",
+      "fails": [
+        "desc-english-residue",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue"
+      ],
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-for-beginners-complete-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-21 es: remediated avr-for-agricultural-equipment, avr-for-amusement-parks, avr-for-audio-recording-studios (title/desc/faq pass geo_check); pushed d5235a4",
-  "lastRunNote": "2026-12-21 es: remediated avr-for-agricultural-equipment, avr-for-amusement-parks, avr-for-audio-recording-studios (title/desc/faq pass geo_check); pushed d5235a4"
+  "last_run": "2026-12-21 es: remediated avr-for-banking-atms, avr-for-battery-chargers, avr-for-beginners-complete-guide (title/desc/faq pass geo_check); pushed 529015f",
+  "lastRunNote": "2026-12-21 es: remediated avr-for-banking-atms, avr-for-battery-chargers, avr-for-beginners-complete-guide (title/desc/faq pass geo_check); pushed 529015f"
 }
