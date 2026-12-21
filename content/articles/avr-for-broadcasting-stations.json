@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Broadcasting Stations: Broadcast Quality Power",
     "zh": "广播站AVR：广播质量电力",
-    "es": "Regulador de Voltaje Automático for Broadcasting Stations: Broadcast Quality Power",
+    "es": "Regulador AVR para Estaciones de Radiodifusión y Televisión",
     "fr": "Régulateur de Tension Automatique for Broadcasting Stations: Broadcast Quality Power",
     "ar": "منظم الجهد التلقائي لمحطات البث: جودة طاقة البث",
     "pt": "Regulador de Tensão Automático for Broadcasting Stations: Broadcast Quality Power",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Broadcasting Stations: Broadcast Quality Power. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖广播站AVR：广播质量电力的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Broadcasting Stations: Broadcast Quality Power. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Protege transmisores y consolas de emisora frente a picos de red de 160 a 280 V con regulación ±2% y respuesta sub-segundo. Guía B2B YOKE.",
     "fr": "Comprehensive guide covering AVR for Broadcasting Stations: Broadcast Quality Power. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Broadcasting Stations: Broadcast Quality Power. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Broadcasting Stations: Broadcast Quality Power. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是广播站AVR：广播质量电力的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Reunimos a continuación las preguntas más frecuentes de ingenieros y compradores. Para un análisis específico de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de fluctuación de red cubren los AVR de YOKE?</strong></p><p>En mercados con red inestable la tensión oscila habitualmente entre 160 V y 280 V, frente al rango nominal de diseño de los equipos de 220-240 V ± 10%. Los AVR de YOKE responden con precisión de regulación de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Qué normas cumplen los reguladores YOKE empleados en una estación?</strong></p><p>Las unidades YOKE están conformes con IEC 60076, IEEE C57.13, CE y CB Scheme, y cada equipo se entrega con certificados de ensayo de tipo, informes de ensayos rutinarios y garantía internacional de 1 año. El análisis de calidad de red se realiza con instrumentos conformes a IEC 61000-4-30.</p><p><strong>¿Cómo dimensionar el AVR para una sala de transmisiones?</strong></p><p>Calcule la carga máxima y seleccione una unidad con al menos un 30% de capacidad adicional para absorber corrientes de arranque y crecimientos futuros. Los modelos recomendados en este escenario son el SVC-3000VA como capa primaria y el TND-SVC-3000VA cuando se requiere respuesta sub-segundo, complementados con UPS para los momentos críticos de aire y video al aire.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لمحطات البث: جودة طاقة البث». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Broadcasting Stations: Broadcast Quality Power». Consulte a versão em inglês para os detalhes técnicos completos.",

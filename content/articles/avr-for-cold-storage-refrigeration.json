@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Cold Storage and Refrigeration Facilities",
     "zh": "冷库和制冷设施稳压器",
-    "es": "Regulador de Voltaje Automático for Cold Storage and Refrigeration Facilities",
+    "es": "Regulador AVR para Cámaras Frigoríficas y Almacenado",
     "fr": "Régulateur de Tension Automatique for Cold Storage and Refrigeration Facilities",
     "ar": "منظم الجهد التلقائي لمرافق التخزين البارد والتبريد",
     "pt": "Regulador de Tensão Automático for Cold Storage and Refrigeration Facilities",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Cold storage facilities cannot afford temperature control failures. Learn why voltage stability is critical for refrigeration compressors and monitoring...",
     "zh": "冷库设施不能承受温度控制故障。了解为什么电压稳定性对制冷压缩机和监控系统至关重要。",
-    "es": "Cold storage facilities cannot afford temperature control failures. Learn why voltage stability is critical for refrigeration compressors and monitoring systems.",
+    "es": "Protege compresores y controladores de cámaras frigoríficas frente a oscilaciones de red de 160 a 280 V con precisión ±2% y respuesta sub-segundo de YOKE.",
     "fr": "Cold storage facilities cannot afford temperature control failures. Learn why voltage stability is critical for refrigeration compressors and monitoring systems.",
     "ar": "Cold storage facilities cannot afford temperature control failures. Learn why voltage stability is critical for refrigeration compressors and monitoring systems.",
     "pt": "Cold storage facilities cannot afford temperature control failures. Learn why voltage stability is critical for refrigeration compressors and monitoring systems.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是冷库和制冷设施稳压器的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>\n",
+        "es": "<p>Reunimos a continuación las preguntas más frecuentes de ingenieros y compradores. Para un análisis específico de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de protección ofrece el AVR en cámaras frigoríficas?</strong></p><p>Los AVR de YOKE operan frente a oscilaciones de red entre 160 V y 280 V — común en mercados inestables — y entregan una precisión de ±2% a ±5% con tiempos de respuesta de 10 ms a 500 ms, protegiendo compresores y sistemas de monitoreo.</p><p><strong>¿Qué normas y certificaciones cubren la instalación?</strong></p><p>Las unidades YOKE cumplen IEC 60076, IEEE C57.13, CE y CB Scheme, con certificados de ensayo de tipo, informes rutinarios y garantía internacional de 1 año. Para el diagnóstico de red se emplean equipos conformes a IEC 61000-4-30.</p><p><strong>¿Cómo dimensionar el AVR para un almacén refrigerado?</strong></p><p>Reúna la carga máxima simultánea de compresores y controladores y seleccione una unidad con al menos un 30% de capacidad adicional; el arranque de compresores genera corrientes elevadas. El SVC-3000VA suele cubrir el escenario primario y el TND-SVC-3000VA aporta respuesta sub-segundo. La puesta a tierra dedicada debe mantener resistencia menor a 5 ohmios.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لمرافق التخزين البارد والتبريد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Cold Storage and Refrigeration Facilities». Consulte a versão em inglês para os detalhes técnicos completos.",

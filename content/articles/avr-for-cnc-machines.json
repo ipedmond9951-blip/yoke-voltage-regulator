@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for CNC Machines: Precision Manufacturing Protection",
     "zh": "数控机床AVR：精密制造保护",
-    "es": "Regulador de Voltaje Automático for CNC Machines: Precision Fabricación Protección",
+    "es": "Regulador AVR para Máquinas CNC: Precisión Industrial",
     "fr": "Régulateur de Tension Automatique for CNC Machines: Precision Fabrication Protection",
     "ar": "منظم الجهد التلقائي لآلات CNC: حماية التصنيع الدقيق",
     "pt": "Regulador de Tensão Automático for CNC Machines: Precision Fabricação Proteção",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for CNC Machines: Precision Manufacturing Protection. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖数控机床AVR：精密制造保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for CNC Machines: Precision Manufacturing Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Estabiliza tornos, fresadoras y controladores CNC frente a oscilaciones de 160 a 280 V con precisión de ±2% a ±5%. Guía técnica B2B de protección YOKE.",
     "fr": "Comprehensive guide covering AVR for CNC Machines: Precision Manufacturing Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for CNC Machines: Precision Manufacturing Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for CNC Machines: Precision Manufacturing Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是数控机床AVR：精密制造保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>\n",
+        "es": "<p>Reunimos a continuación las preguntas más frecuentes de ingenieros y compradores. Para un análisis específico de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué precisión de regulación ofrecen los AVR de YOKE en maquinaria CNC?</strong></p><p>Según el modelo, los sistemas YOKE entregan precisión de regulación de ±2% a ±5% con tiempos de respuesta entre 10 ms y 500 ms, frente a variaciones de red de 160 V a 280 V en mercados inestables donde los controladores CNC están diseñados para 220-240 V ± 10%.</p><p><strong>¿Qué certificaciones acompañan a cada unidad?</strong></p><p>Los productos YOKE cumplen IEC 60076, IEEE C57.13, CE y CB Scheme. Cada unidad incluye certificados de ensayo de tipo, informes de ensayos rutinarios y garantía internacional de 1 año. La auditoría de calidad de red se documenta con instrumentos conformes a IEC 61000-4-30.</p><p><strong>¿Qué AVR conviene para un taller con tornos y fresadoras?</strong></p><p>Para el control de la oscilación en talleres CNC, se recomienda el SVC-3000VA como estabilización primaria y el TND-SVC-3000VA cuando la máquina exige una respuesta más rápida. Es indispensable reservar al menos un 30% de capacidad adicional sobre la carga pico medida y garantizar una toma de tierra dedicada con resistencia inferior a 5 ohmios.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لآلات CNC: حماية التصنيع الدقيق». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for CNC Machines: Precision Fabricação Proteção». Consulte a versão em inglês para os detalhes técnicos completos.",
