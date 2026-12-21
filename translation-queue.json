@@ -16,36 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-durban-harbor-logistics",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-e-commerce-trend",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-edge-computing",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-efficiency-comparison",
       "fails": [
         "desc-english-residue",
@@ -29955,8 +29925,41 @@
         "title-too-long"
       ],
       "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-durban-harbor-logistics",
+      "fails": [
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-e-commerce-trend",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-edge-computing",
+      "fails": [
+        "desc-english-residue",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
     }
   ],
-  "last_run": "2026-12-20T16:28:59",
-  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-domestic-vs-industrial, avr-downtime-cost-analysis, avr-dropshipping-guide) - title<=60 pure-ES, desc 135-155 pure-ES non-template, faq >=3 structured <strong>?/p grounded in body; geo_check exit 0; pushed 4ed3bca"
+  "last_run": "2026-12-20T16:59:41",
+  "lastRunNote": "i18n-geo(es): remediated 3 articles (avr-durban-harbor-logistics, avr-e-commerce-trend, avr-edge-computing) - title<=60 pure-ES, desc 135-155 pure-ES non-template, faq >=3 structured <strong>?/p grounded in body; geo_check exit 0; committed 816bc5e"
 }
