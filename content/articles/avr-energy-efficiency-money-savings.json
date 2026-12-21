@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR and Energy Efficiency: How Voltage Regulation Saves...",
     "zh": "稳压器与能源效率：电压调节如何省钱",
-    "es": "AVR and Energy Efficiency: How Voltage Regulation Saves Money",
+    "es": "Eficiencia Energética con AVR: Cómo Ahorrar Dinero",
     "fr": "AVR and Energy Efficiency: How Voltage Regulation Saves Money",
     "ar": "منظم الجهد والكفاءةEnergy: كيف يوفر تنظيم الجهد...",
     "pt": "AVR and Energy Efficiency: How Voltage Regulation Saves Money",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Beyond protecting equipment, proper voltage regulation reduces energy consumption. Discover the quantifiable energy savings from installing AVR in your...",
     "zh": "除了保护设备，适当的电压调节还可以减少能源消耗。了解安装稳压器后可量化的节能效果。",
-    "es": "Beyond protecting equipment, proper voltage regulation reduces energy consumption. Discover the quantifiable energy savings from installing AVR in your facility.",
+    "es": "Además de proteger los equipos, un AVR eficiente reduce el consumo. Los AVR de YOKE mantienen 220 V con ±2 % y eficiencia superior al 95 %, bajando sus costes eléctricos.",
     "fr": "Beyond protecting equipment, proper voltage regulation reduces energy consumption. Discover the quantifiable energy savings from installing AVR in your facility.",
     "ar": "Beyond protecting equipment, proper voltage regulation reduces energy consumption. Discover the quantifiable energy savings from installing AVR in your facility.",
     "pt": "Beyond protecting equipment, proper voltage regulation reduces energy consumption. Discover the quantifiable energy savings from installing AVR in your facility.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是稳压器与能源效率：电压调节如何省钱的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica sobre su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consulta gratuita.</p><p><strong>¿Cómo ayuda un AVR a la eficiencia energética?</strong></p><p>Al mantener un voltaje de salida estable pese a las variaciones de la red, el AVR evita que los equipos trabajen en condiciones eléctricas inadecuadas. Los sistemas de YOKE ofrecen una eficiencia superior al 95 % bajo carga nominal, lo que reduce pérdidas y costes operativos.</p><p><strong>¿Qué modelos de YOKE cubrirían mi carga?</strong></p><p>La familia AVR de YOKE incluye el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA. La serie SVC abarca de 1 a 50 KVA y la TND de 10 a 300 KVA; se recomienda dimensionar con un margen del 30 % sobre la carga máxima calculada.</p><p><strong>¿Cuánto cuesta operar un AVR?</strong></p><p>El consumo propio ronda el 2 % al 5 % de la capacidad nominal: en una unidad de 10 KVA son 200-500 W de forma continua, unos 20-50 USD al mes según la tarifa eléctrica, un coste mínimo frente al ahorro energético alcanzado.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد والكفاءةEnergy: كيف يوفر تنظيم الجهد...». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «AVR and Energy Efficiency: How Voltage Regulation Saves Money». Consulte a versão em inglês para os detalhes técnicos completos.",

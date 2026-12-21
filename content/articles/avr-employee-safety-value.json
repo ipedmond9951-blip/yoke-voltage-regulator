@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Employee Safety Value",
     "zh": "AVR员工安全价值",
-    "es": "Regulador de Voltaje Automático Employee Seguridad Value",
+    "es": "Valor del AVR para la Seguridad de los Empleados",
     "fr": "Régulateur de Tension Automatique Employee Sécurité Value",
     "ar": "قيمة سلامة الموظفين من منظم الجهد",
     "pt": "Regulador de Tensão Automático Employee Segurança Value",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Employee Safety Value. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR员工安全价值的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Employee Seguridad Value. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Los AVR de YOKE protegen al personal contra picos de 160 hasta 280 V con precisión ±2 % y normas CE e IEC 60076, reduciendo fallos, paradas y riesgos eléctricos.",
     "fr": "Guide complet consacré à la valeur de sécurité des salariés associée aux AVR : analyses expertes et conseils pratiques pour prendre des décisions éclairées en matière de régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي Employee السلامة Value. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Employee Segurança Value. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -256,7 +256,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR员工安全价值的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica para su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consulta gratuita.</p><p><strong>¿Cuánto tiempo dura normalmente un AVR?</strong></p><p>Con el mantenimiento adecuado, un AVR de calidad puede durar entre 5 y 10 años. La vida útil depende de la intensidad de uso, las condiciones ambientales y los patrones de carga; en entornos hostiles con cargas elevadas puede requerir reemplazo tras 5 años.</p><p><strong>¿Qué rango de voltaje de entrada cubren los AVR de YOKE?</strong></p><p>En muchos mercados el voltaje de entrada oscila entre 160 V y 280 V, mientras los equipos están diseñados para 220-240 V ± 10 %. Los sistemas AVR de YOKE corrigen estas variaciones con una precisión de regulación de ±2 % a ±5 % según el modelo y tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Un AVR protege mejor si ya cuento con un SAI?</strong></p><p>Sí, en la mayoría de los casos. Los sistemas SAI están diseñados sobre todo como respaldo a batería durante cortes, no como regulación continua. Colocar un AVR aguas arriba del SAI reduce la exigencia de la batería y prolonga su vida útil, protegiendo a la vez a los equipos y al personal.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «قيمة سلامة الموظفين من منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions fréquentes de nos clients. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie propose une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Employee Segurança Value». Consulte a versão em inglês para os detalhes técnicos completos.",

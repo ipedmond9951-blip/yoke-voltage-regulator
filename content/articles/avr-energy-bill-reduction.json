@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Energy Bill Reduction: Real Savings Analysis",
     "zh": "AVR电费降低：实际节省分析",
-    "es": "Regulador de Voltaje Automático Energy Bill Reduction: Real Savings Análisis",
+    "es": "Ahorro de Energía con AVR: Reducir la Factura Eléctrica",
     "fr": "Régulateur de Tension Automatique Energy Bill Reduction: Real Savings Analyse",
     "ar": "توفير فواتير الطاقة بمنظم الجهد: تحليل الوفورات الحقيقية",
     "pt": "Regulador de Tensão Automático Energy Bill Reduction: Real Savings Análise",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Energy Bill Reduction: Real Savings Analysis. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR电费降低：实际节省分析的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Energy Bill Reduction: Real Savings Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR bien dimensionado estabiliza la red de 160 hasta 280 V y recorta el consumo. Los AVR de YOKE, con precisión ±2 % y certificación CE, reducen su factura eléctrica.",
     "fr": "Comprehensive guide covering AVR Energy Bill Reduction: Real Savings Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Energy Bill Reduction: Real Savings Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Energy Bill Reduction: Real Savings Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR电费降低：实际节省分析的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica sobre su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consulta gratuita.</p><p><strong>¿Cuánto consume un AVR en funcionamiento?</strong></p><p>El consumo propio de un AVR suele representar entre el 2 % y el 5 % de su capacidad nominal. En una unidad de 10 KVA equivale a 200-500 W de consumo continuo, unos 20-50 USD al mes según la tarifa, una cifra pequeña frente al ahorro en equipos y paradas.</p><p><strong>¿Qué precisión y tiempo de respuesta aportan los AVR de YOKE?</strong></p><p>Según el modelo, los sistemas entregan una precisión de regulación de ±2 % a ±5 % y tiempos de respuesta de 10 ms a 500 ms, con una eficiencia superior al 95 % en condiciones nominales, lo que ayuda a reducir el consumo energético de la instalación.</p><p><strong>¿Un AVR y un estabilizador son el mismo producto?</strong></p><p>En la práctica sí, ambos términos designan dispositivos que regulan automáticamente el voltaje de salida. AVR (regulador automático de voltaje) es la denominación técnica y «estabilizador» es más común en el mercado de consumo.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «توفير فواتير الطاقة بمنظم الجهد: تحليل الوفورات الحقيقية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Energy Bill Reduction: Real Savings Análise». Consulte a versão em inglês para os detalhes técnicos completos.",
