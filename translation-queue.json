@@ -16,36 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-faq-purchasing",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-safety",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-solar-systems",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-faq-technical-specs",
       "fails": [
         "desc-length-out-of-band",
@@ -29899,8 +29869,23 @@
       "lang": "es",
       "slug": "avr-faq-pricing-cost",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-purchasing",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-safety",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-solar-systems",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20",
-  "lastRunNote": "es: remediated avr-faq-noise-problems, avr-faq-overheating, avr-faq-pricing-cost (title/desc/faq pass geo_check gate)"
+  "last_run": "2026-12-20 es: remediated avr-faq-purchasing, avr-faq-safety, avr-faq-solar-systems (title/desc/faq pass geo_check gate)",
+  "lastRunNote": "2026-12-20 es: remediated avr-faq-purchasing, avr-faq-safety, avr-faq-solar-systems (title/desc/faq pass geo_check gate)"
 }
