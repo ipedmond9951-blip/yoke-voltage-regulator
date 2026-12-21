@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Energy Efficiency FAQ. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR能源效率常见问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Eficiencia Energética FAQ. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "¿Cuánta energía ahorra un AVR? Eficiencia real, precisión de ±2 % hasta ±5 % y una regulación que evita sobrecalentamiento y caídas de voltaje.",
     "fr": "Guide complet consacré à la FAQ sur l'efficacité énergétique des AVR : analyses d'experts et conseils pratiques pour prendre des décisions éclairées en matière de régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي كفاءة الطاقة FAQ. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Eficiência Energética FAQ. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -256,7 +256,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR能源效率常见问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se ofrecen respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<h3>Preguntas frecuentes sobre la eficiencia energética del AVR</h3><p><strong>¿Un AVR consume más energía de la que ayuda a ahorrar?</strong></p><p>No. Los AVR de YOKE están diseñados para minimizar las pérdidas: la serie SVC alcanza una eficiencia superior al 95 % a carga nominal y la serie TND llega al 97 %. A cambio, evitan las fallas por voltaje que, según el Informe de Electricidad 2024 de la IEA, representan cerca del 23 % del tiempo de inactividad no planificado.</p><p><strong>¿Cómo contribuye un AVR a reducir el gasto energético?</strong></p><p>En redes que oscilan entre 160V y 280V, las caídas de tensión obligan a los equipos a absorber más corriente, lo que provoca sobrecalentamiento y consumo ineficiente. Al mantener un voltaje de salida estable con una precisión de ±2 % a ±5 %, el AVR devuelve los equipos a su punto de operación nominal y reduce ese desperdicio.</p><p><strong>¿Cómo mantener la eficiencia del AVR a largo plazo?</strong></p><p>Realice una auditoría de la calidad de la energía con equipos conformes con IEC 61000-4-30 y registre los eventos durante al menos 7 días. En servicio, el intervalo mediano de mantenimiento es de 18 meses, y en la serie SVC conviene revisar las escobillas de carbón tras 8 000-12 000 horas de funcionamiento.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي كفاءة الطاقة FAQ». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénieurs propose une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Eficiência Energética FAQ». Consulte a versão em inglês para os detalhes técnicos completos.",

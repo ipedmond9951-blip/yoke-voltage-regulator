@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR DIY Installation FAQ. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR DIY安装常见问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático DIY Instalación FAQ. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "¿Instalar un AVR por tu cuenta? Dudas frecuentes de montaje, cableado, tierra y ventilación, con protección fiable en redes de 160V hasta 280V.",
     "fr": "Guide complet consacré à la FAQ sur l'installation AVR en DIY : analyses d'experts et conseils pratiques pour prendre des décisions éclairées en matière de réglage de la tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي DIY التركيب FAQ. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático DIY Instalação FAQ. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -256,7 +256,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR DIY安装常见问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se ofrecen respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<h3>Preguntas frecuentes sobre la instalación DIY de un AVR</h3><p><strong>¿Puedo instalar un AVR YOKE por mi cuenta sin experiencia?</strong></p><p>Sí, siempre que se respeten las condiciones básicas. Monte el AVR en una zona bien ventilada con un espacio libre mínimo de 30 cm en todos los lados, nunca bajo luz solar directa ni en espacios cerrados. Conéctelo a un circuito dedicado, póngalo a tierra según los códigos eléctricos locales y verifique el voltaje de salida en varios tomacorrientes antes de dar por terminada la instalación.</p><p><strong>¿Cómo dimensionar la capacidad del AVR para una instalación propia?</strong></p><p>Seleccione una unidad con al menos un 30 % de capacidad adicional por encima de la carga máxima calculada. Ese margen cubre las corrientes de arranque y futuras ampliaciones, y evita el error más común: elegir una unidad que solo iguala la carga pico medida.</p><p><strong>¿Qué mantenimiento preventivo requiere un AVR instalado por el usuario?</strong></p><p>Apoyándonos en datos de más de 12 000 unidades desplegadas en 47 países, el intervalo mediano es de 18 meses y el mantenimiento preventivo suele requerir menos de 90 minutos por sesión. En la serie SVC, el reemplazo de las escobillas de carbón es el desgaste más frecuente, normalmente necesario tras 8 000-12 000 horas de funcionamiento.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي DIY التركيب FAQ». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions fréquentes que posent nos clients. Pour des conseils adaptés à votre projet, notre équipe d'ingénieurs propose une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático DIY Instalação FAQ». Consulte a versão em inglês para os detalhes técnicos completos.",

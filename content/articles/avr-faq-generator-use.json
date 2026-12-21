@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR with Generator FAQ",
     "zh": "AVR与发电机配套常见问题",
-    "es": "Regulador de Voltaje Automático with Generador FAQ",
+    "es": "Regulador de Voltaje con Generador: Preguntas Frecuentes",
     "fr": "Régulateur de Tension Automatique with Générateur FAQ",
     "ar": "منظم الجهد التلقائي with مولد FAQ",
     "pt": "Regulador de Tensão Automático with Gerador FAQ",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR with Generator FAQ. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR与发电机配套常见问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático with Generador FAQ. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "¿Usar un AVR con un generador? Compatibilidad, estabilización de 160V hasta 280V y protección con precisión de ±2 % según la carga conectada.",
     "fr": "Guide complet consacré aux questions fréquentes sur l'association d'un AVR avec un groupe électrogène, proposant une analyse experte et des conseils pratiques pour prendre des décisions éclairées en matière de régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي with مولد FAQ. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático with Gerador FAQ. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -256,7 +256,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR与发电机配套常见问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<h3>Preguntas frecuentes sobre el uso de un AVR con generador</h3><p><strong>¿Se puede usar un AVR junto a un generador?</strong></p><p>Sí. El AVR mantiene un voltaje de salida estable a pesar de las variaciones del suministro de entrada, algo especialmente útil con generadores cuya tensión puede oscilar entre 160V y 280V mientras los equipos están diseñados para 220-240V ± 10 %. Así se protege la carga conectada de caídas y picos.</p><p><strong>¿Qué modelo YOKE conviene para acompañar un generador?</strong></p><p>La familia AVR de YOKE incluye el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA, con una precisión de regulación de ±2 % a ±5 % según el modelo y tiempos de respuesta de entre 10 ms y 500 ms. Elija la capacidad según la carga total, dejando al menos un 30 % de margen adicional.</p><p><strong>¿Qué mantenimiento exige un AVR usado con generador?</strong></p><p>Con base en más de 12 000 unidades instaladas en 47 países, el intervalo mediano de mantenimiento es de 18 meses. En la serie SVC, el reemplazo de las escobillas de carbón es la pieza de desgaste más común, normalmente necesaria tras 8 000-12 000 horas de funcionamiento.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي with مولد FAQ». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions fréquentes que posent nos clients. Pour un accompagnement adapté à votre projet, notre équipe d'ingénierie propose des consultations gratuites.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático with Gerador FAQ». Consulte a versão em inglês para os detalhes técnicos completos.",

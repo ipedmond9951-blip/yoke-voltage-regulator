@@ -16,30 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-faq-diy-installation",
-      "fails": [
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-energy-efficiency",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-generator-use",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-faq-global-use",
       "fails": [
         "desc-english-residue",
@@ -29936,8 +29912,23 @@
       "lang": "es",
       "slug": "avr-faq-compatibility",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-diy-installation",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-energy-efficiency",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-generator-use",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-20",
-  "lastRunNote": "es: remediated avr-faq-beginners, avr-faq-capacity-sizing, avr-faq-compatibility (title/desc/faq pass geo_check gate)"
+  "lastRunNote": "es: remediated avr-faq-diy-installation, avr-faq-energy-efficiency, avr-faq-generator-use (title/desc/faq pass geo_check gate)"
 }
