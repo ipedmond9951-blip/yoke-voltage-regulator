@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Telecom Towers: 4G 5G Base Station Protection",
     "zh": "电信塔AVR：4G/5G基站保护",
-    "es": "Regulador de Voltaje Automático for Telecom Towers: 4G 5G Base Station Protección",
+    "es": "AVR para Torres de Telecomunicaciones 4G y 5G",
     "fr": "Régulateur de Tension Automatique for Telecom Towers: 4G 5G Base Station Protection",
     "ar": "منظم الجهد التلقائي لأبراج الاتصالات: حماية محطات القاعدة 4G و5G",
     "pt": "Regulador de Tensão Automático for Telecom Towers: 4G 5G Base Station Proteção",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Telecom Towers: 4G 5G Base Station Protection. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖电信塔AVR：4G/5G基站保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Telecom Towers: 4G 5G Base Station Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR protege las estaciones base 4G y 5G de las torres de telecomunicaciones, con una salida estable de 220-240 V, eficiencia superior al 95% y precisión de ±2% a ±5%.",
     "fr": "Comprehensive guide covering AVR for Telecom Towers: 4G 5G Base Station Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Telecom Towers: 4G 5G Base Station Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Telecom Towers: 4G 5G Base Station Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是电信塔AVR：4G/5G基站保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas sin costo.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre la protección de estaciones base con un AVR. Para su despliegue concreto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué una torre con estaciones base 4G y 5G necesita un AVR?</strong></p><p>Las irregularidades de voltaje afectan al rendimiento y a la vida útil de los equipos de la torre: las caídas provocan sobrecalentamiento y las sobretensiones pueden destruir componentes sensibles. El AVR mantiene una salida estable ante redes que oscilan entre 160 V y 280 V.</p><p><strong>¿Qué precisión y eficiencia ofrece un AVR de YOKE?</strong></p><p>La regulación tiene una precisión de ±2% a ±5% según el modelo, con tiempos de respuesta de 10 ms a 500 ms. La serie SVC alcanza una eficiencia superior al 95% a carga nominal, y la serie TND llega al 97%.</p><p><strong>¿Cómo proteger una instalación con cargas críticas?</strong></p><p>Recomendamos un enfoque de dos etapas: un YOKE SVC-3000VA como capa principal de estabilización de voltaje, complementado con sistemas UPS para la capacidad de paso inmediato ante cortes.</p><p><strong>¿Qué normas internacionales cumplen los AVR de YOKE?</strong></p><p>Entre ellas IEC 60076, IEEE C57.13 y marcado CE; los componentes son conformes con RoHS y se recomienda auditar la calidad de la energía con equipos IEC 61000-4-30.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لأبراج الاتصالات: حماية محطات القاعدة 4G و5G». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Telecom Towers: 4G 5G Base Station Proteção». Consulte a versão em inglês para os detalhes técnicos completos.",

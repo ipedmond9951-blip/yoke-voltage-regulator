@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Surveillance and Security Camera Systems",
     "zh": "监控和安全摄像系统AVR",
-    "es": "Regulador de Voltaje Automático for Surveillance and Security Camera Systems",
+    "es": "AVR para Cámaras de Videovigilancia y Seguridad",
     "fr": "Régulateur de Tension Automatique for Surveillance and Security Camera Systems",
     "ar": "منظم الجهد التلقائي لأنظمة المراقبة وكاميرات الأمن",
     "pt": "Regulador de Tensão Automático for Surveillance and Security Camera Systems",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Surveillance and Security Camera Systems. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖监控和安全摄像系统AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Surveillance and Security Camera Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR protege sus cámaras de videovigilancia frente a caídas y subidas de tensión, con una salida estable de 220-240 V ante redes que oscilan entre 160 y 280 V.",
     "fr": "Comprehensive guide covering AVR for Surveillance and Security Camera Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Surveillance and Security Camera Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Surveillance and Security Camera Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是监控和安全摄像系统AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas sin costo.</p>",
+        "es": "<p>Estas son las consultas más habituales sobre la protección de sistemas de videovigilancia con un AVR. Para su instalación concreta, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué unas cámaras de videovigilancia necesitan un AVR?</strong></p><p>Las caídas de tensión hacen que los equipos consuman más corriente y se sobrecalienten, mientras que las sobretensiones pueden destruir componentes sensibles. El AVR mantiene un voltaje de salida estable a pesar de las variaciones del suministro, protegiendo las cámaras y los equipos de seguridad.</p><p><strong>¿Qué rango de voltaje cubre y con qué precisión trabaja un AVR de YOKE?</strong></p><p>En muchos mercados el voltaje de red oscila entre 160 V y 280 V mientras los equipos están diseñados para 220-240 V ±10%. El AVR entrega una precisión de ±2% a ±5% con tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Cada cuánto requiere mantenimiento un AVR bien dimensionado?</strong></p><p>Apoyándonos en más de 12.000 unidades instaladas en 47 países, el intervalo medio de mantenimiento es de 18 meses; el reemplazo de las escobillas de carbón de la serie SVC suele necesitarse tras 8.000 a 12.000 horas de funcionamiento según el perfil de carga.</p><p><strong>¿Qué normas internacionales cumplen los AVR de YOKE?</strong></p><p>Entre ellas IEC 60076, IEEE C57.13 y marcado CE; los componentes son conformes con RoHS y se recomienda auditar la calidad de la energía con equipos IEC 61000-4-30.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لأنظمة المراقبة وكاميرات الأمن». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Surveillance and Security Camera Systems». Consulte a versão em inglês para os detalhes técnicos completos.",

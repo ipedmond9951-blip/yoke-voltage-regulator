@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Solar Power Systems: Complete Protection Guide",
     "zh": "太阳能发电系统稳压器：完整保护指南",
-    "es": "Regulador de Voltaje Automático for Energía Solar Systems: Complete Protección Guía",
+    "es": "AVR para Energía Solar: Regulador Fotovoltaico",
     "fr": "Régulateur de Tension Automatique: for Solar Power Systems: Complete Protection Guide",
     "ar": "منظم الجهد التلقائي لأنظمة الطاقة الشمسية: دليل الحماية الشامل",
     "pt": "Regulador de Tensão Automático for Energia Solar Systems: Complete Proteção Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Solar installations face unique voltage challenges. Learn how AVR protects your solar inverter, battery, and sensitive electronics from power fluctuations.",
     "zh": "太阳能装置面临独特的电压挑战。了解稳压器如何保护您的太阳能逆变器、电池和敏感电子设备免受电力波动影响。",
-    "es": "Regulador de Voltaje Automático for Energía Solar Systems: Complete Protección Guía - Guía completa con análisis experto y orientación práctica",
+    "es": "Un AVR para sistemas solares mantiene la salida de CA estable entre 220 y 240 V cuando la red fluctúa entre 160 y 280 V, con una precisión de ±2% a ±5%.",
     "fr": "Régulateur de Tension Automatique for Énergie Solaire Systems: Complete Protection Guide - Guide complet avec analyse experte et conseils pratiques",
     "ar": "منظم الجهد التلقائي for الطاقة الشمسية Systems: Complete الحماية دليل - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Regulador de Tensão Automático for Energia Solar Systems: Complete Proteção Guia - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是太阳能发电系统稳压器：完整保护指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre el uso de un AVR en instalaciones de energía solar. Para su proyecto concreto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué un sistema de energía solar necesita un regulador automático de voltaje?</strong></p><p>A diferencia de una red estable, la conversión de CC a CA de una instalación solar es fluctuante y puede producir irregularidades peligrosas para los equipos sensibles. El AVR mantiene estable la salida de CA que alimenta su hogar o instalación, con independencia de las variaciones de rendimiento de los paneles solares.</p><p><strong>¿Qué voltaje de entrada admite y con qué precisión regula un AVR de YOKE?</strong></p><p>En muchos mercados el voltaje de entrada oscila entre 160 V y 280 V, mientras que los equipos están diseñados para 220-240 V ±10%. Los sistemas AVR de YOKE regulan con una precisión de ±2% a ±5% según el modelo, con tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Cómo debo dimensionar la capacidad del AVR?</strong></p><p>Seleccione una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada, para dejar margen ante ampliaciones futuras y corrientes de arranque. Subdimensionar la capacidad es uno de los errores más comunes y reduce la vida útil del equipo.</p><p><strong>¿Qué normas internacionales cumplen los AVR de YOKE?</strong></p><p>Entre ellas IEC 60076, IEEE C57.13, marcado CE y CB Scheme; los componentes son conformes con RoHS y se recomienda auditar la calidad de la energía con equipos IEC 61000-4-30.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لأنظمة الطاقة الشمسية: دليل الحماية الشامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Energia Solar Systems: Complete Proteção Guia». Consulte a versão em inglês para os detalhes técnicos completos.",
