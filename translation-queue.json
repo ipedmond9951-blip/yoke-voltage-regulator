@@ -16,34 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-faq-technical-specs",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-troubleshooting",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-ups-combo",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-faq-vs-stabilizer",
       "fails": [
         "desc-english-residue",
@@ -29884,8 +29856,23 @@
       "lang": "es",
       "slug": "avr-faq-solar-systems",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-technical-specs",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-troubleshooting",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-ups-combo",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-20 es: remediated avr-faq-purchasing, avr-faq-safety, avr-faq-solar-systems (title/desc/faq pass geo_check gate)",
-  "lastRunNote": "2026-12-20 es: remediated avr-faq-purchasing, avr-faq-safety, avr-faq-solar-systems (title/desc/faq pass geo_check gate)"
+  "last_run": "2026-12-20 es: remediated avr-faq-technical-specs, avr-faq-troubleshooting, avr-faq-ups-combo (title/desc/faq pass geo_check gate)",
+  "lastRunNote": "2026-12-20 es: remediated avr-faq-technical-specs, avr-faq-troubleshooting, avr-faq-ups-combo (title/desc/faq pass geo_check gate)"
 }
