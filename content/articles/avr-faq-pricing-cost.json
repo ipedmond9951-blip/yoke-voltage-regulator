@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Pricing and Cost FAQ",
     "zh": "AVR价格和成本常见问题",
-    "es": "Regulador de Voltaje Automático Precios and Cost FAQ",
+    "es": "Precios y Coste del AVR: Preguntas Frecuentes B2B",
     "fr": "Régulateur de Tension Automatique Pricing and Cost FAQ",
     "ar": "الأسئلة الشائعة عن تسعير وتكلفة منظم الجهد",
     "pt": "Regulador de Tensão Automático Pricing and Cost FAQ",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Pricing and Cost FAQ. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR价格和成本常见问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Precios and Cost FAQ. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "¿Cuánto cuesta un AVR frente a las averías que evita? Un fallo por voltaje cuesta de 5 a 20 veces la protección anual; eficiencia superior al 95 %.",
     "fr": "Guide complet consacré à la FAQ sur les prix et le coût des AVR : analyses d'experts et conseils pratiques pour prendre des décisions éclairées en matière de régulation de la tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي التسعير and Cost FAQ. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Pricing and Cost FAQ. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -256,7 +256,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR价格和成本常见问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará las respuestas a las preguntas más habituales de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes de nuestros clientes sobre los reguladores automáticos de voltaje (AVR). Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto se ahorra evitando una avería por voltaje?</strong></p><p>Un solo incidente de fallo provocado por la tensión puede costar entre 5 y 20 veces el coste anual de la protección con AVR. En operaciones industriales, el coste de inactividad por hora puede superar fácilmente los 1.000 USD.</p><p><strong>¿Qué eficiencia ofrecen los reguladores YOKE?</strong></p><p>La serie SVC alcanza una eficiencia superior al 95% con carga nominal y la serie TND llega al 97%, mientras que las pérdidas en reposo se mantienen por debajo de 5W gracias a circuitos de control inteligente.</p><p><strong>¿Qué incluye la entrega de un AVR de YOKE?</strong></p><p>Cada unidad se envía con certificados completos de ensayo de tipo e informes de ensayos de rutina, además de una garantía internacional de 1 año que cubre piezas y mano de obra, conforme a IEC 60076, IEEE C57.13, CE, Esquema CB y RoHS.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن تسعير وتكلفة منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions fréquentes que posent nos clients. Pour des conseils adaptés à votre projet, notre équipe d'ingénieurs est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Pricing and Cost FAQ». Consulte a versão em inglês para os detalhes técnicos completos.",

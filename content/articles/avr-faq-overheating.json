@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Overheating FAQ: Temperature Questions",
     "zh": "AVR过热常见问题：温度问题",
-    "es": "Regulador de Voltaje Automático Overheating FAQ: Temperature Questions",
+    "es": "Sobrecalentamiento del AVR: Causas, Riesgos y Prevención",
     "fr": "Régulateur de Tension Automatique Overheating FAQ: Temperature Questions",
     "ar": "الأسئلة الشائعة عن ارتفاع حرارة منظم الجهد: أسئلة الحرارة",
     "pt": "Regulador de Tensão Automático Overheating FAQ: Temperature Questions",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Overheating FAQ: Temperature Questions. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR过热常见问题：温度问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Overheating FAQ: Temperature Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El sobrecalentamiento del AVR nace de caídas de tensión que elevan la corriente. Evítelo con buena ventilación, 30 cm de holgura y revisión cada 18 meses.",
     "fr": "Comprehensive guide covering AVR Overheating FAQ: Temperature Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Overheating FAQ: Temperature Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Overheating FAQ: Temperature Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR过热常见问题：温度问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más habituales de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes de nuestros clientes sobre los reguladores automáticos de voltaje (AVR). Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué se sobrecalienta un regulador de voltaje?</strong></p><p>Las caídas de tensión hacen que los equipos absorban una corriente más elevada, lo que provoca sobrecalentamiento y averías prematuras. En muchos mercados la red oscila entre 160V y 280V frente a equipos diseñados para 220-240V ±10%.</p><p><strong>¿Dónde conviene instalar el AVR para reducir el calor?</strong></p><p>Monte el AVR en una zona bien ventilada, con al menos 30cm de espacio libre y sin luz solar directa, conectado a un circuito dedicado y puesto a tierra conforme a la normativa eléctrica local.</p><p><strong>¿Cada cuánto debo revisar el equipo en climas cálidos?</strong></p><p>El intervalo mediano de mantenimiento es de 18 meses, según más de 12.000 unidades instaladas en 47 países. En climas tropicales con ambiente superior a 35°C se recomiendan inspecciones semestrales; la sustitución de las escobillas de carbono de la serie SVC suele hacerse tras 8.000-12.000 horas de funcionamiento.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن ارتفاع حرارة منظم الجهد: أسئلة الحرارة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes que posent nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Overheating FAQ: Temperature Questions». Consulte a versão em inglês para os detalhes técnicos completos.",
