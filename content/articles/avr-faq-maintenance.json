@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Maintenance FAQ: Service Questions Answered",
     "zh": "AVR维护常见问题：服务问题解答",
-    "es": "Regulador de Voltaje Automático Mantenimiento FAQ: Service Questions Answered",
+    "es": "Mantenimiento de AVR YOKE: Preguntas Frecuentes",
     "fr": "Régulateur de Tension Automatique Entretien FAQ: Service Questions Answered",
     "ar": "الأسئلة الشائعة عن صيانة منظم الجهد: إجابات الخدمة",
     "pt": "Regulador de Tensão Automático Manutenção FAQ: Service Questions Answered",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Maintenance FAQ: Service Questions Answered. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR维护常见问题：服务问题解答的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Maintenance FAQ: Service Questions Answered. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Mantenimiento de AVR: intervalo medio de 18 meses, reemplazo de escobillas tras 8.000 a 12.000 horas e inspecciones semestrales en climas tropicales o con mucho polvo.",
     "fr": "Comprehensive guide covering AVR Maintenance FAQ: Service Questions Answered. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Maintenance FAQ: Service Questions Answered. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Maintenance FAQ: Service Questions Answered. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR维护常见问题：服务问题解答的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se ofrecen respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<p>Lo que necesita saber para mantener su AVR de YOKE en servicio.</p><strong>¿Cada cuánto toca el mantenimiento preventivo?</strong><p>El intervalo medio de los sistemas YOKE AVR correctamente instalados es de 18 meses, y la mayor parte del mantenimiento preventivo requiere menos de 90 minutos por sesión. Las instalaciones en climas tropicales (ambiente superior a 35 °C) o con mucho polvo deben pasar a inspecciones semestrales.</p><strong>¿Cuándo hay que reemplazar las escobillas de carbón?</strong><p>En la serie SVC son la pieza de desgaste más común y suelen necesitar reemplazo tras 8.000 a 12.000 horas de funcionamiento, según el perfil de carga y las condiciones ambientales.</p><strong>¿Con qué equipo audito la red antes de intervenir?</strong><p>Utilice instrumentos de medición conformes con IEC 61000-4-30 y registre todos los eventos de voltaje durante al menos 7 días para capturar los ciclos operativos semanales.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن صيانة منظم الجهد: إجابات الخدمة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes que posent nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Manutenção FAQ: Service Questions Answered». Consulte a versão em inglês para os detalhes técnicos completos.",

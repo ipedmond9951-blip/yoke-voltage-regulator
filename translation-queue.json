@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-faq-global-use",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-installation",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-maintenance",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-faq-noise-problems",
       "fails": [
         "faq-unstructured"
@@ -29927,8 +29896,23 @@
       "lang": "es",
       "slug": "avr-faq-generator-use",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-global-use",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-installation",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-maintenance",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-20",
-  "lastRunNote": "es: remediated avr-faq-diy-installation, avr-faq-energy-efficiency, avr-faq-generator-use (title/desc/faq pass geo_check gate)"
+  "lastRunNote": "es: remediated avr-faq-global-use, avr-faq-installation, avr-faq-maintenance (title/desc/faq pass geo_check gate)"
 }

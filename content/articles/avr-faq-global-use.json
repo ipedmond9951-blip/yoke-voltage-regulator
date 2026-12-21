@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Global Use FAQ: International Application Questions",
     "zh": "AVR全球使用常见问题：国际应用问题",
-    "es": "Regulador de Voltaje Automático Global Use FAQ: International Application Questions",
+    "es": "AVR YOKE para Uso Internacional: Preguntas Frecuentes",
     "fr": "Régulateur de Tension Automatique Global Use FAQ: International Application Questions",
     "ar": "الأسئلة الشائعة عن الاستخدام العالمي لمنظم الجهد: أسئلة التطبيقات الدولية",
     "pt": "Regulador de Tensão Automático Global Use FAQ: International Application Questions",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Global Use FAQ: International Application Questions. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖AVR全球使用常见问题：国际应用问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Global Use FAQ: International Application Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Los AVR de YOKE estabilizan redes de 160V a 280V con precisión de ±2% a ±5%. Resuelva sus dudas sobre aplicaciones internacionales, certificaciones y garantía.",
     "fr": "Comprehensive guide covering AVR Global Use FAQ: International Application Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Global Use FAQ: International Application Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Global Use FAQ: International Application Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR全球使用常见问题：国际应用问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<p>Responda las dudas más frecuentes sobre el uso global de los AVR de YOKE.</p><strong>¿Pueden los AVR de YOKE funcionar en redes inestables de África y mercados emergentes?</strong><p>Sí. En muchas de estas redes el voltaje oscila entre 160V y 280V partiendo de una nominal de 220-240V. Los AVR de YOKE están diseñados para ese rango y mantienen un voltaje de salida estable con una precisión de regulación de ±2% a ±5% según el modelo.</p><strong>¿Qué certificaciones internacionales cumplen estos reguladores?</strong><p>Los productos AVR de YOKE cumplen IEC 60076, IEEE C57.13, la marca CE y el Esquema CB, y usan componentes conformes con RoHS. Cada unidad incluye ensayos de tipo y de rutina y garantía internacional de 1 año, con certificaciones UL o KC cuando el proyecto las exige.</p><strong>¿Qué precisión y tiempo de respuesta debo esperar?</strong><p>La serie SVC responde en menos de 1 segundo y la serie TND en menos de 0,5 segundos, con tiempos que van de 10 ms a 500 ms según el modelo y una eficiencia superior al 95% a carga nominal.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن الاستخدام العالمي لمنظم الجهد: أسئلة التطبيقات الدولية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Global Use FAQ: International Application Questions». Consulte a versão em inglês para os detalhes técnicos completos.",
