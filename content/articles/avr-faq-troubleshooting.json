@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Troubleshooting FAQ: Problem-Solving Questions",
     "zh": "AVR故障排除常见问题：解决问题",
-    "es": "Regulador de Voltaje Automático Solución de Problemas FAQ: Problem-Solving Questions",
+    "es": "Solución de Problemas del AVR: Preguntas Frecuentes",
     "fr": "Régulateur de Tension Automatique Troubleshooting FAQ: Problem-Solving Questions",
     "ar": "الأسئلة الشائعة عن استكشاف أخطاء منظم الجهد: أسئلة حل المشكلات",
     "pt": "Regulador de Tensão Automático Troubleshooting FAQ: Problem-Solving Questions",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Troubleshooting FAQ: Problem-Solving Questions. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR故障排除常见问题：解决问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Troubleshooting FAQ: Problem-Solving Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Caídas, picos, sobrecalentamiento y voltaje inestable: el AVR corrige con ±2% a ±5% y respuesta de 10 a 500 ms. Resolvemos las dudas frecuentes.",
     "fr": "Comprehensive guide covering AVR Troubleshooting FAQ: Problem-Solving Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Troubleshooting FAQ: Problem-Solving Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Troubleshooting FAQ: Problem-Solving Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR故障排除常见问题：解决问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará las respuestas a las preguntas más habituales de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consultoría gratuita.</p>",
+        "es": "<p>Estas son las consultas de diagnóstico y solución de problemas más habituales de nuestros clientes. Para casos concretos, nuestro equipo de ingeniería ofrece una consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué mi equipo se sobrecalienta cuando baja el voltaje?</strong></p><p>Las caídas de tensión hacen que el equipo absorba más corriente, lo que provoca sobrecalentamiento y fallas prematuras; los picos pueden destruir componentes sensibles. El AVR corrige ambas situaciones con una precisión de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Qué causa inestabilidad en el voltaje de salida?</strong></p><p>Una puesta a tierra deficiente. El AVR requiere electrodos de tierra dedicados con una resistencia menor a 5 ohmios; no cumplir esta especificación genera voltaje inestable y fallas prematuras de los componentes.</p><p><strong>¿Cómo compruebo que la instalación sea correcta?</strong></p><p>Monte el AVR en un área ventilada con 30 cm libres por cada lado, en un circuito dedicado no compartido con equipos de alta carga como aires acondicionados, y mida el voltaje de salida en varios tomacorrientes. En instalaciones trifásicas, equilibre las tres fases antes de conectar.</p><p><strong>¿Cada cuánto requiere mantenimiento?</strong></p><p>Con base en más de 12.000 unidades en 47 países, el intervalo medio es de 18 meses y la mayoría de las revisiones toman menos de 90 minutos; el recambio de escobillas de carbón de la serie SVC es la tarea de mantenimiento más frecuente.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن استكشاف أخطاء منظم الجهد: أسئلة حل المشكلات». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquemment posées par nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Troubleshooting FAQ: Problem-Solving Questions». Consulte a versão em inglês para os detalhes técnicos completos.",

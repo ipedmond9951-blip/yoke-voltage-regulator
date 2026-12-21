@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR and UPS Combination FAQ",
     "zh": "AVR和UPS组合常见问题",
-    "es": "Regulador de Voltaje Automático and UPS Combination FAQ",
+    "es": "Combinación de AVR y UPS: Preguntas Frecuentes",
     "fr": "Régulateur de Tension Automatique and UPS Combination FAQ",
     "ar": "الأسئلة الشائعة عن الجمع بين منظم الجهد ومصدر الطاقة الاحتياطي",
     "pt": "Regulador de Tensão Automático and UPS Combination FAQ",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR and UPS Combination FAQ. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR和UPS组合常见问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático and UPS Combination FAQ. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "AVR más UPS: el AVR regula de forma continua y el UPS respalda de 5 a 30 minutos. Hasta un 50% de ahorro frente al UPS y respuesta menor al segundo.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique and UPS Combination FAQ. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي and UPS Combination FAQ. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático and UPS Combination FAQ. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR和UPS组合常见问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más comunes que nos plantean nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>Recopilamos las dudas más comunes sobre cómo combinar un AVR con un UPS. Para su configuración concreta, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuándo conviene un AVR, un UPS o ambos?</strong></p><p>El AVR regula el voltaje de forma continua, con respuesta menor a un segundo, eficiencia superior al 95% y un coste total entre un 30% y un 50% menor que un UPS equivalente. El UPS aporta respaldo con batería, pero con una autonomía limitada de 5 a 30 minutos.</p><p><strong>¿Cómo combino ambos para cargas críticas?</strong></p><p>Emplee un YOKE SVC-3000VA como capa principal de estabilización y añada un UPS de menor tamaño para la protección instantánea ante cortes de los equipos más sensibles. Esta arquitectura en dos etapas une eficiencia económica y máxima protección.</p><p><strong>¿Qué ventaja económica tiene usar un AVR en lugar de solo un UPS?</strong></p><p>Frente a un UPS equivalente, un AVR reduce el coste total de propiedad entre un 30% y un 50% y ofrece una vida útil de 10 a 15 años, por lo que resulta la opción más rentable para la regulación continua del voltaje.</p><p><strong>¿Con qué normativa cumple el equipo?</strong></p><p>Los AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y el CB Scheme, y se entregan con certificados de ensayo de tipo y una garantía internacional de 1 año sobre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن الجمع بين منظم الجهد ومصدر الطاقة الاحتياطي». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquemment posées par nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático and UPS Combination FAQ». Consulte a versão em inglês para os detalhes técnicos completos.",
