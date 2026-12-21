@@ -16,35 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-employee-safety-value",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-energy-bill-reduction",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-energy-efficiency-money-savings",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-energy-storage-systems",
       "fails": [
         "desc-english-residue",
@@ -29967,8 +29938,23 @@
         "title-too-long"
       ],
       "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-employee-safety-value",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-energy-bill-reduction",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-energy-efficiency-money-savings",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-21T02:00:12Z",
-  "lastRunNote": "ES batch: 3 articles passed geo gate and committed (cd2b6ec): avr-electrical-testing, avr-electronic-circuit-analysis, avr-email-marketing-campaign. pending=2716"
+  "last_run": "2026-12-21T02:29:41Z",
+  "lastRunNote": "ES batch: 3 articles passed geo gate and committed (394c540): avr-employee-safety-value, avr-energy-bill-reduction, avr-energy-efficiency-money-savings. pending=2713"
 }
