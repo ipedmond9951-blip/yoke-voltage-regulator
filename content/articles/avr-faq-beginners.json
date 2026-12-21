@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR FAQ: Common Questions Answered for Beginners",
     "zh": "AVR常见问题：新手指南常见问题解答",
-    "es": "Regulador de Voltaje Automático FAQ: Common Questions Answered for Beginners",
+    "es": "Preguntas Frecuentes sobre AVR: Guía para Principiantes",
     "fr": "Régulateur de Tension Automatique FAQ: Common Questions Answered for Beginners",
     "ar": "الأسئلة الشائعة عن منظم الجهد: إجابات للمبتدئين",
     "pt": "Regulador de Tensão Automático FAQ: Common Questions Answered for Beginners",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR FAQ: Common Questions Answered for Beginners. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR常见问题：新手指南常见问题解答的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR FAQ: Common Questions Answered for Beginners. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Resolvemos las dudas sobre reguladores automáticos de voltaje AVR: cómo protegen sus equipos ante redes de 160 a 280 V y por qué cumplen IEC 60076 y CE.",
     "fr": "Comprehensive guide covering AVR FAQ: Common Questions Answered for Beginners. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR FAQ: Common Questions Answered for Beginners. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR FAQ: Common Questions Answered for Beginners. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR常见问题：新手指南常见问题解答的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>Reunimos las preguntas más habituales de quienes empiezan con un AVR. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué es un regulador automático de voltaje y para qué sirve?</strong></p><p>Un AVR mantiene un voltaje de salida estable aunque el suministro de entrada varíe. Protege los equipos frente a caídas y picos, comunes donde la red oscila entre 160 V y 280 V con un voltaje nominal de 220-240 V.</p><p><strong>¿Cuánta precisión ofrece un AVR de YOKE?</strong></p><p>Según el modelo, los sistemas AVR de YOKE entregan una precisión de regulación de ±2% a ±5% y tiempos de respuesta entre 10 ms y 500 ms, con una eficiencia superior al 95% a carga nominal.</p><p><strong>¿Qué normas cumple el equipo?</strong></p><p>Los productos YOKE cumplen las normas internacionales IEC 60076, IEEE C57.13, CE y CB Scheme, y cada unidad se entrega con certificados de ensayo de tipo, informes de ensayos de rutina y garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن منظم الجهد: إجابات للمبتدئين». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático FAQ: Common Questions Answered for Beginners». Consulte a versão em inglês para os detalhes técnicos completos.",

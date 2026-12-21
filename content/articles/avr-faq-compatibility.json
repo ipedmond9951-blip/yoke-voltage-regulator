@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Compatibility FAQ: Device Compatibility Questions",
     "zh": "AVR兼容性常见问题：设备兼容性问题",
-    "es": "Regulador de Voltaje Automático Compatibility FAQ: Device Compatibility Questions",
+    "es": "Compatibilidad del AVR con Equipos: Preguntas Frecuentes",
     "fr": "Régulateur de Tension Automatique Compatibility FAQ: Device Compatibility Questions",
     "ar": "الأسئلة الشائعة عن توافق منظم الجهد: أسئلة توافق الأجهزة",
     "pt": "Regulador de Tensão Automático Compatibility FAQ: Device Compatibility Questions",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Compatibility FAQ: Device Compatibility Questions. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖AVR兼容性常见问题：设备兼容性问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Compatibility FAQ: Device Compatibility Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Descubra qué dispositivos necesitan un AVR y cómo proteger cargas sensibles. Respuesta menor a un segundo y eficiencia superior al 95% frente a altibajos.",
     "fr": "Comprehensive guide covering AVR Compatibility FAQ: Device Compatibility Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Compatibility FAQ: Device Compatibility Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Compatibility FAQ: Device Compatibility Questions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR兼容性常见问题：设备兼容性问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Recopilamos las dudas más comunes sobre la compatibilidad de un AVR con distintos equipos. Para su instalación concreta, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué dispositivos conviene proteger con un AVR?</strong></p><p>Los equipos sensibles a caídas y picos de tensión son los más beneficiados: las caídas hacen que consuman más corriente y se sobrecalienten, mientras que los picos pueden destruir componentes. Un AVR los resuelve manteniendo el voltaje de salida estable.</p><p><strong>¿Es mejor un AVR, un UPS o un acondicionador de línea?</strong></p><p>Los acondicionadores de línea sirven para electrónica de baja potencia; los UPS ofrecen respaldo con batería pero autonomía limitada de 5 a 30 minutos y mayor coste total. Los AVR de YOKE dan la mejor relación para regular de forma continua, con coste total un 30% a 50% menor que un UPS equivalente.</p><p><strong>¿Cómo instalo el AVR de forma segura?</strong></p><p>Monte la unidad en un área ventilada con al menos 30 cm de holgura, en un circuito dedicado, con toma de tierra según la normativa local; en instalaciones trifásicas, equilibre las tres fases antes de conectar.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «الأسئلة الشائعة عن توافق منظم الجهد: أسئلة توافق الأجهزة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Compatibility FAQ: Device Compatibility Questions». Consulte a versão em inglês para os detalhes técnicos completos.",

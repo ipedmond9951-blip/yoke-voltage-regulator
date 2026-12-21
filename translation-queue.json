@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-faq-beginners",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-capacity-sizing",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-faq-compatibility",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-faq-diy-installation",
       "fails": [
         "faq-unstructured"
@@ -29952,8 +29921,23 @@
       "slug": "avr-faq-applications",
       "geo": "pass",
       "completed": "2026-12-20"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-beginners",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-capacity-sizing",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-faq-compatibility",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-20",
-  "lastRunNote": "es batch: 3 articles passed geo gate (avr-extreme-environment, avr-fan-replacement, avr-faq-applications); title/desc/faq/intro remediated."
+  "lastRunNote": "es: remediated avr-faq-beginners, avr-faq-capacity-sizing, avr-faq-compatibility (title/desc/faq pass geo_check gate)"
 }

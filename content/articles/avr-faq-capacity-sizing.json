@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Capacity Sizing FAQ",
     "zh": "AVR容量选型常见问题",
-    "es": "Regulador de Voltaje Automático Capacidad Dimensionamiento FAQ",
+    "es": "Cálculo de Capacidad y KVA del AVR: Preguntas Frecuentes",
     "fr": "Régulateur de Tension Automatique Capacity Sizing FAQ",
     "ar": "منظم الجهد التلقائي السعة تحديد الحجم FAQ",
     "pt": "Regulador de Tensão Automático Capacity Sizing FAQ",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Capacity Sizing FAQ. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR容量选型常见问题的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Capacidad Dimensionamiento FAQ. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Aprenda a dimensionar la capacidad en KVA de un AVR: sume la carga máxima, deje al menos un 30% de margen y considere la corriente de arranque.",
     "fr": "Guide complet consacré à la FAQ sur le dimensionnement de la capacité des AVR : analyses d'experts et conseils pratiques pour prendre des décisions éclairées en matière de régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي السعة تحديد الحجم FAQ. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Capacity Sizing FAQ. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -256,7 +256,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR容量选型常见问题的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Estas son las consultas más frecuentes sobre cómo elegir la capacidad en KVA de un AVR. Para su proyecto concreto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cómo calculo la capacidad KVA que necesita mi AVR?</strong></p><p>Parta de la carga máxima medida y seleccione una unidad con al menos un 30% de capacidad adicional, de modo que haya margen para ampliaciones futuras y corrientes de arranque. Errores habituales como dimensionar por debajo de lo necesario reducen la vida útil del equipo.</p><p><strong>¿Qué modelos de YOKE debo considerar?</strong></p><p>La familia incluye el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA, cada uno para perfiles de carga y condiciones ambientales específicos, con rangos de entrada típicos de 140-260 V o 150-250 V monofásico.</p><p><strong>¿Con qué frecuencia se hace el mantenimiento de un AVR sobredimensionado correctamente?</strong></p><p>Con más de 12.000 unidades instaladas en 47 países, el intervalo medio de mantenimiento es de 18 meses; el recambio de escobillas de carbón de la serie SVC suele necesitar tras 8.000 a 12.000 horas de operación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي السعة تحديد الحجم FAQ». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénieurs propose une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Capacity Sizing FAQ». Consulte a versão em inglês para os detalhes técnicos completos.",
