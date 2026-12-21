@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR E-commerce Trend: Online Sales Growth",
     "zh": "AVR电商趋势：在线销售增长",
-    "es": "Regulador de Voltaje Automático E-commerce Tendencia: Online Sales Growth",
+    "es": "Comercio Electrónico de AVR: Crecimiento de Ventas en Línea",
     "fr": "Régulateur de Tension Automatique E-commerce Trend: Online Sales Growth",
     "ar": "اتجاه التجارة الإلكترونية لمنظم الجهد: نمو المبيعات عبر الإنترنت",
     "pt": "Regulador de Tensão Automático E-commerce Trend: Online Sales Growth",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR E-commerce Trend: Online Sales Growth. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR电商趋势：在线销售增长的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR E-commerce Trend: Online Sales Growth. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Cómo vender reguladores automáticos de voltaje (AVR) YOKE por catálogo en línea: especificaciones de precisión y normas CE e IEC 60076.",
     "fr": "Comprehensive guide covering AVR E-commerce Trend: Online Sales Growth. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR E-commerce Trend: Online Sales Growth. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR E-commerce Trend: Online Sales Growth. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR电商趋势：在线销售增长的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Estas son las respuestas a las preguntas más frecuentes de compradores e integradores. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué certificaciones internacionales acompañan a los AVR de YOKE?</strong></p><p>Los AVR de YOKE cumplen las normas IEC 60076, IEEE C57.13, CE y el Esquema CB de la IEC, y cada unidad se entrega con certificados de ensayo de tipo, informes de rutina y una garantía internacional de un año sobre piezas y mano de obra.</p><p><strong>¿Qué precisión y tiempo de respuesta alcanzan estos reguladores?</strong></p><p>La exactitud de salida va de ±2% a ±3% según la serie, con tiempos de respuesta inferiores a un segundo en la serie SVC y a 0,5 segundos en la serie TND, y una eficiencia superior al 95% en carga nominal.</p><p><strong>¿Dónde consultar el catálogo y recibir asesoría?</strong></p><p>Puede revisar el catálogo completo de productos AVR en línea y contactar a nuestro equipo comercial para consultar especificaciones y precios. El equipo técnico ofrece una consulta gratuita para orientar la selección del modelo adecuado a su carga.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «اتجاه التجارة الإلكترونية لمنظم الجهد: نمو المبيعات عبر الإنترنت». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático E-commerce Trend: Online Sales Growth». Consulte a versão em inglês para os detalhes técnicos completos.",

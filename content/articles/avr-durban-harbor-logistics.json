@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Logistics Through Durban Harbor",
     "zh": "AVR通过德班港物流",
-    "es": "Regulador de Voltaje Automático Logistics Through Durban Harbor",
+    "es": "Logística de AVR por el Puerto de Durban: Guía B2B",
     "fr": "Régulateur de Tension Automatique Logistics Through Durban Harbor",
     "ar": "خدمات منظم الجهد اللوجستية عبر ميناء ديربان",
     "pt": "Regulador de Tensão Automático Logistics Through Durban Harbor",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Logistics Through Durban Harbor. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR通过德班港物流的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Logistics Through Durban Harbor. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "YOKE exporta reguladores automáticos de voltaje (AVR) vía Durban a redes inestables de 160V a 280V, con precisión de ±2% y normas CE e IEC 60076.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique Logistics Through Durban Harbor. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي Logistics Through Durban Harbor. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Logistics Through Durban Harbor. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR通过德班港物流的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Estas son las respuestas a las preguntas más frecuentes de distribuidores e importadores. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué certificaciones internacionales cumplen los AVR de YOKE?</strong></p><p>Los productos YOKE cumplen las normas IEC 60076 para transformadores de potencia, IEEE C57.13 para reguladores de voltaje, CE y el Esquema CB de reconocimiento mutuo de la IEC. Cada unidad se entrega con certificados de ensayo de tipo, informes de ensayo de rutina y una garantía internacional de un año que cubre repuestos y mano de obra.</p><p><strong>¿Qué precisión de regulación y tiempo de respuesta ofrecen?</strong></p><p>Según la serie, la exactitud de salida va de ±2% a ±3%, el tiempo de respuesta es menor a un segundo en la serie SVC y menor a 0,5 segundos en la serie TND, con una eficiencia superior al 95% bajo carga nominal.</p><p><strong>¿Cómo se respalda la distribución y el mantenimiento?</strong></p><p>La red global de distribuidores mantiene inventario de repuestos comunes para envío inmediato. El intervalo medio de mantenimiento de un sistema YOKE correctamente instalado es de 18 meses, y el recambio de escobillas de carbón de la serie SVC suele requerirse tras 8.000 a 12.000 horas de operación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «خدمات منظم الجهد اللوجستية عبر ميناء ديربان». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Logistics Through Durban Harbor». Consulte a versão em inglês para os detalhes técnicos completos.",

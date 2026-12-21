@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Edge Computing Facilities",
     "zh": "边缘计算设施AVR",
-    "es": "Regulador de Voltaje Automático for Edge Computing Facilities",
+    "es": "AVR para Computación en el Borde: Regulación Estable",
     "fr": "Régulateur de Tension Automatique for Edge Computing Facilities",
     "ar": "منظم الجهد التلقائي لمرافق الحوسبة الطرفية",
     "pt": "Regulador de Tensão Automático for Edge Computing Facilities",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Edge Computing Facilities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖边缘计算设施AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático for Edge Computing Facilities. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Cómo proteger cargas de computación en el borde con reguladores AVR YOKE de dos etapas, respuesta menor a 0,5 segundos y eficiencia sobre el 95%.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique for Edge Computing Facilities. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي for Edge Computing Facilities. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático for Edge Computing Facilities. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是边缘计算设施AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Estas son las respuestas a las preguntas más frecuentes de operadores de instalaciones críticas. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué enfoque de protección recomienda YOKE para cargas críticas?</strong></p><p>Recomendamos una protección en dos etapas: un AVR como capa primaria de estabilización, complementado con sistemas UPS para cubrir cortes instantáneos. Los modelos de la serie TND responden en menos de 0,5 segundos.</p><p><strong>¿Cómo dimensionar correctamente la capacidad del AVR?</strong></p><p>No dimensione justo a la carga pico medida: el error más común es elegir una unidad igual a la carga máxima. Recomendamos al menos un 30% de capacidad adicional sobre la carga máxima calculada, para cubrir corrientes de arranque y ampliaciones futuras.</p><p><strong>¿Qué condiciones ambientales y de puesta a tierra considerar?</strong></p><p>Las unidades requieren electrodos de tierra dedicados con resistencia menor a 5 ohmios. Deben instalarse en espacios ventilados, ya que una temperatura ambiente superior a 40 °C reduce notablemente la vida útil de los componentes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لمرافق الحوسبة الطرفية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils adaptés à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Edge Computing Facilities». Consulte a versão em inglês para os detalhes técnicos completos.",
