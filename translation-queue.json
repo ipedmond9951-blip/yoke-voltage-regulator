@@ -16,72 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-heat-dissipation-design",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-heavy-duty-vs-regular",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-hotel-resort-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-hyperscale-data-center",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-import-export-regulations",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-in-healthcare-medical-equipment",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-in-hot-climate-conditions",
       "fails": [
         "faq-unstructured",
@@ -29767,8 +29701,44 @@
       "slug": "avr-harmonic-distortion-analysis",
       "status": "done",
       "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-heat-dissipation-design",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-heavy-duty-vs-regular",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-hotel-resort-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-hyperscale-data-center",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-import-export-regulations",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-in-healthcare-medical-equipment",
+      "status": "done",
+      "result": "geo:pass"
     }
   ],
   "last_run": "2026-12-22",
-  "lastRunNote": "es: grounding-requirements/gym-fitness/harmonic-distortion verified geo_check exit0, committed; moved to done (geo:pass); pending 2617->2614"
+  "lastRunNote": "es: closed head 3 stale-pass (heat-dissipation, heavy-duty-vs-regular, hotel-resort) and remediated next 3 (hyperscale-data-center, import-export-regulations, in-healthcare-medical-equipment: title/desc/faq fixed + direct-answer intro); all verified geo_check exit0, content committed db217bd & pushed; moved to done (geo:pass); pending 2614->2608, done 191"
 }
