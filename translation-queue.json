@@ -16,69 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-google-ads-guide",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-government-procurement-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-green-manufacturing",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-grounding-requirements",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-gym-fitness-center-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-harmonic-distortion-analysis",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-heat-dissipation-design",
       "fails": [
         "desc-english-residue",
@@ -29794,8 +29731,44 @@
       "slug": "avr-future-smart-grid-integration",
       "status": "done",
       "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-google-ads-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-government-procurement-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-green-manufacturing",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-grounding-requirements",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-gym-fitness-center-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-harmonic-distortion-analysis",
+      "status": "done",
+      "result": "geo:pass"
     }
   ],
   "last_run": "2026-12-22",
-  "lastRunNote": "es: head 3 items verified geo_check exit0 (avr-frequency-regulation, avr-fuse-replacement, avr-future-smart-grid-integration; injected in prior interrupted run, committed cee6c26 and pushed); moved to done (geo:pass); pending 2623->2620"
+  "lastRunNote": "es: grounding-requirements/gym-fitness/harmonic-distortion verified geo_check exit0, committed; moved to done (geo:pass); pending 2617->2614"
 }
