@@ -16,68 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-in-hot-climate-conditions",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-india-manufacturing-hub",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-indicator-light-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-industrial-automation",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-industry-regulations",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-infrastructure-growth",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-input-voltage-range-explained",
       "fails": [
         "desc-english-residue",
@@ -29737,8 +29675,44 @@
       "slug": "avr-in-healthcare-medical-equipment",
       "status": "done",
       "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-in-hot-climate-conditions",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-india-manufacturing-hub",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-indicator-light-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-industrial-automation",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-industry-regulations",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-infrastructure-growth",
+      "status": "done",
+      "result": "geo:pass"
     }
   ],
   "last_run": "2026-12-22",
-  "lastRunNote": "es: closed head 3 stale-pass (heat-dissipation, heavy-duty-vs-regular, hotel-resort) and remediated next 3 (hyperscale-data-center, import-export-regulations, in-healthcare-medical-equipment: title/desc/faq fixed + direct-answer intro); all verified geo_check exit0, content committed db217bd & pushed; moved to done (geo:pass); pending 2614->2608, done 191"
+  "lastRunNote": "es: closed 3 head stale-pass (hot-climate, india-manufacturing, indicator-light: gate exit0, content committed 260e005/pushed) and remediated next 3 (industrial-automation, industry-regulations, infrastructure-growth: es title/desc rebuilt, direct-answer intro, faq>=3 structured Q&A; all geo_check exit0). Content committed 95b31dd & pushed; stray .bak_geo untracked (f136a46). pending 2608->2602, done 191->197."
 }
