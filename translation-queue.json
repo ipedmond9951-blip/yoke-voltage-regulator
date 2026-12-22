@@ -16,39 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-frequency-regulation",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-fuse-replacement",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-future-smart-grid-integration",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-google-ads-guide",
       "fails": [
         "desc-length-out-of-band",
@@ -29809,8 +29776,26 @@
       "status": "done",
       "geo": "pass",
       "at": "2026-12-22"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-frequency-regulation",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-fuse-replacement",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-future-smart-grid-integration",
+      "status": "done",
+      "result": "geo:pass"
     }
   ],
   "last_run": "2026-12-22",
-  "lastRunNote": "es: finished prior interrupted batch (3 head items verified geo_check exit0: avr-for-welding-equipment, avr-for-xray-equipment, avr-freight-container-guide); moved to done (geo:pass); pending 2626->2623"
+  "lastRunNote": "es: head 3 items verified geo_check exit0 (avr-frequency-regulation, avr-fuse-replacement, avr-future-smart-grid-integration; injected in prior interrupted run, committed cee6c26 and pushed); moved to done (geo:pass); pending 2623->2620"
 }
