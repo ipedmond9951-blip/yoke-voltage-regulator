@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Input Voltage Range: Understanding Wide Input Capability",
     "zh": "AVR输入电压范围：了解宽输入能力",
-    "es": "Regulador de Voltaje Automático Input Voltage Range: Understanding Wide Input Capability",
+    "es": "Rango de Tensión de Entrada Amplia del AVR YOKE",
     "fr": "Régulateur de Tension Automatique Input Voltage Range: Understanding Wide Input Capability",
     "ar": "نطاق جهد دخل منظم الجهد: فهم قدرة النطاق الواسع",
     "pt": "Regulador de Tensão Automático Input Voltage Range: Understanding Wide Input Capability",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Input Voltage Range: Understanding Wide Input Capability. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖AVR输入电压范围：了解宽输入能力的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Input Voltage Range: Understanding Wide Input Capability. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El AVR de entrada amplia de YOKE mantiene una salida estable aunque la red oscile entre 160V y 280V, con precisión de ±2% según IEC 60076 y sello CE.",
     "fr": "Comprehensive guide covering AVR Input Voltage Range: Understanding Wide Input Capability. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Input Voltage Range: Understanding Wide Input Capability. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Input Voltage Range: Understanding Wide Input Capability. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR输入电压范围：了解宽输入能力的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas habituales de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes sobre el rango de tensión de entrada. Para su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de tensión de entrada cubre un AVR en redes inestables?</strong></p><p>En muchos mercados africanos y emergentes la red oscila con regularidad entre 160V y 280V, aunque los equipos están diseñados para 220-240V ± 10%. La función de entrada amplia permite que el AVR absorba ese recorrido y entregue una salida estable.</p><p><strong>¿Por qué importan los picos y las caídas de tensión?</strong></p><p>Las caídas provocan que el equipo absorba más corriente, lo que causa sobrecalentamiento y falla prematura; los picos pueden dañar componentes sensibles. Un AVR dimensionado para el rango real de la red reduce ambos riesgos.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrece el AVR de YOKE?</strong></p><p>Según el modelo, los sistemas YOKE entregan una precisión de regulación de ±2% a ±5% con tiempos de respuesta de entre 10ms y 500ms, manteniendo el voltaje de salida dentro de la banda segura.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «نطاق جهد دخل منظم الجهد: فهم قدرة النطاق الواسع». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Input Voltage Range: Understanding Wide Input Capability». Consulte a versão em inglês para os detalhes técnicos completos.",

@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Insurance Coverage Guide",
     "zh": "AVR保险覆盖指南",
-    "es": "Regulador de Voltaje Automático Insurance Coverage Guía",
+    "es": "Cobertura de Seguro y Protección del AVR YOKE",
     "fr": "Régulateur de Tension Automatique Insurance Coverage Guide",
     "ar": "دليل تغطية تأمين منظم الجهد",
     "pt": "Regulador de Tensão Automático Insurance Coverage Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Insurance Coverage Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR保险覆盖指南的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Insurance Coverage Guía. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Cómo el AVR de YOKE protege sus equipos y respalda una reclamación de seguro ante picos de 280V, con registros IEC 61000-4-30, norma IEC 60076 y sello CE.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique Insurance Coverage Guide. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي Insurance Coverage دليل. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Insurance Coverage Guia. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR保险覆盖指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación respondemos las preguntas más frecuentes de nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para consultoría gratuita.</p>",
+        "es": "<p>Respondemos las preguntas más frecuentes sobre la relación entre un AVR y las reclamaciones de seguro. Para su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cómo ayuda un AVR a respaldar una reclamación de seguro?</strong></p><p>Una auditoría de calidad de energía realizada con equipos conformes a IEC 61000-4-30 documenta cada evento durante al menos 7 días. Ese registro técnico de picos de hasta 280V sirve como evidencia objetiva del daño atribuido a la red.</p><p><strong>¿Qué tipo de daño por tensión puede provocar un siniestro?</strong></p><p>Los picos que alcanzan 280V pueden destruir componentes sensibles, y las caídas provocan sobrecorriente, sobrecalentamiento y falla prematura del equipo conectado.</p><p><strong>¿Qué normas respaldan al AVR que protege los equipos?</strong></p><p>Los AVR de YOKE trabajan con precisión de ±2%, cumplen la norma IEC 60076, llevan sello CE y se evalúan en redes de 160V a 280V, lo que sustenta la credibilidad técnica del material presentado.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل تغطية تأمين منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour un conseil spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Insurance Coverage Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

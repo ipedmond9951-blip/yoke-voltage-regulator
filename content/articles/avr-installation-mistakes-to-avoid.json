@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Installation Mistakes to Avoid: Expert Tips",
     "zh": "稳压器安装错误及避免方法：专家提示",
-    "es": "Regulador de Voltaje Automático Instalación Mistakes to Avoid: Expert Tips",
+    "es": "Errores Comunes al Instalar un AVR y Cómo Evitarlos",
     "fr": "Régulateur de Tension Automatique Installation Mistakes to Avoid: Expert Tips",
     "ar": "أخطاء تركيب منظم الجهد التي يجب تجنبها: نصائح الخبراء",
     "pt": "Regulador de Tensão Automático Instalação Mistakes to Avoid: Expert Tips",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Proper installation is critical for AVR performance. Learn the most common installation mistakes that can reduce effectiveness or even damage your equipment.",
     "zh": "正确的安装对稳压器性能至关重要。了解最常见的安装错误，这些错误可能降低效果甚至损坏您的设备。",
-    "es": "Regulador de Voltaje Automático Instalación Mistakes to Avoid: Expert Tips - Guía completa con análisis experto y orientación práctica",
+    "es": "Descubra los errores más frecuentes al instalar un AVR y cómo evitarlos: ventilación, circuito dedicado, puesta a tierra y equilibrio de fases.",
     "fr": "Régulateur de Tension Automatique Installation Mistakes to Avoid: Expert Tips - Guide complet avec analyse experte et conseils pratiques",
     "ar": "منظم الجهد التلقائي التركيب Mistakes to Avoid: Expert Tips - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Regulador de Tensão Automático Instalação Mistakes to Avoid: Expert Tips - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是稳压器安装错误及避免方法：专家提示的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación respondemos las preguntas más frecuentes de nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para consultoría gratuita.</p>",
+        "es": "<p>Estas son las dudas más habituales sobre la instalación correcta de un AVR. Para su caso, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué errores de instalación dañan un AVR?</strong></p><p>Montarlo en espacios cerrados sin ventilación, compartir circuito con cargas altas como aires acondicionados, omitir la puesta a tierra y no equilibrar las fases antes de conectar. Cada uno reduce el rendimiento de protección o puede dañar los equipos conectados.</p><p><strong>¿Dónde conviene montar el AVR?</strong></p><p>En un área bien ventilada, con al menos 30cm de holgura a los lados y nunca bajo luz solar directa, conectado a un circuito dedicado y aterrado conforme a las normativas eléctricas locales.</p><p><strong>¿Qué verificar antes de energizar una instalación trifásica?</strong></p><p>Confirme que las tres fases estén equilibradas antes de conectar el AVR y compruebe la instalación midiendo el voltaje de salida en varios tomacorrientes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «أخطاء تركيب منظم الجهد التي يجب تجنبها: نصائح الخبراء». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Instalação Mistakes to Avoid: Expert Tips». Consulte a versão em inglês para os detalhes técnicos completos.",
