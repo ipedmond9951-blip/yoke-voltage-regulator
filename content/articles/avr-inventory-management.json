@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Inventory Management Stock Planning Guide",
     "zh": "AVR库存管理库存规划指南",
-    "es": "Regulador de Voltaje Automático Inventory Management Stock Planning Guía",
+    "es": "Planificación de inventario de AVR para distribuidores",
     "fr": "Régulateur de Tension Automatique Inventory Management Stock Planning Guide",
     "ar": "دليل إدارة المخزون وتخطيط الأسهم لمنظم الجهد",
     "pt": "Regulador de Tensão Automático Inventory Management Stock Planning Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Inventory Management Stock Planning Guide. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR库存管理库存规划指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Inventory Management Stock Planning Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un plan de stock de AVR YOKE evita faltantes ante variaciones de 160 a 280 V y reduce las fallas que causan cerca del 23 % del tiempo inactivo.",
     "fr": "Comprehensive guide covering AVR Inventory Management Stock Planning Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Inventory Management Stock Planning Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Inventory Management Stock Planning Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR库存管理库存规划指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer una consulta gratuita.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>\n<p><strong>¿Cuánta capacidad extra debo planificar al reponer el inventario de AVR?</strong>  dimensione cada unidad con al menos un 30 % de capacidad adicional sobre la carga pico medida, es decir un factor de 1,3, para cubrir corrientes de arranque y expansión futura. El error más común es elegir un modelo justo a la carga máxima, sin margen; conviene mantener stock de modelos holgados.</p>\n<p><strong>¿Qué datos justifican mantener inventario de AVR?</strong> Según el informe IEA 2024 Electricity Report, las fallas por tensión representan cerca del 23 % del tiempo de inactividad no planificado en la fabricación, y un solo incidente puede costar de 5 a 20 veces el costo anual de protección. Contar con AVR en stock reduce ese tiempo de inactividad.</p>\n<p><strong>¿Cómo verifico la necesidad de stock antes de comprar?</strong> Realice una auditoría de calidad de tensión con un equipo conforme a IEC 61000-4-30 y registre los eventos durante al menos 7 días. Los AVR YOKE corrigen con precisión de ±2 % a ±5 % y tiempos de respuesta de 10 a 500 ms; en instalaciones trifásicas, verifique el equilibrio de fases.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل إدارة المخزون وتخطيط الأسهم لمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils adaptés à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Inventory Management Stock Planning Guia». Consulte a versão em inglês para os detalhes técnicos completos.",
