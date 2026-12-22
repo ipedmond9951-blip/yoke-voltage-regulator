@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Water Pumping Systems: Reliable Water Supply",
     "zh": "水泵系统稳压器：可靠供水",
-    "es": "Regulador de Voltaje Automático for Water Pumping Systems: Reliable Water Supply",
+    "es": "AVR para Bombas de Agua: Regulador de Voltaje Confiable",
     "fr": "Régulateur de Tension Automatique for Water Pumping Systems: Reliable Water Supply",
     "ar": "منظم الجهد التلقائي لأنظمة ضخ المياه: إمداد مياه موثوق",
     "pt": "Regulador de Tensão Automático for Water Pumping Systems: Reliable Water Supply",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Water pumps are prone to voltage damage, especially in rural areas with unstable grids. Learn how AVR ensures reliable water pumping for communities and farms.",
     "zh": "水泵容易受到电压损坏，特别是在电网不稳定的农村地区。了解稳压器如何确保社区和农场的可靠水泵运行。",
-    "es": "Regulador de Voltaje Automático for Water Pumping Systems: Reliable Water Supply - Guía completa con análisis experto y orientación práctica",
+    "es": "Las bombas de agua sufren daños por voltaje, sobre todo en zonas rurales con redes inestables. El AVR de YOKE garantiza un bombeo confiable y continuo.",
     "fr": "Régulateur de Tension Automatique for Water Pumping Systems: Reliable Water Supply - Guide complet avec analyse experte et conseils pratiques",
     "ar": "منظم الجهد التلقائي for Water Pumping Systems: Reliable Water Supply - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Regulador de Tensão Automático for Water Pumping Systems: Reliable Water Supply - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是水泵系统稳压器：可靠供水的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Contestamos las dudas más comunes sobre el uso de un AVR en sistemas de bombeo de agua. Para su proyecto, nuestra ingeniería ofrece consulta gratuita.</p><strong>¿Qué modelo de AVR de YOKE conviene para bombas de agua?</strong><p>Para cargas de bombas de agua recomendamos la familia SVC (SVC-3000VA, TND-SVC-3000VA y SVC-10KVA), con rango de entrada de 140-260 V, precisión de salida de ±2% a ±3% y respuesta menor a un segundo. Seleccione una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada.</p><strong>¿Cómo debo instalar el AVR para evitar fallas?</strong><p>Monte el AVR en una zona ventilada con 30 cm de espacio libre por cada lado, lejos del sol directo y de recintos cerrados. Úselo en un circuito dedicado, con puesta a tierra inferior a 5 ohmios según los códigos locales, y evite ambientes superiores a 40 °C para no acortar la vida útil de los componentes.</p><strong>¿Qué certificaciones respaldan los AVR de YOKE?</strong><p>Los equipos cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y se entregan con certificados de ensayo de tipo y garantía internacional de un año. Para Norteamérica y Corea del Sur pueden gestionarse las certificaciones UL y KC según el proyecto.</p><strong>¿Por qué una bomba de agua se daña por el voltaje?</strong><p>Las caídas de voltaje hacen que los equipos consuman más corriente, lo que provoca sobrecalentamiento y fallas prematuras, mientras que los picos pueden destruir componentes de inmediato. Un AVR de YOKE mantiene el voltaje estable cuando la entrada oscila entre 160 V y 280 V, con precisión de ±2% a ±5%, protegiendo el motor de la bomba.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لأنظمة ضخ المياه: إمداد مياه موثوق». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Water Pumping Systems: Reliable Water Supply». Consulte a versão em inglês para os detalhes técnicos completos.",

@@ -16,71 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-for-solar-power-systems",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-surveillance-systems",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-telecom-towers",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-traffic-systems",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-ups-systems",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-for-water-pumping-systems",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-for-welding-equipment",
       "fails": [
         "desc-english-residue",
@@ -29844,8 +29779,50 @@
       "status": "done",
       "geo": "pass",
       "at": "2026-12-21"
+    },
+    {
+      "slug": "avr-for-solar-power-systems",
+      "lang": "es",
+      "status": "done",
+      "geo": "pass",
+      "at": "2026-12-21"
+    },
+    {
+      "slug": "avr-for-surveillance-systems",
+      "lang": "es",
+      "status": "done",
+      "geo": "pass",
+      "at": "2026-12-21"
+    },
+    {
+      "slug": "avr-for-telecom-towers",
+      "lang": "es",
+      "status": "done",
+      "geo": "pass",
+      "at": "2026-12-21"
+    },
+    {
+      "slug": "avr-for-traffic-systems",
+      "lang": "es",
+      "status": "done",
+      "geo": "pass",
+      "at": "2026-12-21"
+    },
+    {
+      "slug": "avr-for-ups-systems",
+      "lang": "es",
+      "status": "done",
+      "geo": "pass",
+      "at": "2026-12-21"
+    },
+    {
+      "slug": "avr-for-water-pumping-systems",
+      "lang": "es",
+      "status": "done",
+      "geo": "pass",
+      "at": "2026-12-21"
     }
   ],
-  "last_run": "2026-12-21 es: remediated 3 articles (avr-for-medical-imaging, avr-for-printing-packaging-industry, avr-for-pump-systems); closed out 6 stale-pass head items (avr-for-generator-sets, avr-for-hvac-systems, avr-for-industrial-motors-compressors, avr-for-inverters, avr-for-laboratory-equipment, avr-for-laser-cutting); all moved to done (geo:pass); pending 2641->2632",
-  "lastRunNote": "2026-12-21 es: remediated 3 articles (avr-for-medical-imaging, avr-for-printing-packaging-industry, avr-for-pump-systems); closed out 6 stale-pass head items (avr-for-generator-sets, avr-for-hvac-systems, avr-for-industrial-motors-compressors, avr-for-inverters, avr-for-laboratory-equipment, avr-for-laser-cutting); all moved to done (geo:pass); pending 2641->2632"
+  "last_run": "2026-12-21",
+  "lastRunNote": "es: committed 3 remediated articles verified pass (avr-for-traffic-systems, avr-for-ups-systems, avr-for-water-pumping-systems) + closed out 3 stale-pass head items verified pass (avr-for-solar-power-systems, avr-for-surveillance-systems, avr-for-telecom-towers); all 6 moved to done (geo:pass); pending 2632->2626"
 }

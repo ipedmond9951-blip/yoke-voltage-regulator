@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Traffic Signal Systems: Road Safety Protection",
     "zh": "交通信号系统AVR：道路安全保护",
-    "es": "Regulador de Voltaje Automático for Traffic Signal Systems: Road Seguridad Protección",
+    "es": "AVR para Semáforos: Regulador de Voltaje y Seguridad Vial",
     "fr": "Régulateur de Tension Automatique for Traffic Signal Systems: Road Sécurité Protection",
     "ar": "منظم الجهد التلقائي لأنظمة إشارات المرور: حماية سلامة الطرق",
     "pt": "Regulador de Tensão Automático for Traffic Signal Systems: Road Segurança Proteção",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Traffic Signal Systems: Road Safety Protection. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖交通信号系统AVR：道路安全保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Traffic Signal Systems: Road Safety Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El AVR de YOKE estabiliza los semáforos cuando la red oscila entre 160 y 280 V, protege la seguridad vial y reduce el tiempo de inactividad.",
     "fr": "Comprehensive guide covering AVR for Traffic Signal Systems: Road Safety Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Traffic Signal Systems: Road Safety Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Traffic Signal Systems: Road Safety Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是交通信号系统AVR：道路安全保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación, respondemos a las preguntas más frecuentes de nuestros clientes. Para orientación específica de cada proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<p>Resolvemos las dudas más frecuentes sobre el uso de un AVR en sistemas de semáforos. Para casos específicos, nuestro equipo de ingeniería ofrece consulta gratuita.</p><strong>¿Qué modelo de AVR de YOKE conviene para sistemas de semáforos?</strong><p>Para cargas de sistemas de semáforos recomendamos la familia SVC (SVC-3000VA, TND-SVC-3000VA y SVC-10KVA), con rango de entrada de 140-260 V, precisión de salida de ±2% a ±3% y respuesta menor a un segundo. Seleccione una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada.</p><strong>¿Cómo debo instalar el AVR para evitar fallas?</strong><p>Monte el AVR en una zona ventilada con 30 cm de espacio libre por cada lado, lejos del sol directo y de recintos cerrados. Úselo en un circuito dedicado, con puesta a tierra inferior a 5 ohmios según los códigos locales, y evite ambientes superiores a 40 °C para no acortar la vida útil de los componentes.</p><strong>¿Qué certificaciones respaldan los AVR de YOKE?</strong><p>Los equipos cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y se entregan con certificados de ensayo de tipo y garantía internacional de un año. Para Norteamérica y Corea del Sur pueden gestionarse las certificaciones UL y KC según el proyecto.</p><strong>¿Conviene más un AVR o un UPS?</strong><p>Un AVR mantiene una estabilización sostenida del voltaje con eficiencia superior al 95% y vida útil de 10-15 años, a un costo total entre un 30% y un 50% menor que un UPS, cuya autonomía suele ser de 5 a 30 minutos. En cargas críticas combine un AVR como capa primaria con un UPS pequeño frente a cortes instantáneos.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لأنظمة إشارات المرور: حماية سلامة الطرق». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Traffic Signal Systems: Road Segurança Proteção». Consulte a versão em inglês para os detalhes técnicos completos.",
