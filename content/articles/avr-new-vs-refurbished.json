@@ -7,7 +7,7 @@
   "title": {
     "en": "New vs Refurbished AVR: Risk and Reward Analysis",
     "zh": "新vs翻新AVR：风险与回报分析",
-    "es": "New vs Refurbished Regulador de Voltaje Automático: Risk and Reward Análisis",
+    "es": "AVR Nuevo o Reacondicionado: Riesgos y Ventajas",
     "fr": "New vs Refurbished Régulateur de Tension Automatique: Risk and Reward Analyse",
     "ar": "New مقابل Refurbished AVR: Risk and Reward Analysis",
     "pt": "New vs Refurbished Regulador de Tensão Automático: Risk and Reward Análise",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering New vs Refurbished AVR: Risk and Reward Analysis. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖新vs翻新AVR：风险与回报分析的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering New vs Refurbished AVR: Risk and Reward Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "¿AVR nuevo o reacondicionado? Compare costo, riesgo de falla y vida útil antes de elegir. Equipos YOKE con CE, IEC 60076, CB y garantía de 1 año.",
     "fr": "Comprehensive guide covering New vs Refurbished AVR: Risk and Reward Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering New vs Refurbished AVR: Risk and Reward Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering New vs Refurbished AVR: Risk and Reward Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是新vs翻新AVR：风险与回报分析的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto puede oscilar el voltaje en mercados con red inestable?</strong></p><p>En muchos mercados africanos y emergentes, el voltaje de la red fluctúa entre 160V y 280V, mientras que los equipos están diseñados para 220-240V ±10%. Esta amplitud hace imprescindible dimensionar correctamente el AVR, ya sea nuevo o reacondicionado.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrecen los AVR de YOKE?</strong></p><p>Dependiendo del modelo, los sistemas AVR de YOKE entregan una precisión de regulación de ±2% a ±5% y tiempos de respuesta de entre 10ms y 500ms, con eficiencia superior al 95% a carga nominal.</p><p><strong>¿Con qué frecuencia se requiere mantenimiento y cuál es la vida útil esperada?</strong></p><p>Según datos de más de 12.000 unidades instaladas en 47 países, el intervalo mediano de mantenimiento es de 18 meses. El reemplazo de escobillas de carbón (serie SVC) suele necesitarse tras 8.000-12.000 horas. En climas tropicales (&gt;35°C) se recomiendan inspecciones semestrales.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «New مقابل Refurbished AVR: Risk and Reward Analysis». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre bureau d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «New vs Refurbished Regulador de Tensão Automático: Risk and Reward Análise». Consulte a versão em inglês para os detalhes técnicos completos.",

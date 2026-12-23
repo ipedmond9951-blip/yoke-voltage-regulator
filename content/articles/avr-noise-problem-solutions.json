@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Noise Problems: Buzzing Humming Solutions",
     "zh": "AVR噪音问题：嗡嗡声解决方案",
-    "es": "Regulador de Voltaje Automático Noise Problems: Buzzing Humming Solutions",
+    "es": "AVR: Soluciones al Zumbido y al Ronquido Eléctrico",
     "fr": "Régulateur de Tension Automatique Noise Problems: Buzzing Humming Solutions",
     "ar": "مشاكل ضوضاء منظم الجهد: حلول الطنين والدندنة",
     "pt": "Regulador de Tensão Automático Noise Problems: Buzzing Humming Solutions",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Noise Problems: Buzzing Humming Solutions. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR噪音问题：嗡嗡声解决方案的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Noise Problems: Buzzing Humming Solutions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El zumbido en un AVR indica vibración del núcleo o holgura mecánica. Diagnostique y corrija. YOKE: precisión ±2%, respuesta <1s, eficiencia >95%.",
     "fr": "Comprehensive guide covering AVR Noise Problems: Buzzing Humming Solutions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Noise Problems: Buzzing Humming Solutions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Noise Problems: Buzzing Humming Solutions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR噪音问题：嗡嗡声解决方案的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué provoca el zumbido o ronquido en un regulador automático de voltaje?</strong></p><p>El zumbido suele originarse por vibración del núcleo magnético, holgura en laminaciones o desajuste del entrehierro. En redes que oscilan entre 160V y 280V, estos efectos se intensifican al operar cerca del límite superior del rango de entrada.</p><p><strong>¿Cómo influye la precisión del AVR en el nivel de ruido?</strong></p><p>Una mayor precisión reduce las correcciones frecuentes del autotransformador. Los AVR de YOKE operan con ±2% a ±5% de precisión y 10ms a 500ms de respuesta, minimizando la actividad mecánica y el ruido asociado.</p><p><strong>¿Es normal un ruido mayor cerca de la carga nominal?</strong></p><p>Un incremento moderado es esperado. La serie SVC alcanza >95% de eficiencia y la TND 97% bajo carga nominal. Si el ruido es excesivo, verifique el balanceo de fases y la sujeción de los tornillos del núcleo.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «مشاكل ضوضاء منظم الجهد: حلول الطنين والدندنة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un conseil propre à votre projet, notre bureau d'études est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Noise Problems: Buzzing Humming Solutions». Consulte a versão em inglês para os detalhes técnicos completos.",
