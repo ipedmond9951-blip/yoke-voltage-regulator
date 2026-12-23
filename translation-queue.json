@@ -16,123 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-input-voltage-range-explained",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-installation-mistakes-to-avoid",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-insurance-coverage-guide",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-insurance-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-insurance-premium-savings",
-      "fails": [
-        "desc-length-out-of-band"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-inventory-management",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-iot-monitoring-systems",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-iso9001-manufacturer-guide",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-lead-time-reduction",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-leasing-financing-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-legal-compliance-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-life-expectancy-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-linkedin-b2b-marketing",
       "fails": [
         "desc-length-out-of-band",
@@ -29711,8 +29594,80 @@
       "slug": "avr-infrastructure-growth",
       "status": "done",
       "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-input-voltage-range-explained",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-installation-mistakes-to-avoid",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-insurance-coverage-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-insurance-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-insurance-premium-savings",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-inventory-management",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-iot-monitoring-systems",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-iso9001-manufacturer-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-lead-time-reduction",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-leasing-financing-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-legal-compliance-guide",
+      "status": "done",
+      "result": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-life-expectancy-guide",
+      "status": "done",
+      "result": "geo:pass"
     }
   ],
   "last_run": "2026-12-22",
-  "lastRunNote": "es: closed 3 head stale-pass (hot-climate, india-manufacturing, indicator-light: gate exit0, content committed 260e005/pushed) and remediated next 3 (industrial-automation, industry-regulations, infrastructure-growth: es title/desc rebuilt, direct-answer intro, faq>=3 structured Q&A; all geo_check exit0). Content committed 95b31dd & pushed; stray .bak_geo untracked (f136a46). pending 2608->2602, done 191->197."
+  "lastRunNote": "es: advanced queue pointer past 12 leading gate-pass tasks (geo_check exit0 each) and stopped at first failing (avr-linkedin-b2b-marketing). 3 of them remediated THIS run (avr-leasing-financing-guide, avr-legal-compliance-guide, avr-life-expectancy-guide: rebuilt pure-Spanish title<=60, desc 135-155, 4 structured <strong>?...</strong> FAQ each grounded in existing body facts; bodies already clean Spanish, untouched). Other 9 were stale-pass already committed in prior runs. Content committed 49f16f7 & pushed. pending 2602->2590, done 197->209."
 }
