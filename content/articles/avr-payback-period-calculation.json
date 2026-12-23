@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Payback Period: How Long to Recover Investment",
     "zh": "AVR回收期：多长时间收回投资",
-    "es": "Regulador de Voltaje Automático Payback Period: How Long to Recover Investment",
+    "es": "Periodo de Recuperación de un AVR: Cuándo se Amortiza",
     "fr": "Régulateur de Tension Automatique Payback Period: How Long to Recover Investment",
     "ar": "فترة استرداد منظم الجهد: كم المدة لاسترداد الاستثمار",
     "pt": "Regulador de Tensão Automático Payback Period: How Long to Recover Investment",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Payback Period: How Long to Recover Investment. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR回收期：多长时间收回投资的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Payback Period: How Long to Recover Investment. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Calcule el periodo de recuperación de un AVR: con 8.500 USD de pérdidas mensuales evitadas, el sistema puede amortizarse en unos cuatro meses.",
     "fr": "Comprehensive guide covering AVR Payback Period: How Long to Recover Investment. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Payback Period: How Long to Recover Investment. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Payback Period: How Long to Recover Investment. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR回收期：多长时间收回投资的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación presentamos respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos a continuación las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿En cuánto tiempo se recupera la inversión en un AVR?</strong></p><p>En el caso de una fábrica textil en Lagos, Nigeria, tras instalar un estabilizador trifásico YOKE SVC-50KVA, el sistema se amortizó en cuatro meses gracias a la reducción del tiempo de inactividad y a las mejoras de calidad.</p><p><strong>¿Cuánto cuestan las fallas relacionadas con el voltaje?</strong></p><p>Los fallos de equipos por voltaje representan alrededor del 23% de todo el tiempo de inactividad no planificado, con costes medios por hora que van desde 10.000 USD en entornos comerciales ligeros hasta más de 250.000 USD en plantas de semiconductores.</p><p><strong>¿Cómo se compara el coste de un fallo con el de la protección?</strong></p><p>Un solo incidente de falla de equipo provocado por el voltaje puede costar entre 5 y 20 veces el coste anual de la protección con AVR, por lo que el coste de la protección siempre es menor que el coste de un fallo.</p><p><strong>¿Qué vida útil y coste total de propiedad ofrece un AVR?</strong></p><p>Los sistemas AVR de YOKE aportan una vida útil operativa de 10 a 15 años y un coste total de propiedad entre un 30% y un 50% inferior al de soluciones UPS equivalentes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «فترة استرداد منظم الجهد: كم المدة لاسترداد الاستثمار». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Payback Period: How Long to Recover Investment». Consulte a versão em inglês para os detalhes técnicos completos.",

@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Output Voltage Accuracy: 2% vs 5% Explained",
     "zh": "AVR输出电压精度：正负2% vs 正负5%详解",
-    "es": "Regulador de Voltaje Automático Output Voltage Accuracy: 2% vs 5% Explained",
+    "es": "Exactitud del Voltaje de Salida del AVR: 2% frente a 5%",
     "fr": "Régulateur de Tension Automatique Output Voltage Accuracy: 2% vs 5% Explained",
     "ar": "دقة خرج جهد منظم الجهد: شرح 2% مقابل 5%",
     "pt": "Regulador de Tensão Automático Output Voltage Accuracy: 2% vs 5% Explained",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Output Voltage Accuracy: 2% vs 5% Explained. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR输出电压精度：正负2% vs 正负5%详解的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Output Voltage Accuracy: 2% vs 5% Explained. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Aprenda cómo la exactitud de salida del AVR (2% frente a 5%) protege sus equipos: precisión regulada, respuesta de 10 a 500 ms y normas IEC 60076 y CE.",
     "fr": "Comprehensive guide covering AVR Output Voltage Accuracy: 2% vs 5% Explained. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Output Voltage Accuracy: 2% vs 5% Explained. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Output Voltage Accuracy: 2% vs 5% Explained. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR输出电压精度：正负2% vs 正负5%详解的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos a continuación las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué significa la exactitud de salida de ±2% frente a ±5% en un AVR?</strong></p><p>Los sistemas AVR de YOKE regulan con una precisión de ±2% a ±5% según el modelo sobre un voltaje nominal de 220-240V; en la práctica, las series SVC y TND ofrecen una precisión de salida de ±2% a ±3%.</p><p><strong>¿Cuánto tarda un AVR en corregir una variación de voltaje?</strong></p><p>Los tiempos de respuesta van de 10 ms a 500 ms. La serie SVC responde en menos de un segundo y la serie TND en menos de 0,5 segundos, con una eficiencia superior al 95% a carga nominal.</p><p><strong>¿Qué normas respaldan la exactitud del AVR de YOKE?</strong></p><p>Los productos cumplen IEC 60076, IEEE C57.13, la conformidad CE y el Esquema CB. Cada unidad se envía con certificados completos de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de un año.</p><p><strong>¿Por qué importa la exactitud frente a una red inestable?</strong></p><p>Porque en muchos mercados africanos el voltaje de red oscila entre 160V y 280V cuando el nominal es de 220-240V, mientras que los equipos están diseñados para 220-240V ± 10%. Una regulación precisa mantiene la salida dentro de esa tolerancia.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دقة خرج جهد منظم الجهد: شرح 2% مقابل 5%». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Output Voltage Accuracy: 2% vs 5% Explained». Consulte a versão em inglês para os detalhes técnicos completos.",

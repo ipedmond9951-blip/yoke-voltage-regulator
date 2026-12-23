@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Overheating: Causes and Solutions",
     "zh": "AVR过热：原因和解决方案",
-    "es": "Regulador de Voltaje Automático Overheating: Causes and Solutions",
+    "es": "Sobrecalentamiento del AVR: Causas y Soluciones",
     "fr": "Régulateur de Tension Automatique Overheating: Causes and Solutions",
     "ar": "ارتفاع حرارة منظم الجهد: الأسباب والحلول",
     "pt": "Regulador de Tensão Automático Overheating: Causes and Solutions",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Overheating: Causes and Solutions. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR过热：原因和解决方案的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Overheating: Causes and Solutions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Detecte las causas del sobrecalentamiento del AVR, como picos de corriente y mala ventilación, y aplique soluciones con regulación de ±2% a ±5%.",
     "fr": "Comprehensive guide covering AVR Overheating: Causes and Solutions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Overheating: Causes and Solutions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Overheating: Causes and Solutions. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR过热：原因和解决方案的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos a continuación las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué provoca el sobrecalentamiento de los equipos y del AVR?</strong></p><p>Las caídas de tensión hacen que los equipos consuman una corriente más alta, lo que provoca sobrecalentamiento y fallos prematuros. El voltaje de entrada en muchos mercados oscila con regularidad entre 160V y 280V frente a un nominal de 220-240V.</p><p><strong>¿Cómo evitar el sobrecalentamiento durante la instalación?</strong></p><p>Monte el AVR en una zona bien ventilada con un espacio libre mínimo de 30 cm, nunca bajo la luz solar directa ni en espacios cerrados sin flujo de aire, y conéctelo a un circuito dedicado. Las temperaturas ambientales superiores a 40°C reducen la vida útil de los componentes.</p><p><strong>¿Qué eficiencia térmica aportan los AVR de YOKE?</strong></p><p>La serie SVC alcanza una eficiencia superior al 95% y la serie TND llega al 97%. Las pérdidas en reposo se minimizan mediante circuitos de control inteligentes que reducen el consumo en espera a menos de 5W.</p><p><strong>¿Cada cuánto conviene programar el mantenimiento?</strong></p><p>Con base en más de 12.000 unidades instaladas en 47 países, el intervalo mediano es de 18 meses; el reemplazo de las escobillas de carbono (serie SVC) suele ser necesario tras 8.000-12.000 horas de funcionamiento.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «ارتفاع حرارة منظم الجهد: الأسباب والحلول». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Overheating: Causes and Solutions». Consulte a versão em inglês para os detalhes técnicos completos.",
