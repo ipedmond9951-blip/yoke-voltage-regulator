@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Lead Time Reduction Delivery Guide",
     "zh": "AVR交货期缩短配送指南",
-    "es": "Regulador de Voltaje Automático Lead Time Reduction Delivery Guía",
+    "es": "AVR para Reducir Tiempos de Entrega y Paradas",
     "fr": "Régulateur de Tension Automatique Lead Time Reduction Delivery Guide",
     "ar": "دليل تقليل وقت التسليم وتسليم منظم الجهد",
     "pt": "Regulador de Tensão Automático Lead Time Reduction Delivery Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Lead Time Reduction Delivery Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR交货期缩短配送指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Lead Time Reduction Delivery Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Asegura tensión estable con el AVR YOKE en cada etapa: precisión ±2%, respuesta de 10ms a 500ms y familias SVC, TND y 10KVA, eficiencia sobre el 95%.",
     "fr": "Comprehensive guide covering AVR Lead Time Reduction Delivery Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Lead Time Reduction Delivery Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Lead Time Reduction Delivery Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR交货期缩短配送指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Respondemos las preguntas más frecuentes sobre el suministro y la puesta en marcha de un AVR. Para tu proyecto, nuestro equipo de ingeniería ofrece una consultoría sin costo.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué familias de AVR ofrece YOKE para distintos perfiles de carga?</strong></p><p>La gama incluye SVC-3000VA, TND-SVC-3000VA y SVC-10KVA, cada uno pensado para cargas y entornos específicos, con precisión de ±2% a ±3% y eficiencia superior al 95%.</p><p><strong>¿Qué factores acortan la puesta en marcha?</strong></p><p>Prever un circuito dedicado, una ventilación con holgura mínima de 30cm, la puesta a tierra conforme a la normativa local y el equilibrio de las tres fases permite una instalación rápida y segura.</p><p><strong>¿Cómo se valida la protección al recibir el equipo?</strong></p><p>Mide la tensión de salida en varios tomacorrientes y documenta los eventos con equipos conformes a IEC 61000-4-30 durante al menos 7 días; el AVR mantiene una precisión de ±2% frente a variaciones de 160 a 280V.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل تقليل وقت التسليم وتسليم منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Lead Time Reduction Delivery Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

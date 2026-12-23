@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR ISO9001 Manufacturer Guide",
     "zh": "AVR ISO9001制造商指南",
-    "es": "Regulador de Voltaje Automático ISO9001 Fabricante Guía",
+    "es": "AVR de Fabricante con Control de Calidad ISO9001",
     "fr": "Régulateur de Tension Automatique ISO9001 Fabricant Guide",
     "ar": "منظم الجهد التلقائي ISO9001 المصنع دليل",
     "pt": "Regulador de Tensão Automático ISO9001 Fabricante Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR ISO9001 Manufacturer Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR ISO9001制造商指南的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático ISO9001 Fabricante Guía. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Conoce cómo elegir un AVR de fabricación controlada: familias SVC-3000VA, TND y SVC-10KVA, precisión ±2%, eficiencia sobre el 95% y normas IEC.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique ISO9001 Fabricant Guide. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي ISO9001 المصنع دليل. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático ISO9001 Fabricante Guia. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR ISO9001制造商指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Estas son las preguntas más habituales al elegir un AVR de fabricación controlada. Para tu caso, nuestro equipo de ingeniería ofrece una consultoría sin costo.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué especificaciones técnicas revisar en un AVR?</strong></p><p>Verifica el rango de tensión de entrada (normalmente 140 a 260V o 150 a 250V en unidades monofásicas), la precisión de salida (±2% a ±3% según la serie), el tiempo de respuesta (menos de 1 segundo en SVC y menos de 0,5 en TND) y una eficiencia superior al 95%.</p><p><strong>¿Cómo se controla la calidad durante la fabricación?</strong></p><p>Un fabricante serio define perfiles de carga y condiciones ambientales para cada modelo de la familia, entre ellos SVC-3000VA, TND-SVC-3000VA y SVC-10KVA, y documenta cada etapa del proceso bajo un sistema de gestión de calidad.</p><p><strong>¿Qué medición respalda el desempeño del equipo?</strong></p><p>Una auditoría de calidad con equipos conformes a IEC 61000-4-30 registra los eventos de tensión y confirma que el AVR mantiene la salida estable cuando la red oscila entre 160V y 280V.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي ISO9001 المصنع دليل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático ISO9001 Fabricante Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

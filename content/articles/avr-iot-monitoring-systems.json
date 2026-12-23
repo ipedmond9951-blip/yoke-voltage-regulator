@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR with IoT Monitoring: Remote Management",
     "zh": "带IoT监控的AVR：远程管理",
-    "es": "Regulador de Voltaje Automático with IoT Monitoring: Remote Management",
+    "es": "AVR YOKE con Monitoreo Remoto IoT y Control Central",
     "fr": "Régulateur de Tension Automatique with IoT Monitoring: Remote Management",
     "ar": "منظم الجهد مع مراقبة إنترنت الأشياء: الإدارة عن بعد",
     "pt": "Regulador de Tensão Automático with IoT Monitoring: Remote Management",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR with IoT Monitoring: Remote Management. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖带IoT监控的AVR：远程管理的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR with IoT Monitoring: Remote Management. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Monitorea tu AVR YOKE en remoto y registra la calidad de la red con IEC 61000-4-30 durante 7 días, ante variaciones de 160 a 280V con precisión ±2%.",
     "fr": "Comprehensive guide covering AVR with IoT Monitoring: Remote Management. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR with IoT Monitoring: Remote Management. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR with IoT Monitoring: Remote Management. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是带IoT监控的AVR：远程管理的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer una consulta gratuita.</p>",
+        "es": "<p>Resolvemos las dudas más frecuentes sobre el monitoreo remoto de un AVR. Para tu proyecto, nuestro equipo de ingeniería ofrece una consultoría sin costo.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué ventaja aporta el monitoreo remoto IoT en un AVR?</strong></p><p>Permite seguir la tensión de entrada y de salida desde una ubicación central, de modo que ante una red que oscila entre 160V y 280V el equipo entrega una salida estable con precisión de ±2% y un tiempo de respuesta de 10ms a 500ms.</p><p><strong>¿Cada cuánto se debe auditar la calidad de la red?</strong></p><p>Conviene realizar una auditoría con equipos conformes a IEC 61000-4-30 y registrar todos los eventos de tensión durante al menos 7 días, para capturar los ciclos operativos de la semana.</p><p><strong>¿Qué modelos de AVR admiten funciones de monitoreo?</strong></p><p>La familia de YOKE incluye SVC-3000VA, TND-SVC-3000VA y SVC-10KVA, con una eficiencia superior al 95% en carga nominal y precisión de salida de ±2% a ±3% según la serie.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد مع مراقبة إنترنت الأشياء: الإدارة عن بعد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático with IoT Monitoring: Remote Management». Consulte a versão em inglês para os detalhes técnicos completos.",
