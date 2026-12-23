@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Load Capacity: Continuous vs Peak Load Ratings",
     "zh": "AVR负载容量：连续vs峰值负载额定值",
-    "es": "Regulador de Voltaje Automático Load Capacidad: Continuous vs Peak Load Ratings",
+    "es": "Capacidad de Carga del AVR: Potencia Continua y de Pico",
     "fr": "Régulateur de Tension Automatique Load Capacity: Continuous vs Peak Load Ratings",
     "ar": "سعة حمل منظم الجهد: تصنيفات الحمل المستمر مقابل الذروة",
     "pt": "Regulador de Tensão Automático Load Capacity: Continuous vs Peak Load Ratings",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Load Capacity: Continuous vs Peak Load Ratings. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR负载容量：连续vs峰值负载额定值的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Load Capacity: Continuous vs Peak Load Ratings. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Cómo dimensionar la capacidad de carga de un regulador automático de voltaje YOKE: potencia continua, sobrecarga de pico y margen de seguridad.",
     "fr": "Comprehensive guide covering AVR Load Capacity: Continuous vs Peak Load Ratings. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Load Capacity: Continuous vs Peak Load Ratings. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Load Capacity: Continuous vs Peak Load Ratings. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR负载容量：连续vs峰值负载额定值的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación respondemos a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Reunimos las dudas más habituales sobre la capacidad de carga y el dimensionado de un AVR en redes con fluctuaciones fuertes.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de entrada cubre un AVR de YOKE?</strong></p><p>El YOKE SVC-50KVA trabaja con un rango de entrada de 140-260 V en una red nominal de 220-240 V, donde el voltaje puede oscilar entre 160 V y 280 V en mercados africanos y emergentes.</p><p><strong>¿Con qué precisión responde ante caídas y picos de carga?</strong></p><p>La serie ofrece una precisión de salida de ±2 %, suficiente para mantener la producción estable: en el caso de Lagos la regulación redujo los eventos de voltaje que afectaban a la línea en un 97 %.</p><p><strong>¿Cada cuánto exige mantenimiento un AVR bien instalado?</strong></p><p>El intervalo mediano de servicio es de 18 meses, la mayoría del mantenimiento preventivo toma menos de 90 minutos, y el recambio de escobillas de carbón (serie SVC) suele hacerse tras 8.000-12.000 horas de operación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «سعة حمل منظم الجهد: تصنيفات الحمل المستمر مقابل الذروة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un conseil spécifique à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Load Capacity: Continuous vs Peak Load Ratings». Consulte a versão em inglês para os detalhes técnicos completos.",

@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Maintenance Cost Analysis: Is Regular Servicing...",
     "zh": "稳压器维护成本分析：定期维护值得吗？",
-    "es": "AVR Maintenance Cost Analysis: Is Regular Servicing Worth It?",
+    "es": "Costo de Mantenimiento AVR: ¿Conviene el Servicio Regular?",
     "fr": "AVR Maintenance Cost Analysis: Is Regular Servicing Worth It?",
     "ar": "تحليل تكلفة صيانة منظم الجهد: هل الصيانة الدورية...",
     "pt": "AVR Maintenance Cost Analysis: Is Regular Servicing Worth It?",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Break down the true cost of AVR maintenance vs replacement. Learn when to service and when to replace your voltage regulator for maximum cost efficiency.",
     "zh": "分解稳压器维护与更换的真实成本。了解何时需要维护以及何时更换稳压器以获得最大成本效益。",
-    "es": "AVR Maintenance Cost Analysis: Is Regular Servicing Worth It? - Guía completa con análisis experto y orientación práctica",
+    "es": "Costo de mantenimiento del regulador YOKE frente a reemplazo: cuándo dar servicio, cada cuánto conviene y qué factores determinan el ahorro real.",
     "fr": "AVR Maintenance Cost Analysis: Is Regular Servicing Worth It? - Guide complet avec analyse experte et conseils pratiques",
     "ar": "AVR Maintenance Cost Analysis: Is Regular Servicing Worth It? - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "AVR Maintenance Cost Analysis: Is Regular Servicing Worth It? - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是稳压器维护成本分析：定期维护值得吗？的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación respondemos a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Estas preguntas ayudan a decidir si conviene dar servicio o reemplazar el regulador, con datos tomados del propio artículo.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuál es el intervalo medio de mantenimiento de un AVR YOKE?</strong></p><p>Para los sistemas correctamente instalados el intervalo mediano es de 18 meses y la mayor parte del mantenimiento preventivo requiere menos de 90 minutos por sesión; las escobillas de carbón (serie SVC) se cambian tras 8.000-12.000 horas de operación.</p><p><strong>¿Cuándo conviene pasar a inspecciones semestrales?</strong></p><p>Las instalaciones en climas tropicales con temperatura ambiente superior a 35 °C o en entornos industriales con mucho polvo deberían plantear inspecciones semestrales en lugar de anuales.</p><p><strong>¿Qué hace rentable el servicio frente al reemplazo?</strong></p><p>Un AVR ahorra entre el 3 % y el 7 % del consumo energético total y compensa su huella de carbono en 18 a 24 meses; sumado a la caída de paradas, la protección se amortiza rápido, como en el caso de Lagos, donde el sistema se pagó en 4 meses.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تحليل تكلفة صيانة منظم الجهد: هل الصيانة الدورية...». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «AVR Maintenance Cost Analysis: Is Regular Servicing Worth It?». Consulte a versão em inglês para os detalhes técnicos completos.",

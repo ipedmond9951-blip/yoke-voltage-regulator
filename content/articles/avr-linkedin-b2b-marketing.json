@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR LinkedIn B2B Marketing Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR LinkedIn B2B营销指南的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático LinkedIn B2B Marketing Guía. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Guía de marketing B2B en LinkedIn para reguladores automáticos de voltaje YOKE: cómo generar demanda y conseguir cotizaciones de exportación.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique LinkedIn B2B Marketing Guide. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي LinkedIn B2B Marketing دليل. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático LinkedIn B2B Marketing Guia. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR LinkedIn B2B营销指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Estas son las preguntas que más suelen plantear distribuidores y compradores B2B antes de incorporar reguladores automáticos de voltaje a su catálogo.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué retorno ofrecen los AVR de YOKE a quien los revende?</strong></p><p>En una planta textil de Lagos con 15 eventos de voltaje diarios, la instalación de un YOKE SVC-50KVA (entrada 140-260 V, precisión ±2 %) redujo los eventos en un 97 % y el sistema se amortizó en 4 meses gracias a menos paradas y mejor calidad.</p><p><strong>¿Qué certificaciones respaldan la venta internacional del producto?</strong></p><p>Los AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, y cada unidad incluye certificados de ensayo de tipo y una garantía internacional de 1 año; además se puede aportar certificación UL o KC según el proyecto.</p><p><strong>¿Cuánto pesa la inestabilidad de red en los clientes industriales?</strong></p><p>La Evaluación del Banco Mundial indica que caídas, picos y variaciones de frecuencia afectan a cerca del 68 % de los clientes industriales, y las fallas de voltaje suponen el 23 % del tiempo de inactividad no planificado, con costes de entre 10.000 y más de 250.000 USD por hora.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل تسويق B2B على لينكدإن لمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un conseil spécifique à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático LinkedIn B2B Marketing Guia». Consulte a versão em inglês para os detalhes técnicos completos.",
