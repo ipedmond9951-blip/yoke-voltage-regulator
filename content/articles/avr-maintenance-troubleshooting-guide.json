@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Maintenance and Troubleshooting: Complete Service Guide",
     "zh": "AVR维护和故障排除：完整服务指南",
-    "es": "Mantenimiento y solución de problemas del AVR: guía completa de servicio",
+    "es": "Mantenimiento y Solución de Problemas del AVR - YOKE",
     "fr": "Maintenance et depannage AVR: guide de service complet",
     "ar": "صيانة AVR واستكشاف الأعطال: دليل الخدمة الكامل",
     "pt": "Manutenção e solução de problemas do AVR: guia completo de serviço",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Learn essential AVR maintenance tips and troubleshooting techniques. Keep your YOKE voltage regulator running smoothly with proper care and early problem...",
     "zh": "了解基本的AVR维护技巧和故障排除技术。通过适当的护理和早期问题检测，保持您的YOKE电压调节器平稳运行。",
-    "es": "Aprenda consejos esenciales de mantenimiento del AVR y técnicas de solución de problemas. Mantenga su regulador de voltaje YOKE funcionando sin problemas.",
+    "es": "Mantenga su regulador de voltaje YOKE en óptimo estado: plan de mantenimiento preventivo, diagnóstico de fallos y criterios para saber cuándo reparar o sustituir el AVR.",
     "fr": "Apprenez les conseils essentiels de maintenance AVR et les techniques de depannage. Gardez votre regulateur de tension YOKE fonctionner sans probleme.",
     "ar": "تعلم نصائح صيانة AVR الأساسية وتقنيات استكشاف الأخطاء. حافظ على منظم الجهد YOKE الخاص بك يعمل بسلاسة.",
     "pt": "Aprenda dicas essenciais de manutenção do AVR e técnicas de solução de problemas. Mantenha seu regulador de tensão YOKE funcionando sem problemas.",
@@ -187,7 +187,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题解答。本节是AVR维护和故障排除：完整服务指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrarán respuestas a las preguntas habituales de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación, respuestas a las preguntas habituales de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece asesoría gratuita.</p><strong>¿Con qué frecuencia debe realizarse el mantenimiento preventivo de un AVR?</strong><p>Las recomendaciones del fabricante indican inspecciones trimestrales y una verificación completa del sistema una vez al año. Los equipos que reciben inspecciones semestrales y el recambio oportuno de condensadores o escobillas de carbón suelen operar de 8 a 12 años antes de una revisión mayor, frente a 4-6 años de los equipos que solo se reparan cuando fallan.</p><strong>¿Cuándo conviene sustituir el AVR en lugar de repararlo?</strong><p>Sustituya el AVR cuando supere los 8-10 años de uso diario intensivo, cuando perciba un olor a quemado persistente, cuando el voltaje de salida permanezca fuera del ±10% del valor nominal pese a los ajustes, tras daños físicos (caídas, agua, rayo) o cuando el coste acumulado de reparaciones se acerque al 50% del precio de un equipo nuevo.</p><strong>¿Qué condiciones del entorno reducen la vida útil del AVR?</strong><p>Temperaturas ambientales superiores a 40 °C aceleran el envejecimiento de los componentes; la humedad relativa por encima del 85% provoca corrosión y cortocircuitos; el polvo acumulado atrapa calor; por encima de 1000 m de altitud el rendimiento se degrada, y operar de forma continuada por encima del 80% de la capacidad acorta la vida útil. Conviene mantener un margen del 20-30%.</p><strong>¿Por qué el AVR no arranca y qué debo revisar primero?</strong><p>El fallo de arranque más habitual se resuelve comprobando la conexión del cable de alimentación. Si el problema persiste, revise el entorno de instalación y consulte al equipo técnico antes de intervenir en la electrónica interna.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «صيانة AVR واستكشاف الأعطال: دليل الخدمة الكامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas Frequentes. Esta seção resume «Manutenção e solução de problemas do AVR: guia completo de serviço». Consulte a versão em inglês para os detalhes técnicos completos.",

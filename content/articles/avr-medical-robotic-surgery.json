@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Medical Robotic Surgery Systems",
     "zh": "医疗机器人手术系统AVR",
-    "es": "Regulador de Voltaje Automático for Medical Robotic Surgery Systems",
+    "es": "AVR para Sistemas de Cirugía Robótica Médica - YOKE",
     "fr": "Régulateur de Tension Automatique for Medical Robotic Surgery Systems",
     "ar": "منظم الجهد التلقائي لأنظمة الجراحة الروبوتية الطبية",
     "pt": "Regulador de Tensão Automático for Medical Robotic Surgery Systems",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Medical Robotic Surgery Systems. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖医疗机器人手术系统AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Medical Robotic Surgery Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Proteja los sistemas de cirugía robótica ante redes inestables: precisión de regulación, respuesta sub-segundo y certificaciones internacionales para equipos médicos críticos.",
     "fr": "Comprehensive guide covering AVR for Medical Robotic Surgery Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Medical Robotic Surgery Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Medical Robotic Surgery Systems. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是医疗机器人手术系统AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrarán respuestas a las preguntas habituales de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación, respuestas a las preguntas habituales de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece asesoría gratuita.</p><strong>¿Qué riesgos plantea una red eléctrica inestable para un sistema quirúrgico robótico?</strong><p>En muchos mercados emergentes la tensión de red oscila entre 160 V y 280 V, mientras los equipos están diseñados para 220-240 V ±10%. Las caídas de tensión obligan al equipo a consumir más corriente y provocan sobrecalentamiento y fallos prematuros; las subidas de tensión pueden destruir de inmediato componentes sensibles.</p><strong>¿Qué especificaciones de AVR se recomiendan para equipos médicos críticos?</strong><p>Conviene buscar precisión de regulación de ±2% a ±5% según el modelo y tiempos de respuesta de 10 ms a 500 ms. Para cargas críticas, la recomendación es un enfoque por capas: el AVR como capa principal de estabilización, complementado por un UPS de menor tamaño para proteger las cargas más sensibles ante cortes instantáneos.</p><strong>¿Qué certificaciones deben acompañar al regulador elegido?</strong><p>Los AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y CB Scheme, y cada unidad se entrega con certificados de ensayos de tipo, informes de rutina y una garantía internacional de 1 año que cubre piezas y mano de obra.</p><strong>¿Qué dimensionamiento necesita el AVR frente a la carga total?</strong><p>El error más frecuente es dimensionar el AVR justo a la carga pico medida, sin margen para expansiones ni corrientes de arranque. Se recomienda seleccionar una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada, además de una puesta a tierra dedicada con resistencia inferior a 5 ohmios.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لأنظمة الجراحة الروبوتية الطبية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Medical Robotic Surgery Systems». Consulte a versão em inglês para os detalhes técnicos completos.",
