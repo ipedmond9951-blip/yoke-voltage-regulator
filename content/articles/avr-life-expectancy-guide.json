@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Life Expectancy: How Long Does AVR Last",
     "zh": "AVR预期寿命：AVR能用多久",
-    "es": "Regulador de Voltaje Automático Life Expectancy: How Long Does Regulador de Voltaje Automático Last",
+    "es": "Vida Útil del AVR YOKE: ¿Cuánto Dura un Estabilizador?",
     "fr": "Régulateur de Tension Automatique Life Expectancy: How Long Does Régulateur de Tension Automatique Last",
     "ar": "العمر الافتراضي لمنظم الجهد: كم يستمر منظم الجهد",
     "pt": "Regulador de Tensão Automático Life Expectancy: How Long Does Regulador de Tensão Automático Last",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Life Expectancy: How Long Does AVR Last. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR预期寿命：AVR能用多久的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Life Expectancy: How Long Does AVR Last. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR YOKE bien instalado dura de 10 a 15 años, con eficiencia superior al 95 %, mantenimiento cada 18 meses y respaldo de IEC 60076 y el sello CE.",
     "fr": "Comprehensive guide covering AVR Life Expectancy: How Long Does AVR Last. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Life Expectancy: How Long Does AVR Last. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Life Expectancy: How Long Does AVR Last. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR预期寿命：AVR能用多久的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Recogemos las dudas más frecuentes sobre la vida útil de un AVR YOKE. Para su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto dura un estabilizador AVR YOKE?</strong></p><p>Un AVR YOKE ofrece una vida útil operativa de diez a quince años y una eficiencia superior al 95 %, con un costo total de propiedad de un 30 % a un 50 % menor frente a soluciones UPS equivalentes.</p><p><strong>¿Qué factores acortan la vida útil del equipo?</strong></p><p>Las temperaturas ambientales superiores a 40 °C reducen la vida de los componentes; también influyen una puesta a tierra deficiente y un dimensionado por debajo de la carga necesaria.</p><p><strong>¿Cada cuánto se recomienda el mantenimiento?</strong></p><p>El intervalo mediano es de dieciocho meses. El reemplazo de las escobillas de carbono de la serie SVC suele requerirse tras ocho mil a doce mil horas de funcionamiento, con inspecciones trimestrales y verificación anual.</p><p><strong>¿Cuánto tarda una sesión de mantenimiento preventivo?</strong></p><p>La mayor parte del mantenimiento preventivo toma menos de noventa minutos por sesión, según los datos de más de doce mil unidades instaladas en cuarenta y siete países.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «العمر الافتراضي لمنظم الجهد: كم يستمر منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un conseil spécifique à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Life Expectancy: How Long Does Regulador de Tensão Automático Last». Consulte a versão em inglês para os detalhes técnicos completos.",

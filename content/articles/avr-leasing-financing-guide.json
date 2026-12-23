@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Leasing and Financing Options for Businesses",
     "zh": "企业AVR租赁和融资选项",
-    "es": "Regulador de Voltaje Automático Leasing and Financing Options for Businesses",
+    "es": "Arrendamiento y Financiamiento del AVR YOKE",
     "fr": "Régulateur de Tension Automatique Leasing and Financing Options for Businesses",
     "ar": "خيارات استئجار وتمويل منظم الجهد للشركات",
     "pt": "Regulador de Tensão Automático Leasing and Financing Options for Businesses",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Leasing and Financing Options for Businesses. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖企业AVR租赁和融资选项的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Leasing and Financing Options for Businesses. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El arrendamiento y financiamiento del AVR YOKE reparte el costo, protege sus equipos frente a fallas de voltaje y da un retorno medible en su operación.",
     "fr": "Comprehensive guide covering AVR Leasing and Financing Options for Businesses. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Leasing and Financing Options for Businesses. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Leasing and Financing Options for Businesses. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是企业AVR租赁和融资选项的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se responden las preguntas frecuentes que nos plantean nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar una consulta gratuita.</p>",
+        "es": "<p>Respondemos las dudas más frecuentes sobre el financiamiento y arrendamiento de un AVR. Para su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué garantía respalda el AVR YOKE durante su uso?</strong></p><p>Cada unidad se entrega con certificados completos de ensayos de tipo, informes de ensayos rutinarios y una garantía internacional de un año que cubre piezas y mano de obra.</p><p><strong>¿En cuánto tiempo se recupera la inversión en un AVR?</strong></p><p>En una planta textil de Lagos, Nigeria, el estabilizador instalado se amortizó en cuatro meses gracias a la menor inactividad y a las mejoras de calidad, según el caso documentado en esta guía.</p><p><strong>¿Por qué un AVR reduce pérdidas frente a una falla?</strong></p><p>Un solo incidente de daño por voltaje puede costar de cinco a veinte veces el costo anual de la protección. El informe de la IEA de 2024 atribuye cerca del 23 % del tiempo de inactividad no planificado a fallas relacionadas con el voltaje.</p><p><strong>¿Qué ahorro energético aporta el equipo?</strong></p><p>El ahorro suele situarse entre el 3 % y el 7 % del consumo total de la instalación, lo que compensa la huella de carbono de la unidad en un plazo de dieciocho a veinticuatro meses.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «خيارات استئجار وتمويل منظم الجهد للشركات». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Leasing and Financing Options for Businesses». Consulte a versão em inglês para os detalhes técnicos completos.",
