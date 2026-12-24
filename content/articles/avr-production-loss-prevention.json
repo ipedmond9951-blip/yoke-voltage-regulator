@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Production Loss Prevention Value",
     "zh": "AVR生产损失预防价值",
-    "es": "Regulador de Voltaje Automático Production Loss Prevention Value",
+    "es": "Prevención de Pérdidas de Producción con AVR YOKE",
     "fr": "Régulateur de Tension Automatique Production Loss Prevention Value",
     "ar": "قيمة منع خسارة الإنتاج بمنظم الجهد",
     "pt": "Regulador de Tensão Automático Production Loss Prevention Value",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Production Loss Prevention Value. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR生产损失预防价值的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Production Loss Prevention Value. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR evita pérdidas de producción por voltaje inestable. Reduzca el tiempo de inactividad con eficiencia del 95% y sellos CE, IEC 60076 y CB Scheme.",
     "fr": "Comprehensive guide covering AVR Production Loss Prevention Value. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Production Loss Prevention Value. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Production Loss Prevention Value. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR生产损失预防价值的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación, respondemos a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre cómo un AVR evita pérdidas de producción.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto cuesta la inactividad causada por el voltaje?</strong></p><p>Los costos por hora varían de 10.000 USD en entornos comerciales ligeros a más de 250.000 USD en plantas de semiconductores, y las fallas por voltaje suponen cerca del 23% del tiempo de inactividad no planificado según el Informe sobre Electricidad 2024 de la IEA.</p><p><strong>¿Qué resultados reales demuestra un caso de implementación?</strong></p><p>Con un YOKE SVC-50KVA de entrada 140-260V y precisión de salida ±2%, una planta redujo un 97% los eventos de voltaje y recuperó la inversión en cuatro meses tras pérdidas estimadas de 8.500 USD mensuales.</p><p><strong>¿Cómo protege el AVR la continuidad operativa?</strong></p><p>Regula un suministro que oscila entre 160V y 280V hacia un rango estable de 220-240V, evitando el sobrecalentamiento por caídas y la destrucción de componentes por picos, con una garantía internacional de un año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «قيمة منع خسارة الإنتاج بمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Production Loss Prevention Value». Consulte a versão em inglês para os detalhes técnicos completos.",

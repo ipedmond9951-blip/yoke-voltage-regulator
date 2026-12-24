@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Pricing Elasticity Market Demand Guide",
     "zh": "AVR价格弹性市场需求指南",
-    "es": "Regulador de Voltaje Automático Precios Elasticity Market Demand Guía",
+    "es": "Elasticidad de Precios del AVR: Guía de Demanda de Mercado",
     "fr": "Régulateur de Tension Automatique Pricing Elasticity Market Demand Guide",
     "ar": "دليل مرونة تسعير منظم الجهد والطلب السوقي",
     "pt": "Regulador de Tensão Automático Pricing Elasticity Market Demand Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Pricing Elasticity Market Demand Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR价格弹性市场需求指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Pricing Elasticity Market Demand Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "La demanda de AVR responde a los cambios de precio. Compare costos por hora de inactividad, eficiencia del 95% y sellos CE, IEC 60076 y CB Scheme.",
     "fr": "Comprehensive guide covering AVR Pricing Elasticity Market Demand Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Pricing Elasticity Market Demand Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Pricing Elasticity Market Demand Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR价格弹性市场需求指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>Estas son las dudas más frecuentes sobre la relación entre precio y demanda de un AVR.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cómo influye el precio en la demanda de un AVR?</strong></p><p>La demanda aumenta cuando un solo incidente de falla puede costar de 5 a 20 veces el gasto anual de protección, ya que los costos por hora de inactividad superan los 1.000 USD en operaciones industriales.</p><p><strong>¿Qué retorno puede esperar de la inversión?</strong></p><p>Un sistema bien dimensionado se amortiza por la menor caída y las mejoras de calidad; el ahorro de energía típico es del 3% al 7% del consumo de la instalación y el costo total de propiedad resulta entre un 30% y un 50% menor frente a un UPS equivalente.</p><p><strong>¿Qué certificaciones respaldan los productos?</strong></p><p>Los AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, usan componentes conformes con RoHS y se entregan con una garantía internacional de un año sobre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل مرونة تسعير منظم الجهد والطلب السوقي». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Pricing Elasticity Market Demand Guia». Consulte a versão em inglês para os detalhes técnicos completos.",
