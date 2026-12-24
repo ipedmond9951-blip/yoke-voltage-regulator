@@ -7,7 +7,7 @@
   "title": {
     "en": "Portable vs Fixed AVR: Mobile vs Stationary Protection",
     "zh": "便携vs固定AVR：移动vs固定保护",
-    "es": "Portable vs Fixed Regulador de Voltaje Automático: Mobile vs Stationary Protección",
+    "es": "AVR Portátil o Fijo: Cuál Elegir para Cada Uso",
     "fr": "Portable vs Fixed Régulateur de Tension Automatique: Mobile vs Stationary Protection",
     "ar": "Portable مقابل Fixed AVR: Mobile vs Stationary Protection",
     "pt": "Portable vs Fixed Regulador de Tensão Automático: Mobile vs Stationary Proteção",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Portable vs Fixed AVR: Mobile vs Stationary Protection. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖便携vs固定AVR：移动vs固定保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Portable vs Fixed AVR: Mobile vs Stationary Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "¿AVR portátil o fijo? Analizamos movilidad, potencia y coste total para elegir la protección de voltaje adecuada en redes inestables de 160 a 280 V.",
     "fr": "Comprehensive guide covering Portable vs Fixed AVR: Mobile vs Stationary Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Portable vs Fixed AVR: Mobile vs Stationary Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Portable vs Fixed AVR: Mobile vs Stationary Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是便携vs固定AVR：移动vs固定保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación presentamos respuestas a las preguntas frecuentes que nos hacen nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de fluctuación de red cubre un AVR de YOKE?</strong></p><p>En muchos mercados la red oscila entre 160V y 280V sobre una tensión nominal de 220-240V. Los sistemas AVR mantienen la salida estable con una precisión de regulación de ±2% a ±5% según el modelo.</p><p><strong>¿Cuánto tardan en responder y qué eficiencia ofrecen?</strong></p><p>Los tiempos de respuesta van de 10 ms a 500 ms. La serie SVC supera el 95% de eficiencia a carga nominal y la serie TND alcanza el 97%.</p><p><strong>¿Cada cuánto requiere mantenimiento?</strong></p><p>Según datos de más de 12.000 unidades instaladas en 47 países, el intervalo de servicio mediano es de 18 meses. El recambio de escobillas de carbón (serie SVC) suele ser necesario tras 8.000-12.000 horas de operación.</p><p><strong>¿Conviene más un AVR que un UPS?</strong></p><p>Para la regulación sostenida del voltaje, el AVR ofrece respuesta por debajo del segundo, una vida útil de 10-15 años y un coste total de propiedad entre un 30% y un 50% menor que un UPS equivalente, cuya autonomía habitual es de solo 5-30 minutos.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «Portable مقابل Fixed AVR: Mobile vs Stationary Protection». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes posées par nos clients. Pour des conseils adaptés à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Portable vs Fixed Regulador de Tensão Automático: Mobile vs Stationary Proteção». Consulte a versão em inglês para os detalhes técnicos completos.",

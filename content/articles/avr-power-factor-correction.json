@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR and Power Factor Correction",
     "zh": "AVR和功率因数校正",
-    "es": "Regulador de Voltaje Automático and Power Factor Correction",
+    "es": "AVR y Corrección del Factor de Potencia",
     "fr": "Régulateur de Tension Automatique and Power Factor Correction",
     "ar": "منظم الجهد وتصحيح معامل القدرة",
     "pt": "Regulador de Tensão Automático and Power Factor Correction",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR and Power Factor Correction. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR和功率因数校正的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático and Power Factor Correction. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "El AVR corrige el factor de potencia y estabiliza la tensión de salida. Precisión de ±2%, respuesta de 10-500 ms y ahorro frente a redes inestables.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique and Power Factor Correction. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي and Power Factor Correction. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático and Power Factor Correction. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR和功率因数校正的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultoría gratuita.</p>",
+        "es": "<h3>Preguntas frecuentes</h3><p><strong>¿Qué precisión y tiempo de respuesta ofrece un AVR de YOKE?</strong></p><p>La regulación logra una precisión de ±2% a ±5% según el modelo, con tiempos de respuesta de 10 ms a 500 ms y una eficiencia superior al 95%.</p><p><strong>¿Qué normas cumplen estos equipos?</strong></p><p>Los productos AVR cumplen IEC 60076, IEEE C57.13, CE y el CB Scheme, y cada unidad incluye certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año sobre piezas y mano de obra.</p><p><strong>¿Cómo protege el AVR frente a las irregularidades de la red?</strong></p><p>Las caídas de tensión provocan un mayor consumo de corriente y sobrecalentamiento, mientras que los picos pueden dañar componentes sensibles. Tras una auditoría de calidad de energía conforme a IEC 61000-4-30, un AVR bien dimensionado responde a estas variaciones y protege la instalación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد وتصحيح معامل القدرة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes posées par nos clients. Pour des conseils adaptés à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático and Power Factor Correction». Consulte a versão em inglês para os detalhes técnicos completos.",

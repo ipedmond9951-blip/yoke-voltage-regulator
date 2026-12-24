@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Price Comparison: What Determines Cost",
     "zh": "AVR价格比较：什么决定价格",
-    "es": "Regulador de Voltaje Automático Precio Comparación: What Determines Cost",
+    "es": "Comparación de Precios AVR: Qué Define el Costo",
     "fr": "Régulateur de Tension Automatique Prix Comparaison: What Determines Cost",
     "ar": "مقارنة أسعار منظم الجهد: ما الذي يحدد التكلفة",
     "pt": "Regulador de Tensão Automático Preço Comparison: What Determines Cost",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Price Comparison: What Determines Cost. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR价格比较：什么决定价格的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Price Comparison: What Determines Cost. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "¿Cuánto cuesta un AVR? Explicamos qué define su precio: potencia, topología, certificaciones y servicio. Compara opciones según tu presupuesto.",
     "fr": "Comprehensive guide covering AVR Price Comparison: What Determines Cost. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Price Comparison: What Determines Cost. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Price Comparison: What Determines Cost. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR价格比较：什么决定价格的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultoría gratuita.</p>",
+        "es": "<h3>Preguntas frecuentes</h3><p><strong>¿Qué factores definen el precio de un AVR?</strong></p><p>El coste depende de la potencia, la topología y las certificaciones exigidas por cada proyecto. Los modelos de la familia YOKE (SVC-3000VA, TND-SVC-3000VA y SVC-10KVA) se diseñan para perfiles de carga y condiciones ambientales distintos.</p><p><strong>¿Cómo se amortiza la inversión?</strong></p><p>Un solo incidente de falla provocada por el voltaje puede costar de 5 a 20 veces el coste anual de la protección AVR, y en operaciones industriales el tiempo de inactividad supera fácilmente los $1.000 por hora.</p><p><strong>¿Es más económico que otras soluciones?</strong></p><p>Frente a un UPS equivalente, un AVR de YOKE reduce el coste total de propiedad entre un 30% y un 50%, con una vida útil de 10-15 años y una eficiencia superior al 95%.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «مقارنة أسعار منظم الجهد: ما الذي يحدد التكلفة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Preço Comparison: What Determines Cost». Consulte a versão em inglês para os detalhes técnicos completos.",
