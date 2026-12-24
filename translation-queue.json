@@ -16,33 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-price-kenya-tanzania",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-price-nigeria-ghana",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-price-per-kva-comparison",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-pricing-elasticity",
       "fails": [
         "desc-english-residue",
@@ -29699,8 +29672,41 @@
       ],
       "geo": "pass",
       "completed_at": "2026-12-23T23:58:13.585171+00:00"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-price-kenya-tanzania",
+      "fails": [
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "geo": "pass",
+      "completed_at": "2026-12-24T06:27:46.569587+00:00"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-price-nigeria-ghana",
+      "fails": [
+        "desc-length-out-of-band",
+        "faq-unstructured"
+      ],
+      "geo": "pass",
+      "completed_at": "2026-12-24T06:27:46.569587+00:00"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-price-per-kva-comparison",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "geo": "pass",
+      "completed_at": "2026-12-24T06:27:46.569587+00:00"
     }
   ],
-  "last_run": "2026-12-23T23:58:13.585171+00:00",
-  "lastRunNote": "es: avr-portable-vs-fixed, avr-power-factor-correction, avr-price-comparison-guide closed geo:pass (title/desc/faq remediated, gate exit0)"
+  "last_run": "2026-12-24T06:27:46.569587+00:00",
+  "lastRunNote": "es: avr-price-kenya-tanzania/avr-price-nigeria-ghana/avr-price-per-kva-comparison closed geo:pass (title/desc/faq remediated, gate exit0). NOTE: non-pipeline changes in src/ (page.tsx, InquiryForm/LocalBusinessSchema/WhatsAppCTA.tsx) left unstaged per dirty-workspace rule."
 }

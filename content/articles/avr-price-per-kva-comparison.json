@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Price Per KVA Comparison: Value Analysis",
     "zh": "AVR每KVA价格比较：价值分析",
-    "es": "Regulador de Voltaje Automático Precio Per KVA Comparación: Value Análisis",
+    "es": "Precio por kVA del AVR YOKE: Comparación de Valor B2B",
     "fr": "Régulateur de Tension Automatique Prix Per KVA Comparaison: Value Analyse",
     "ar": "مقارنة سعر منظم الجهد لكل كيلو فولت أمبير: تحليل القيمة",
     "pt": "Regulador de Tensão Automático Preço Per KVA Comparison: Value Análise",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Price Per KVA Comparison: Value Analysis. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR每KVA价格比较：价值分析的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Price Per KVA Comparison: Value Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Evalúe el precio por kVA de los AVR YOKE por rango de entrada, precisión y certificaciones, y conozca el costo real del tiempo de inactividad en su planta.",
     "fr": "Comprehensive guide covering AVR Price Per KVA Comparison: Value Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Price Per KVA Comparison: Value Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Price Per KVA Comparison: Value Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR每KVA价格比较：价值分析的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación se responden las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p>\n<strong>¿Cómo debo comparar el precio por kVA de un AVR?</strong><p>No considere solo el costo inicial: evalúe el rango de entrada, la precisión de salida y el tiempo de inactividad evitado. El estabilizador trifásico YOKE SVC-50KVA, con rango de entrada de 140-260 V y precisión de ±2 %, redujo un 97 % los eventos de voltaje en una planta textil de Lagos y se amortizó en 4 meses.</p>\n<strong>¿Cuánto cuesta la inestabilidad de voltaje sin un AVR?</strong><p>Las fallas relacionadas con el voltaje suponen cerca del 23 % del tiempo de inactividad no planificado en plantas de manufactura, con costos medios por hora que van de 10.000 USD en entornos comerciales ligeros a más de 250.000 USD en fábricas de semiconductores.</p>\n<strong>¿Qué certificaciones y garantía respaldan a los AVR de YOKE?</strong><p>Los productos AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y CB Scheme; cada unidad se envía con certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año que cubre piezas y mano de obra. También se gestionan certificaciones específicas como UL o KC.</p>\n<strong>¿Qué eficiencia y mantenimiento puedo esperar?</strong><p>La serie SVC supera el 95 % de eficiencia y la TND alcanza el 97 %, con un ahorro energético típico del 3-7 % del consumo de la instalación. El intervalo medio de mantenimiento es de 18 meses y el reemplazo de escobillas de carbón de la serie SVC suele requerirse tras 8.000-12.000 horas de funcionamiento.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «مقارنة سعر منظم الجهد لكل كيلو فولت أمبير: تحليل القيمة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Preço Per KVA Comparison: Value Análise». Consulte a versão em inglês para os detalhes técnicos completos.",

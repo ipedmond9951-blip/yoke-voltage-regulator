@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Price Guide Kenya Tanzania",
     "zh": "AVR价格指南肯尼亚坦桑尼亚",
-    "es": "Regulador de Voltaje Automático Precio Guía Kenia Tanzania",
+    "es": "Guía de Precios del AVR en Kenia y Tanzania",
     "fr": "Régulateur de Tension Automatique Prix Guide Kenya Tanzania",
     "ar": "دليل أسعار منظم الجهد في كينيا وتنزانيا",
     "pt": "Regulador de Tensão Automático Preço Guia Kenya Tanzania",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Price Guide Kenya Tanzania. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR价格指南肯尼亚坦桑尼亚的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Precio Guía Kenia Tanzania. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Guía de precios y selección del AVR (regulador de voltaje) para Kenia y Tanzania: precisión de ±2 %, rango de entrada de 140-260 V y normas CE e IEC 60076.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique Prix Guide Kenya Tanzania. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي السعر دليل كينيا Tanzania. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Preço Guia Kenya Tanzania. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR价格指南肯尼亚坦桑尼亚的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se responden las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p>",
+        "es": "<p>A continuación se responden las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p>\n<strong>¿Cuánto cuesta un AVR para Kenia y Tanzania?</strong><p>El precio depende de la capacidad en kVA, la precisión y el rango de entrada. Los modelos YOKE SVC cubren un rango de entrada de 140-260 V con una precisión de salida de ±2 %. Para especificaciones y precios completos, contacte con nuestro equipo comercial.</p>\n<strong>¿Qué rango de voltaje de red cubren estos reguladores?</strong><p>En estos mercados la red puede oscilar entre 160 V y 280 V con un voltaje nominal de 220-240 V; los AVR de YOKE mantienen una salida estable frente a esas variaciones.</p>\n<strong>¿Qué certificaciones cumplen los AVR de YOKE?</strong><p>Los productos cumplen IEC 60076, IEEE C57.13, CE y CB Scheme, y se envían con certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año que cubre piezas y mano de obra.</p>\n<strong>¿Cuál es su eficiencia y vida útil?</strong><p>La serie SVC supera el 95 % de eficiencia y la TND llega al 97 %, con una vida operativa de 10 a 15 años y un coste total de propiedad entre un 30 % y un 50 % menor que una solución UPS equivalente.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل أسعار منظم الجهد في كينيا وتنزانيا». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Preço Guia Kenya Tanzania». Consulte a versão em inglês para os detalhes técnicos completos.",
