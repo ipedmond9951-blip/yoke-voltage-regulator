@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Quantum Computing Facilities",
     "zh": "量子计算设施AVR",
-    "es": "Regulador de Voltaje Automático for Quantum Computing Facilities",
+    "es": "AVR para Computación Cuántica: Estabilización",
     "fr": "Régulateur de Tension Automatique for Quantum Computing Facilities",
     "ar": "منظم الجهد التلقائي لمرافق الحوسبة الكمية",
     "pt": "Regulador de Tensão Automático for Quantum Computing Facilities",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Quantum Computing Facilities. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖量子计算设施AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Quantum Computing Facilities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Los AVR de YOKE ofrecen tensión estable a cargas sensibles: precisión de ±2 % a ±5 % y respuesta de 10 a 500 ms en redes de 160 a 280 V.",
     "fr": "Comprehensive guide covering AVR for Quantum Computing Facilities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Quantum Computing Facilities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Quantum Computing Facilities. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是量子计算设施AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se recogen las respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><strong>¿Por qué una instalación sensible necesita un AVR?</strong><p>Las caídas de tensión hacen que los equipos consuman más corriente y se sobrecalienten, mientras que los picos pueden destruir componentes sensibles al instante. Un AVR mantiene una tensión de salida estable frente a las variaciones del suministro de entrada.</p><strong>¿Qué nivel de estabilización ofrece un AVR?</strong><p>Los sistemas AVR de YOKE trabajan con una precisión de regulación de ±2 % a ±5 % según el modelo y tiempos de respuesta de 10 a 500 ms, pensados para cargas diseñadas para 220-240 V en redes que oscilan entre 160 y 280 V.</p><strong>¿Cómo dimensionar la protección de una carga crítica?</strong><p>Realice una auditoría integral de la calidad de la energía con equipos conformes con IEC 61000-4-30 y registre los eventos de tensión durante al menos 7 días. Para cargas de misión crítica se recomienda una protección en dos etapas con un YOKE SVC-3000VA como capa principal.</p><strong>¿Qué coste tiene una caída de tensión?</strong><p>Las fallas de equipos relacionadas con la tensión suponen cerca del 23 % del tiempo de inactividad no planificado según el Informe Eléctrico 2024 de la IEA, con costes que superan los 250 000 USD por hora en plantas de fabricación de semiconductores.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لمرافق الحوسبة الكمية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils adaptés à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Quantum Computing Facilities». Consulte a versão em inglês para os detalhes técnicos completos.",

@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Quotation Automation Sales Process Guide",
     "zh": "AVR报价自动化销售流程指南",
-    "es": "Regulador de Voltaje Automático Quotation Automation Sales Process Guía",
+    "es": "Automatización de Cotizaciones con AVR YOKE",
     "fr": "Régulateur de Tension Automatique Quotation Automation Sales Process Guide",
     "ar": "دليل أتمتة عروض الأسعار وعملية المبيعات لمنظم الجهد",
     "pt": "Regulador de Tensão Automático Quotation Automation Sales Process Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Quotation Automation Sales Process Guide. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR报价自动化销售流程指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Quotation Automation Sales Process Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El AVR de YOKE estabiliza la tensión de 160 a 280 V con precisión de ±2 % a ±5 %. Genere cotizaciones de protección eléctrica con datos fiables.",
     "fr": "Comprehensive guide covering AVR Quotation Automation Sales Process Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Quotation Automation Sales Process Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Quotation Automation Sales Process Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR报价自动化销售流程指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se recogen las respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><strong>¿Qué datos técnicos conviene incluir en una cotización de AVR?</strong><p>Indique la precisión de regulación (±2 % a ±5 % según el modelo), el tiempo de respuesta (de 10 a 500 ms) y la tensión de la red del cliente, que en muchos mercados oscila entre 160 y 280 V frente a equipos diseñados para 220-240 V.</p><strong>¿Cómo justificar el precio de un AVR ante el cliente?</strong><p>Puede apoyarse en que las fallas de tensión suponen cerca del 23 % del tiempo de inactividad no planificado, según el Informe Eléctrico 2024 de la IEA, y que un solo incidente puede costar entre 5 y 20 veces el coste anual de la protección AVR.</p><strong>¿Qué condiciones de instalación conviene mencionar?</strong><p>Cada unidad requiere un montaje bien ventilado con 30 cm libres por todos los lados, un circuito dedicado, puesta a tierra conforme a la normativa local y, en instalaciones trifásicas, las tres fases equilibradas. YOKE incluye manuales de instalación y soporte técnico.</p><strong>¿Cómo respaldar una cotización con un diagnóstico?</strong><p>Recomiende una auditoría de la calidad de la energía con equipos conformes con IEC 61000-4-30 y al menos 7 días de registro de eventos de tensión para dimensionar correctamente la protección recomendada.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل أتمتة عروض الأسعار وعملية المبيعات لمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Quotation Automation Sales Process Guia». Consulte a versão em inglês para os detalhes técnicos completos.",
