@@ -16,41 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-real-estate-developers",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-recycling-disposal",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-reduced-stress-maintenance",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-regulatory-compliance-savings",
       "fails": [
         "desc-length-out-of-band",
@@ -29679,8 +29644,49 @@
       "lang": "es",
       "slug": "avr-quotation-automation",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-real-estate-developers",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-recycling-disposal",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-reduced-stress-maintenance",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-24T13:57:53.466527+00:00",
-  "lastRunNote": "es: avr-quality-improvement-roi, avr-quantum-computing-power, avr-quotation-automation closed geo:pass (geo_check exit0 x3; title<=60 pure-ES no english residue, desc 136-144 pure-ES non-template, body ratio>=0.5 no CJK, faq 4 structured <strong>? blocks; all facts/certs IEC 61000-4-30 / ±2-5% / 10-500ms / 160-280V grounded in article body, no fabrication). NOTE: non-pipeline working-tree changes in src/ (page.tsx, InquiryForm, LocalBusinessSchema, WhatsAppCTA) left untouched; only content/articles/ + queue committed. Queue backup: translation-queue.json.bak_esgeo_20261224T135753"
+  "last_run": "2026-12-24",
+  "lastRunNote": "geo-check pass x3 (es): avr-real-estate-developers, avr-recycling-disposal, avr-reduced-stress-maintenance; committed"
 }

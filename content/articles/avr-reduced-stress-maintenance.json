@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Reduced Maintenance Stress: Operational Benefits",
     "zh": "AVR减少维护压力：运营效益",
-    "es": "Regulador de Voltaje Automático Reduced Mantenimiento Stress: Operational Beneficios",
+    "es": "Beneficios Operativos del AVR: Menos Estrés de Mantenimiento",
     "fr": "Régulateur de Tension Automatique Reduced Entretien Stress: Operational Benefits",
     "ar": "تقليل ضغط صيانة منظم الجهد: الفوائد التشغيلية",
     "pt": "Regulador de Tensão Automático Reduced Manutenção Stress: Operational Benefits",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Reduced Maintenance Stress: Operational Benefits. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖AVR减少维护压力：运营效益的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Reduced Maintenance Stress: Operational Benefits. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Los AVR YOKE reducen el estrés operativo: servicio medio cada 18 meses, menos de 90 minutos por sesión y una vida útil de 10-15 años reales.",
     "fr": "Comprehensive guide covering AVR Reduced Maintenance Stress: Operational Benefits. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Reduced Maintenance Stress: Operational Benefits. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Reduced Maintenance Stress: Operational Benefits. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR减少维护压力：运营效益的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación, respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de cada proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><p><strong>¿Con qué frecuencia requiere mantenimiento un AVR YOKE?</strong></p><p>El intervalo medio de servicio de un sistema YOKE correctamente instalado es de 18 meses, y la mayoría del mantenimiento preventivo toma menos de 90 minutos por sesión.</p><p><strong>¿Qué pieza de desgaste conviene programar con anticipación?</strong></p><p>La sustitución de las escobillas de carbono de la serie SVC es el elemento de desgaste más común, normalmente necesario tras 8.000 a 12.000 horas de operación según la carga y el ambiente.</p><p><strong>¿Cómo se reduce el estrés operativo del mantenimiento?</strong></p><p>Con una vida útil de 10 a 15 años y un coste total de propiedad entre un 30% y un 50% inferior al de soluciones UPS equivalentes, además de repuestos comunes disponibles para envío inmediato.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تقليل ضغط صيانة منظم الجهد: الفوائد التشغيلية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Reduced Manutenção Stress: Operational Benefits». Consulte a versão em inglês para os detalhes técnicos completos.",

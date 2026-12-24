@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Recycling and Disposal: Environmental Responsibility",
     "zh": "AVR回收和处理：环境责任",
-    "es": "Regulador de Voltaje Automático Recycling and Disposal: Environmental Responsibility",
+    "es": "Gestión Ambiental de Residuos de AVR: Reciclaje Responsable",
     "fr": "Régulateur de Tension Automatique Recycling and Disposal: Environmental Responsibility",
     "ar": "إعادة تدوير والتخلص من منظم الجهد: المسؤولية البيئية",
     "pt": "Regulador de Tensão Automático Recycling and Disposal: Environmental Responsibility",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Recycling and Disposal: Environmental Responsibility. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖AVR回收和处理：环境责任的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Recycling and Disposal: Environmental Responsibility. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Los AVR YOKE usan acero reciclable, soldadura sin plomo y componentes RoHS; su eficiencia superior al 95% reduce el consumo y las emisiones.",
     "fr": "Comprehensive guide covering AVR Recycling and Disposal: Environmental Responsibility. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Recycling and Disposal: Environmental Responsibility. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Recycling and Disposal: Environmental Responsibility. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR回收和处理：环境责任的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de cada proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de cada proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><p><strong>¿Qué componentes de un AVR son recuperables al final de su vida útil?</strong></p><p>Las unidades emplean carcasas de acero reciclable, soldadura sin plomo y componentes conformes con RoHS, lo que facilita su recuperación y gestión como residuo electrónico.</p><p><strong>¿Cuánta energía consume un AVR en reposo y cómo afecta a su huella?</strong></p><p>Los circuitos de control inteligente reducen el consumo en espera a menos de 5W, y el ahorro energético del 3-7% suele compensar el carbono incorporado entre los 18 y 24 meses de operación.</p><p><strong>¿Qué eficiencia pueden esperar los gestores de instalaciones?</strong></p><p>La serie SVC supera el 95% de eficiencia bajo carga nominal y la serie TND alcanza el 97%, lo que reduce el consumo y las emisiones durante toda la vida útil del equipo.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «إعادة تدوير والتخلص من منظم الجهد: المسؤولية البيئية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Recycling and Disposal: Environmental Responsibility». Consulte a versão em inglês para os detalhes técnicos completos.",

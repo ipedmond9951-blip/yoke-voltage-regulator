@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Real Estate Developers: New Construction Standards",
     "zh": "房地产开发商AVR：新建筑标准",
-    "es": "Regulador de Voltaje Automático for Real Estate Developers: New Construction Normas",
+    "es": "YOKE AVR para Promotores: Normas de Nueva Construcción",
     "fr": "Régulateur de Tension Automatique for Real Estate Developers: New Construction Standards",
     "ar": "منظم الجهد التلقائي للمطورين العقاريين: معايير البناء الجديدة",
     "pt": "Regulador de Tensão Automático for Real Estate Developers: New Construction Standards",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Real Estate Developers: New Construction Standards. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖房地产开发商AVR：新建筑标准的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Real Estate Developers: New Construction Standards. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Los AVR YOKE protegen las nuevas construcciones frente a redes inestables, con precisión de salida de ±2% y certificaciones IEC, IEEE y CE.",
     "fr": "Comprehensive guide covering AVR for Real Estate Developers: New Construction Standards. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Real Estate Developers: New Construction Standards. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Real Estate Developers: New Construction Standards. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是房地产开发商AVR：新建筑标准的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de cada proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de cada proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><p><strong>¿Qué precisión de voltaje ofrece un AVR en una nueva construcción?</strong></p><p>Los reguladores YOKE mantienen una precisión de salida de ±2% a ±3% según la serie, incluso cuando la entrada oscila entre 160V y 280V sobre una red nominal de 220-240V.</p><p><strong>¿Cuánta capacidad adicional conviene prever en un proyecto inmobiliario?</strong></p><p>Se recomienda elegir un equipo con al menos un 30% de capacidad extra sobre la carga máxima calculada, para cubrir futuras ampliaciones y corrientes de arranque.</p><p><strong>¿Qué normativas de certificación cumple el equipo?</strong></p><p>Los productos YOKE cumplen IEC 60076, IEEE C57.13, CE y el esquema CB, y cada unidad incluye certificados de ensayo de tipo y una garantía internacional de 1 año.</p><p><strong>¿Qué requisitos de instalación se deben planificar?</strong></p><p>Monte el AVR en una zona ventilada con una separación mínima de 30 cm y una toma de tierra dedicada con resistencia inferior a 5 ohmios.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي للمطورين العقاريين: معايير البناء الجديدة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Real Estate Developers: New Construction Standards». Consulte a versão em inglês para os detalhes técnicos completos.",
