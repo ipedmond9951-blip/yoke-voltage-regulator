@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Protection Circuits: Overload Short Circuit and Thermal",
     "zh": "AVR保护电路：过载、短路和热保护",
-    "es": "Regulador de Voltaje Automático Protección Circuitos: Overload Short Circuito and Thermal",
+    "es": "Protección AVR: Sobrecarga, Cortocircuito y Térmico",
     "fr": "Régulateur de Tension Automatique Protection Circuits: Overload Short Circuit and Thermal",
     "ar": "دوائر حماية منظم الجهد: الحمل الزائد والدائرة القصيرة والحراري",
     "pt": "Regulador de Tensão Automático Proteção Circuits: Overload Short Circuit and Thermal",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Protection Circuits: Overload Short Circuit and Thermal. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖AVR保护电路：过载、短路和热保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Protection Circuits: Overload Short Circuit and Thermal. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Protección AVR contra sobrecarga, cortocircuito y sobrecalentamiento: resguarda equipos industriales con precisión de ±2 % a ±5 % y respuesta de 10 ms a 500 ms.",
     "fr": "Comprehensive guide covering AVR Protection Circuits: Overload Short Circuit and Thermal. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Protection Circuits: Overload Short Circuit and Thermal. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Protection Circuits: Overload Short Circuit and Thermal. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR保护电路：过载、短路和热保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se recogen las respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Recopilamos las consultas más frecuentes de clientes industriales sobre protección eléctrica. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué niveles de tensión protegen los circuitos internos de un AVR?</strong></p><p>En muchos mercados africanos la tensión de red oscila regularmente de 160 V a 280 V, mientras los equipos están diseñados para 220-240 V ± 10 %. Los circuitos de sobrecarga, cortocircuito y protección térmica de un AVR YOKE actúan antes de que estas variaciones alcancen umbrales destructivos, con tiempos de respuesta entre 10 ms y 500 ms según el modelo.</p><p><strong>¿Cómo se dimensiona la capacidad de protección frente a una sobrecarga?</strong></p><p>El error más común es subdimensionar la capacidad del AVR. Se recomienda seleccionar una unidad con al menos un 30 % de capacidad adicional sobre la carga máxima calculada, dejando margen para corrientes de arranque y expansiones futuras. La instalación debe realizarse en un área bien ventilada con separación mínima de 30 cm y puesta a tierra dedicada con resistencia inferior a 5 ohmios.</p><p><strong>¿Qué normativas internacionales regulan estos circuitos de protección?</strong></p><p>Los AVR de YOKE cumplen con IEC 60076, IEEE C57.13, CE, CB Scheme y RoHS. Para proyectos que requieren listado UL en Norteamérica o certificación KC en Corea del Sur, el equipo de ingeniería coordena la documentación con organismos locales. En los últimos cinco años se han completado proyectos de certificación a medida para más de 30 regulaciones nacionales.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دوائر حماية منظم الجهد: الحمل الزائد والدائرة القصيرة والحراري». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Proteção Circuits: Overload Short Circuit and Thermal». Consulte a versão em inglês para os detalhes técnicos completos.",

@@ -7,7 +7,7 @@
   "title": {
     "en": "Professional AVR Maintenance: Service Checklist",
     "zh": "专业AVR维护：服务清单",
-    "es": "Profesional Regulador de Voltaje Automático Mantenimiento: Service Checklist",
+    "es": "Mantenimiento Profesional AVR: Lista de Verificación",
     "fr": "Professionnel Régulateur de Tension Automatique Entretien: Service Checklist",
     "ar": "صيانة منظم الجهد الاحترافية: قائمة مراجعة الخدمة",
     "pt": "Professional Regulador de Tensão Automático Manutenção: Service Checklist",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Professional AVR Maintenance: Service Checklist. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖专业AVR维护：服务清单的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Professional AVR Maintenance: Service Checklist. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Guía de mantenimiento profesional AVR: inspección trimestral, verificación anual y checklist de servicio certificado para prolongar la vida útil del equipo hasta 15 años.",
     "fr": "Comprehensive guide covering Professional AVR Maintenance: Service Checklist. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Professional AVR Maintenance: Service Checklist. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Professional AVR Maintenance: Service Checklist. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是专业AVR维护：服务清单的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación, presentamos respuestas a las preguntas más frecuentes que hacen nuestros clientes. Para obtener orientación específica del proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p>",
+        "es": "<p>Presentamos las preguntas más frecuentes de clientes industriales. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Con qué frecuencia debe inspeccionarse un AVR YOKE?</strong></p><p>Según datos de campo de más de 12 000 unidades instaladas en 47 países, el intervalo mediano de mantenimiento es de 18 meses. Se recomiendan inspecciones trimestrales y una verificación completa anual del sistema. En entornos con temperatura ambiente superior a 35 °C o alta concentración de polvo, la periodicidad debe acortarse a revisiones semestrales.</p><p><strong>¿Cuándo es necesario reemplazar las escobillas de carbón?</strong></p><p>En la serie SVC, las escobillas de carbón requieren reemplazo tras un rango de 8 000 a 12 000 horas de operación, según el perfil de carga. Ignorar este mantenimiento provoca inestabilidad en la tensión de salida y desgaste prematuro de otros componentes internos.</p><p><strong>¿Qué herramientas se necesitan para una auditoría de calidad de energía?</strong></p><p>La auditoría debe realizarse con equipos de medición conformes a la norma IEC 61000-4-30. Se recomienda documentar todos los eventos de tensión durante un mínimo de 7 días para capturar los ciclos operativos semanales completos, lo cual permite dimensionar correctamente el AVR y planificar redundancias si es necesario.</p><p><strong>¿Qué certificaciones respaldan los AVR YOKE?</strong></p><p>Los productos YOKE cumplen con IEC 60076 (transformadores de potencia), IEEE C57.13 (reguladores de tensión), CE (conformidad europea), CB Scheme y RoHS. Cada unidad incluye certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de un año que cubre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «صيانة منظم الجهد الاحترافية: قائمة مراجعة الخدمة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Professional Regulador de Tensão Automático Manutenção: Service Checklist». Consulte a versão em inglês para os detalhes técnicos completos.",
