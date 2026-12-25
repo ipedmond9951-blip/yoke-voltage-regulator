@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-reseller-program-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-response-time-comparison",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-retail-distribution-channels",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-return-policy-guide",
       "fails": [
         "desc-english-residue",
@@ -29679,8 +29648,23 @@
       "lang": "es",
       "slug": "avr-replacement-vs-repair",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-reseller-program-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-response-time-comparison",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-retail-distribution-channels",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-24",
-  "lastRunNote": "geo-check pass x3 (es): avr-rental-vs-purchase, avr-repair-cost-reduction, avr-replacement-vs-repair; title/description/faq remediated (body+intro already passed), committed & pushed. NOTE: dirty worktree has non-pipeline changes (src/*, _*, .i18n*, .tr_work/) left untouched per whitelist."
+  "lastRunNote": "geo-check pass x3 (es): avr-reseller-program-guide, avr-response-time-comparison, avr-retail-distribution-channels; rewrote title/description to pure Spanish (<=60 / 135-155, no EN residue), replaced stub FAQ with 4 grounded <strong>? blocks, direct-answer intro, /en/ -> /es/. pending now 2542, done now 257."
 }
