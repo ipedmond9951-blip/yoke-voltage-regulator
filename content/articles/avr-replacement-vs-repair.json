@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Replacement vs Repair: Cost Decision Guide",
     "zh": "AVR更换vs维修：成本决策指南",
-    "es": "Regulador de Voltaje Automático Replacement vs Repair: Cost Decision Guía",
+    "es": "Reparar o Sustituir un AVR: Decisión de Coste",
     "fr": "Régulateur de Tension Automatique Replacement vs Repair: Cost Decision Guide",
     "ar": "استبدال منظم الجهد مقابل الإصلاح: دليل قرار التكلفة",
     "pt": "Regulador de Tensão Automático Replacement vs Repair: Cost Decision Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Replacement vs Repair: Cost Decision Guide. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR更换vs维修：成本决策指南的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Replacement vs Repair: Cost Decision Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Decide entre reparar o sustituir tu AVR comparando vida útil de 10-15 años, precisión de ±2% a ±3% y un ahorro de 30% a 50% del coste total frente a un UPS.",
     "fr": "Comprehensive guide covering AVR Replacement vs Repair: Cost Decision Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Replacement vs Repair: Cost Decision Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Replacement vs Repair: Cost Decision Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR更换vs维修：成本决策指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrarán respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre si reparar o sustituir un regulador automático de tensión. Para un análisis de tu proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuándo conviene sustituir un AVR en lugar de repararlo?</strong></p><p>La decisión depende del coste total: un AVR YOKE bien mantenido ofrece una vida útil de 10 a 15 años y una eficiencia superior al 95%, de modo que si la reparación supera ese valor residual compensa sustituir la unidad.</p><p><strong>¿Qué señales de desgaste indican que hay que reparar?</strong></p><p>El principal consumible son las escobillas de carbono de la serie SVC, que suelen requerir cambio tras 8.000 a 12.000 horas de operación, y una salida inestable puede deberse a un aterramiento con resistencia por encima de 5 ohmios.</p><p><strong>¿Compensa reemplazar un AVR antiguo por uno nuevo?</strong></p><p>En la mayoría de los casos sí: las unidades nuevas responden con una precisión de ±2% a ±5% y tiempos de 10 ms a 500 ms, y reducen el coste total de propiedad entre un 30% y un 50% frente a un UPS equivalente.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «استبدال منظم الجهد مقابل الإصلاح: دليل قرار التكلفة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions les plus fréquentes posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Replacement vs Repair: Cost Decision Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

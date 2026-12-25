@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Rental vs Purchase: Which is Right for You",
     "zh": "AVR租赁与购买：哪个适合您",
-    "es": "Regulador de Voltaje Automático Rental vs Purchase: Which is Right for You",
+    "es": "AVR: ¿Alquilar o Comprar? Decisión de Coste",
     "fr": "Régulateur de Tension Automatique Rental vs Purchase: Which is Right for You",
     "ar": "إيجار منظم الجهد مقابل الشراء: أيهما أنسب لك",
     "pt": "Regulador de Tensão Automático Rental vs Purchase: Which is Right for You",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Rental vs Purchase: Which is Right for You. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR租赁与购买：哪个适合您的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Rental vs Purchase: Which is Right for You. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "¿Conviene alquilar o comprar un AVR? Compara el coste total, el mantenimiento cada 18 meses, la garantía de 1 año y el ahorro frente a un UPS antes de decidir.",
     "fr": "Comprehensive guide covering AVR Rental vs Purchase: Which is Right for You. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Rental vs Purchase: Which is Right for You. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Rental vs Purchase: Which is Right for You. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR租赁与购买：哪个适合您的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuesta a las preguntas habituales de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre la decisión entre alquilar o comprar un regulador automático de tensión. Para un análisis de tu proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Conviene más alquilar o comprar un AVR para una necesidad prolongada?</strong></p><p>La compra suele ser más rentable a largo plazo: un AVR YOKE tiene una vida útil de 10 a 15 años y un coste total de propiedad de un 30% a un 50% menor que un UPS equivalente, mientras que el alquiler solo se justifica en usos temporales.</p><p><strong>¿Cuánto mantenimiento implica mantener un AVR propio?</strong></p><p>El intervalo medio de mantenimiento es de 18 meses y cada revisión preventiva suele durar menos de 90 minutos; el recambio de escobillas de carbono es el desgaste más frecuente y aparece tras 8.000 a 12.000 horas de operación.</p><p><strong>¿La unidad incluye garantía y certificaciones aunque se alquile?</strong></p><p>Cada AVR YOKE cumple IEC 60076, IEEE C57.13, CE y el CB Scheme, se entrega con certificados de ensayo e informes de pruebas, e incluye 1 año de garantía internacional que cubre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «إيجار منظم الجهد مقابل الشراء: أيهما أنسب لك». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Rental vs Purchase: Which is Right for You». Consulte a versão em inglês para os detalhes técnicos completos.",

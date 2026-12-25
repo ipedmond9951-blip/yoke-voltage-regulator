@@ -16,71 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-relay-vs-servo",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-renewable-energy-synergy",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-renewable-energy-systems-guide",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-rental-vs-purchase",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-repair-cost-reduction",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-replacement-vs-repair",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-reseller-program-guide",
       "fails": [
         "desc-english-residue",
@@ -29691,8 +29626,61 @@
       ],
       "status": "done",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-relay-vs-servo",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-renewable-energy-synergy",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-renewable-energy-systems-guide",
+      "fails": [
+        "desc-english-residue",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-rental-vs-purchase",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-repair-cost-reduction",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-replacement-vs-repair",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-24",
-  "lastRunNote": "geo-check pass x3 (es): avr-regulatory-compliance-savings, avr-relay-replacement-guide, avr-relay-switching-technology; committed"
+  "lastRunNote": "geo-check pass x3 (es): avr-rental-vs-purchase, avr-repair-cost-reduction, avr-replacement-vs-repair; title/description/faq remediated (body+intro already passed), committed & pushed. NOTE: dirty worktree has non-pipeline changes (src/*, _*, .i18n*, .tr_work/) left untouched per whitelist."
 }
