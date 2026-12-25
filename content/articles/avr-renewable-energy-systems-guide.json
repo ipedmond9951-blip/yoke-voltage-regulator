@@ -7,7 +7,7 @@
   "title": {
     "en": "The Role of AVR in Renewable Energy Systems",
     "zh": "稳压器在可再生能源系统中的作用",
-    "es": "The Role of Regulador de Voltaje Automático in Energía Renovable Systems",
+    "es": "El papel del AVR en sistemas de energía renovable",
     "fr": "The Role of Régulateur de Tension Automatique in Renewable Energy Systems",
     "ar": "دور منظم الجهد في أنظمة الطاقة المتجددة",
     "pt": "The Role of Regulador de Tensão Automático in Renewable Energy Systems",
@@ -19,7 +19,7 @@
   "description": {
     "en": "From solar farms to wind turbines, renewable energy systems face power quality challenges. Discover how AVR ensures stable output in clean energy installations.",
     "zh": "从太阳能农场到风力发电机，可再生能源系统面临电力质量挑战。了解稳压器如何确保清洁能源装置的稳定输出。",
-    "es": "The Role of Regulador de Voltaje Automático in Energía Renovable Systems - Guía completa con análisis experto y orientación práctica",
+    "es": "Del autoconsumo solar hasta los parques eólicos, el AVR estabiliza la tensión variable de los sistemas renovables con precisión de ±2 %–±5 %.",
     "fr": "The Role of Régulateur de Tension Automatique in Renewable Energy Systems - Guide complet avec analyse experte et conseils pratiques",
     "ar": "The Role of منظم الجهد التلقائي in الطاقة المتجددة Systems - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "The Role of Regulador de Tensão Automático in Renewable Energy Systems - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是稳压器在可再生能源系统中的作用的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuesta a las preguntas habituales de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuesta a las preguntas habituales de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué desafío de tensión plantean los sistemas de energía renovable?</strong></p><p>La producción de potencia de la fotovoltaica y la eólica es variable, lo que genera fluctuaciones que superan las tolerancias de los equipos y exigen una regulación de tensión estable antes de alimentar las cargas.</p><p><strong>¿Qué rango de entrada y precisión cubre un AVR en estas instalaciones?</strong></p><p>Las unidades monofásicas admiten un rango de entrada de 140-260 V y brindan una precisión de regulación de ±2 % a ±5 % según el modelo, con tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Qué eficiencia energética ofrecen?</strong></p><p>La serie SVC alcanza una eficiencia superior al 95 % con carga nominal y la serie TND llega al 97 %, con una vida útil operativa de 10-15 años.</p><p><strong>¿Qué normas internacionales cumplen estos productos?</strong></p><p>Cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, con componentes conformes con RoHS y garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دور منظم الجهد في أنظمة الطاقة المتجددة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils propres à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «The Role of Regulador de Tensão Automático in Renewable Energy Systems». Consulte a versão em inglês para os detalhes técnicos completos.",

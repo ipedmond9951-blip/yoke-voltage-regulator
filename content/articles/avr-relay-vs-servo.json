@@ -7,7 +7,7 @@
   "title": {
     "en": "Relay vs Servo AVR: Complete Technology Comparison",
     "zh": "继电器 vs 伺服AVR：完整技术比较",
-    "es": "Relay vs Servo Regulador de Voltaje Automático: Complete Technology Comparación",
+    "es": "AVR de relé frente al servo: comparación técnica",
     "fr": "Relay vs Servo Régulateur de Tension Automatique: Complete Technology Comparaison",
     "ar": "ريلاي مقابل Servo AVR: Complete Technology Comparison",
     "pt": "Relay vs Servo Regulador de Tensão Automático: Complete Technology Comparison",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering Relay vs Servo AVR: Complete Technology Comparison. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖继电器 vs 伺服AVR：完整技术比较的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering Relay vs Servo AVR: Complete Technology Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Compare el AVR de relé y el de servo: precisión de ±2 %–±5 %, respuesta de 10–500 ms y eficiencia superior al 95 % en redes inestables, con YOKE.",
     "fr": "Comprehensive guide covering Relay vs Servo AVR: Complete Technology Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering Relay vs Servo AVR: Complete Technology Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering Relay vs Servo AVR: Complete Technology Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是继电器 vs 伺服AVR：完整技术比较的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes sobre la comparación entre AVR de relé y AVR servo. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué AVR responde más rápido, el de relé o el de servo?</strong></p><p>La serie SVC (de relé) responde en menos de 1 segundo, mientras que la serie TND (servo) lo hace en menos de 0,5 segundos, dentro de tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Qué precisión de salida ofrece cada tecnología?</strong></p><p>Los AVR de YOKE entregan una precisión de regulación de ±2% a ±5% según el modelo y de ±2% a ±3% en el voltaje de salida según la serie.</p><p><strong>¿Qué mantenimiento requiere un AVR de servo?</strong></p><p>El intervalo medio de mantenimiento es de 18 meses y la mayor parte del mantenimiento preventivo toma menos de 90 minutos. En la serie SVC, el reemplazo de las escobillas de carbón es el desgaste más común, normalmente tras 8.000-12.000 horas de funcionamiento.</p><p><strong>¿Qué normas internacionales cumplen estos AVR?</strong></p><p>Los productos AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB, usan componentes conformes con RoHS e incluyen garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «ريلاي مقابل Servo AVR: Complete Technology Comparison». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un conseil spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Relay vs Servo Regulador de Tensão Automático: Complete Technology Comparison». Consulte a versão em inglês para os detalhes técnicos completos.",

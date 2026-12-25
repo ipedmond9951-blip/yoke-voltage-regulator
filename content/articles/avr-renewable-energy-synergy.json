@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR and Renewable Energy Synergy: Market Outlook",
     "zh": "AVR和可再生能源协同：市场展望",
-    "es": "Regulador de Voltaje Automático and Energía Renovable Synergy: Market Outlook",
+    "es": "AVR y energía renovable: perspectivas de mercado",
     "fr": "Régulateur de Tension Automatique and Renewable Energy Synergy: Market Outlook",
     "ar": "التآزر بين منظم الجهد والطاقة المتجددة: آفاق السوق",
     "pt": "Regulador de Tensão Automático and Renewable Energy Synergy: Market Outlook",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR and Renewable Energy Synergy: Market Outlook. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR和可再生能源协同：市场展望的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR and Renewable Energy Synergy: Market Outlook. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "La sinergia entre AVR y energía renovable: precisión de ±2 %–±5 %, eficiencia superior al 95 % y presencia en 47 países para una red limpia y estable.",
     "fr": "Comprehensive guide covering AVR and Renewable Energy Synergy: Market Outlook. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR and Renewable Energy Synergy: Market Outlook. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR and Renewable Energy Synergy: Market Outlook. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR和可再生能源协同：市场展望的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué una instalación con energía renovable necesita un AVR?</strong></p><p>Las irregularidades de voltaje de la red superan las tolerancias de diseño de los equipos; el AVR mantiene un voltaje de salida estable pese a las variaciones del suministro de entrada y protege el rendimiento y la vida útil de las cargas.</p><p><strong>¿Con qué precisión y tiempo de respuesta trabajan los AVR de YOKE?</strong></p><p>Ofrecen una precisión de regulación de ±2% a ±5% según el modelo y tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Qué eficiencia energética aportan?</strong></p><p>La serie SVC alcanza una eficiencia superior al 95% a carga nominal y la serie TND llega al 97%, con un consumo en espera inferior a 5 W.</p><p><strong>¿Qué normas internacionales cumplen?</strong></p><p>Están conformes con IEC 60076, IEEE C57.13, CE y el Esquema CB, usan componentes RoHS e incluyen garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «التآزر بين منظم الجهد والطاقة المتجددة: آفاق السوق». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils propres à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático and Renewable Energy Synergy: Market Outlook». Consulte a versão em inglês para os detalhes técnicos completos.",
