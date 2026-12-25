@@ -16,36 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-regulatory-compliance-savings",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-relay-replacement-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-relay-switching-technology",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-relay-vs-servo",
       "fails": [
         "desc-english-residue",
@@ -29685,8 +29655,44 @@
       ],
       "status": "done",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-regulatory-compliance-savings",
+      "fails": [
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-relay-replacement-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-relay-switching-technology",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass"
     }
   ],
   "last_run": "2026-12-24",
-  "lastRunNote": "geo-check pass x3 (es): avr-real-estate-developers, avr-recycling-disposal, avr-reduced-stress-maintenance; committed"
+  "lastRunNote": "geo-check pass x3 (es): avr-regulatory-compliance-savings, avr-relay-replacement-guide, avr-relay-switching-technology; committed"
 }
