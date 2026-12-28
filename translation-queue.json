@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-smart-grid-integration",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-social-media-strategy",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-solar-rated-vs-standard",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-south-africa-import-guide",
       "fails": [
         "desc-length-out-of-band",
@@ -29621,8 +29590,32 @@
       "status": "done",
       "geo": "pass",
       "done_at": "2026-12-28T12:00:03.730204Z"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-smart-grid-integration",
+      "status": "geo:pass",
+      "geo": "pass",
+      "completedAt": "20261228132834",
+      "fails": []
+    },
+    {
+      "lang": "es",
+      "slug": "avr-social-media-strategy",
+      "status": "geo:pass",
+      "geo": "pass",
+      "completedAt": "20261228132834",
+      "fails": []
+    },
+    {
+      "lang": "es",
+      "slug": "avr-solar-rated-vs-standard",
+      "status": "geo:pass",
+      "geo": "pass",
+      "completedAt": "20261228132834",
+      "fails": []
     }
   ],
-  "last_run": "2026-12-28T12:00:03.730376Z",
-  "lastRunNote": "2026-12-28T12:00:03.730376Z es run: 3 passed geo gate & committed e26dea0 (avr-single-phase-vs-three-phase, avr-size-comparison-guide, avr-smart-city-power). Workspace has non-pipeline dirty files (src/, temp scripts) left untouched."
+  "last_run": "20261228132834",
+  "lastRunNote": "geo-es 2026-12-28: 3 passed gate (title/desc/intro/faq); pending=2527 done=272"
 }
