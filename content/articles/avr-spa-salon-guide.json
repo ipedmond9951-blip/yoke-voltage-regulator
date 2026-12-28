@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Spas and Beauty Salons: Sensitive Equipment...",
     "zh": "水疗和美容院AVR：敏感设备保护",
-    "es": "AVR for Spas and Beauty Salons: Sensitive Equipment Protection",
+    "es": "AVR para Spas y Salones de Belleza: Cuida Equipos Sensibles",
     "fr": "AVR for Spas and Beauty Salons: Sensitive Equipment Protection",
     "ar": "منظم الجهد التلقائي للسبا وصالونات التجميل: حماية المعدات الحساسة...",
     "pt": "AVR for Spas and Beauty Salons: Sensitive Equipment Protection",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Spas and Beauty Salons: Sensitive Equipment Protection. Expert analysis and practical guidance for making informed...",
     "zh": "涵盖水疗和美容院AVR：敏感设备保护的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Spas and Beauty Salons: Sensitive Equipment Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Estabilizador AVR para spas y salones: protege equipos sensibles frente a redes de 160 a 280 V con precisión de ±2 % a ±5 % y respuesta de 10 a 500 ms.",
     "fr": "Comprehensive guide covering AVR for Spas and Beauty Salons: Sensitive Equipment Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Spas and Beauty Salons: Sensitive Equipment Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Spas and Beauty Salons: Sensitive Equipment Protection. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是水疗和美容院AVR：敏感设备保护的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se responden las preguntas más frecuentes de nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para consultoría gratuita.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes de propietarios de spas y salones sobre la protección de equipos.</p><p><strong>¿Cómo protege un AVR los equipos sensibles de un spa o salón?</strong></p><p>Las caídas de tensión hacen que los equipos absorban más corriente y se sobrecalienten, mientras que los picos pueden dañar componentes sensibles; los AVR de YOKE corrigen con una precisión de ±2 % a ±5 % y tiempos de respuesta de 10 a 500 ms.</p><p><strong>¿Qué rango de entrada cubre un AVR para redes inestables?</strong></p><p>Las unidades monofásicas admiten rangos típicos de 140-260 V o 150-250 V, con una precisión de salida de ±2 % a ±3 % y una eficiencia superior al 95 % a carga nominal.</p><p><strong>¿Dónde conviene instalar el AVR en un spa o salón?</strong></p><p>En una zona bien ventilada con al menos 30 cm de separación, conectado a un circuito dedicado y puesto a tierra según los códigos eléctricos locales; nunca bajo luz solar directa ni en espacios cerrados sin flujo de aire.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي للسبا وصالونات التجميل: حماية المعدات الحساسة...». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «AVR for Spas and Beauty Salons: Sensitive Equipment Protection». Consulte a versão em inglês para os detalhes técnicos completos.",

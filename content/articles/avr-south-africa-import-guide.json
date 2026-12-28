@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering South Africa AVR Import Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖南非AVR进口指南的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Sudáfrica Regulador de Voltaje Automático Importación Guía. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Importe AVR en Sudáfrica con estabilizadores YOKE de entrada 140-260 V, precisión ±2 % y respuesta de 10 a 500 ms. Cumplen IEC 60076, CE y esquema CB.",
     "fr": "Guide complet couvrant South Afrique Régulateur de Tension Automatique Import Guide. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي جنوب أفريقيا منظم الجهد التلقائي الاستيراد دليل. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo South África Regulador de Tensão Automático Import Guia. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是南非AVR进口指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se responden las preguntas más frecuentes de nuestros clientes. Para orientación específica del proyecto, nuestro equipo de ingeniería está disponible para consultoría gratuita.</p>",
+        "es": "<p>A continuación, las preguntas más frecuentes de importadores y clientes sobre la regulación de voltaje.</p><p><strong>¿Qué certificaciones internacionales incluyen los AVR de YOKE?</strong></p><p>Cumplen IEC 60076, IEEE C57.13, CE y el esquema CB; cada unidad se envía con certificados de pruebas de tipo, informes de pruebas de rutina y una garantía internacional de 1 año que cubre piezas y mano de obra.</p><p><strong>¿Qué resultados puede esperarse en una red que oscila entre 160 V y 280 V?</strong></p><p>En una red nominal de 220 V, el estabilizador trifásico YOKE SVC-50KVA (rango de entrada 140-260 V y precisión de salida ±2 %) redujo los eventos de voltaje un 97 % en una planta textil y se amortizó en 4 meses.</p><p><strong>¿Cada cuánto requiere mantenimiento un AVR de YOKE?</strong></p><p>El intervalo medio de servicio es de 18 meses, con mantenimientos preventivos de menos de 90 minutos; las escobillas de carbón (serie SVC) suelen cambiarse entre 8.000 y 12.000 horas y, en climas tropicales por encima de 35 °C, conviene una inspección semestral.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «جنوب أفريقيا منظم الجهد التلقائي الاستيراد دليل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions fréquemment posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Guia de Importação de AVR en África do Sul». Consulte a versão em inglês para os detalhes técnicos completos.",

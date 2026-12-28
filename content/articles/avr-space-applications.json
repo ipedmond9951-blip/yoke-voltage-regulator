@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Space and Satellite Applications",
     "zh": "太空和卫星应用AVR",
-    "es": "Regulador de Voltaje Automático for Space and Satellite Aplicaciones",
+    "es": "AVR para Aplicaciones Espaciales y Satelitales",
     "fr": "Régulateur de Tension Automatique for Space and Satellite Applications",
     "ar": "منظم الجهد التلقائي لتطبيقات الفضاء والأقمار الصناعية",
     "pt": "Regulador de Tensão Automático for Space and Satellite Aplicações",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Space and Satellite Applications. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖太空和卫星应用AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Space and Satellite Applications. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Regulador AVR para aplicaciones espaciales y satelitales: entrada de 140 a 260 V, precisión ±2 % a ±3 % y respuesta inferior a un segundo.",
     "fr": "Comprehensive guide covering AVR for Space and Satellite Applications. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Space and Satellite Applications. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Space and Satellite Applications. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是太空和卫星应用AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Recogemos las preguntas más frecuentes sobre la estabilización de tensión en aplicaciones espaciales y satelitales.</p><p><strong>¿Qué precisión de regulación ofrece un AVR de YOKE?</strong></p><p>Según el modelo, la precisión de regulación va de ±2 % a ±5 %, con tiempos de respuesta de entre 10 ms y 500 ms frente a las variaciones de la tensión de entrada.</p><p><strong>¿Cómo se compara un AVR con un UPS para cargas críticas?</strong></p><p>Los AVR de YOKE mantienen una eficiencia superior al 95 % y una vida útil de 10 a 15 años, con un coste total de propiedad entre un 30 % y un 50 % menor que soluciones UPS equivalentes, que apenas ofrecen de 5 a 30 minutos de autonomía.</p><p><strong>¿Qué parámetros técnicos conviene revisar al seleccionar un AVR?</strong></p><p>El rango de tensión de entrada (140-260 V o 150-250 V monofásico), la precisión de salida (±2 % a ±3 %), el tiempo de respuesta (&lt;1 s en la serie SVC y &lt;0,5 s en la serie TND) y una eficiencia superior al 95 %.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي لتطبيقات الفضاء والأقمار الصناعية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes posées par nos clients. Pour un conseil spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Space and Satellite Aplicações». Consulte a versão em inglês para os detalhes técnicos completos.",
