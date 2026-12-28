@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-south-africa-import-guide",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-spa-salon-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-space-applications",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-storage-guidelines",
       "fails": [
         "desc-english-residue",
@@ -29614,8 +29583,23 @@
       "geo": "pass",
       "completedAt": "20261228132834",
       "fails": []
+    },
+    {
+      "lang": "es",
+      "slug": "avr-south-africa-import-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-spa-salon-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-space-applications",
+      "geo": "pass"
     }
   ],
-  "last_run": "20261228132834",
-  "lastRunNote": "geo-es 2026-12-28: 3 passed gate (title/desc/intro/faq); pending=2527 done=272"
+  "last_run": "20261228T055824",
+  "lastRunNote": "geo-es 20261228T055824: 3 passed gate (title/desc/faq remediated); pending=2524 done=275"
 }
