@@ -16,41 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-single-phase-vs-three-phase",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-size-comparison-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-smart-city-power",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-smart-grid-integration",
       "fails": [
         "desc-english-residue",
@@ -29612,8 +29577,52 @@
       "lang": "es",
       "slug": "avr-servo-motor-regulation",
       "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-single-phase-vs-three-phase",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass",
+      "done_at": "2026-12-28T12:00:03.730077Z"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-size-comparison-guide",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "desc-length-out-of-band",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass",
+      "done_at": "2026-12-28T12:00:03.730203Z"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-smart-city-power",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "done",
+      "geo": "pass",
+      "done_at": "2026-12-28T12:00:03.730204Z"
     }
   ],
-  "last_run": "2026-12-28T09:58:45Z",
-  "lastRunNote": "2026-12-28 es run: 3 passed gate (avr-seasonal-demand-guide, avr-serial-number-lookup, avr-servo-motor-regulation), committed & pushed. pending 2536->2533."
+  "last_run": "2026-12-28T12:00:03.730376Z",
+  "lastRunNote": "2026-12-28T12:00:03.730376Z es run: 3 passed geo gate & committed e26dea0 (avr-single-phase-vs-three-phase, avr-size-comparison-guide, avr-smart-city-power). Workspace has non-pipeline dirty files (src/, temp scripts) left untouched."
 }
