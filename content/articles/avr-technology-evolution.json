@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Technology Evolution: Past Present Future",
     "zh": "AVR技术演变：过去、现在、未来",
-    "es": "Regulador de Voltaje Automático Technology Evolution: Past Present Future",
+    "es": "Evolución de la tecnología de los reguladores de voltaje AVR",
     "fr": "Régulateur de Tension Automatique Technology Evolution: Past Present Future",
     "ar": "تطور تقنية منظم الجهد: الماضي والحاضر والمستقبل",
     "pt": "Regulador de Tensão Automático Technology Evolution: Past Present Future",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Technology Evolution: Past Present Future. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR技术演变：过去、现在、未来的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Technology Evolution: Past Present Future. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Descubra la evolución tecnológica de los reguladores de voltaje AVR y cómo cada generación mejora la estabilidad y la protección frente a redes inestables.",
     "fr": "Comprehensive guide covering AVR Technology Evolution: Past Present Future. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Technology Evolution: Past Present Future. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Technology Evolution: Past Present Future. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR技术演变：过去、现在、未来的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación, las respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes de nuestros clientes.</p><strong>¿Cómo protege un AVR los equipos eléctricos?</strong><p>El AVR corrige las variaciones de entrada y entrega un voltaje de salida estable, evitando que los equipos diseñados para 220-240V ±10% trabajen en riesgo cuando la red oscila entre 160V y 280V.</p><strong>¿Qué problemas de calidad de energía aborda?</strong><p>Las caídas y los picos de tensión y las variaciones de frecuencia, que según la Evaluación del Sector Energético del Banco Mundial 2024 afectan a cerca del 68% de las operaciones industriales; las caídas hacen que los equipos absorban más corriente y se sobrecalienten.</p><strong>¿Qué modelo de AVR se menciona en esta guía?</strong><p>Se refiere al SVC 3000VA y al TND SVC 3000VA de YOKE, valorados por su rendimiento fiable, sus certificaciones y su precio competitivo.</p><p>Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تطور تقنية منظم الجهد: الماضي والحاضر والمستقبل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Technology Evolution: Past Present Future». Consulte a versão em inglês para os detalhes técnicos completos.",
