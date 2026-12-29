@@ -7,7 +7,7 @@
   "title": {
     "en": "How to Choose the Right AVR Capacity: Complete Sizing Guide",
     "zh": "如何选择合适的AVR容量：完整选型指南",
-    "es": "Cómo elegir la capacidad correcta del AVR: guía completa de dimensionamiento",
+    "es": "Cómo Elegir la Capacidad del AVR: Guía de Dimensionamiento",
     "fr": "Comment choisir la bonne capacité AVR: guide complet de dimensionnement",
     "ar": "كيفية اختيار سعة AVR الصحيحة: دليل الحجم الكامل",
     "pt": "Como escolher a capacidade correta do AVR: guia completo de dimensionamento",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Learn how to correctly size an AVR for your needs. Understand KVA ratings, power factor, and how to calculate the right capacity for your home or industrial...",
     "zh": "了解如何正确确定AVR的尺寸以满足您的需求。了解KVA额定功率、功率因数，以及如何为您的家庭或工业应用计算合适的容量。",
-    "es": "Aprenda cómo dimensionar correctamente un AVR para sus necesidades. Comprenda las clasificaciones KVA, el factor de potencia y cómo calcular la capacidad correcta.",
+    "es": "Calcule la capacidad del AVR sin errores: sume los vatios, aplique el factor de arranque del motor y añada un margen del 20-30 % antes de elegir.",
     "fr": "Découvrez comment dimensionner correctement un AVR pour vos besoins. Comprenez les puissances nominales KVA, le facteur de puissance et comment calculer la bonne capacité.",
     "ar": "تعلم كيفية قياس AVR بشكل صحيح لاحتياجاتك. افهم تقييمات KVA وعامل القدرة وكيفية حساب السعة الصحيحة.",
     "pt": "Aprenda como dimensionar corretamente um AVR para suas necessidades. Entenda as classificações KVA, fator de potência e como calcular a capacidade correta.",
@@ -214,7 +214,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题解答。本节是如何选择合适的AVR容量：完整选型指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas comunes que nos hacen nuestros clientes. Para orientación específica de proyectos, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas comunes que nos hacen nuestros clientes. Para orientación específica de proyectos, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cómo calculo los KVA que necesita mi AVR?</strong></p><p>Sume los vatios de todos los equipos, multiplique las cargas de motor por su factor de arranque y convierta con KVA = Vatios / (Factor de Potencia × 1000); después añada un margen del 20-30 %.</p><p><strong>¿Qué factor de potencia debo usar?</strong></p><p>Para cargas puramente resistivas el factor de potencia es 1,0, mientras que para cargas inductivas como motores y compresores suele ser de 0,7 a 0,8.</p><p><strong>¿Qué modelo YOKE sirve para un hogar completo con aire acondicionado?</strong></p><p>El SVC-10KVA es adecuado para todos los electrodomésticos del hogar, incluidos aires acondicionados, lavadoras y múltiples dispositivos.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «كيفية اختيار سعة AVR الصحيحة: دليل الحجم الكامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas Frequentes. Esta seção resume «Como escolher a capacidade correta do AVR: guia completo de dimensionamento». Consulte a versão em inglês para os detalhes técnicos completos.",

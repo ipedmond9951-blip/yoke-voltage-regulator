@@ -7,7 +7,7 @@
   "title": {
     "en": "Choosing AVR for African Markets: A Complete Sourcing Guide",
     "zh": "为非洲市场选择稳压器：完整采购指南",
-    "es": "Elegir AVR para Mercados Africanos: Guía Completa de Abastecimiento",
+    "es": "Cómo Elegir un AVR para el Mercado Africano: Guía de Compra",
     "fr": "Choosing Régulateur de Tension Automatique for Afriquen Markets: A Complete Sourcing Guide",
     "ar": "اختيار منظم الجهد للأسواق الأفريقي: دليل التوريد الشامل",
     "pt": "Escolher AVR para Mercados Africanos: Guia Completo de Fornecimento",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Africa presents unique power challenges with电压 fluctuations up to 280V. This guide covers everything importers and distributors need to know about sourcing AVR.",
     "zh": "非洲面临独特的电力挑战，电压波动高达280V。本指南涵盖进口商和分销商采购稳压器需要了解的一切。",
-    "es": "Choosing Regulador de Voltaje Automático for Áfrican Markets: A Complete Sourcing Guía - Guía completa con análisis experto y orientación práctica",
+    "es": "AVR para mercados africanos: la red oscila entre 160 V y 280 V sobre 220-240 V nominales; los AVR de YOKE corrigen con precisión de ±2 %.",
     "fr": "Choosing Régulateur de Tension Automatique for Afriquen Markets: A Complete Sourcing Guide - Guide complet avec analyse experte et conseils pratiques",
     "ar": "Choosing منظم الجهد التلقائي for أفريقياn Markets: A Complete Sourcing دليل - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Choosing Regulador de Tensão Automático for Áfrican Markets: A Complete Sourcing Guia - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是为非洲市场选择稳压器：完整采购指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Entre qué valores oscila el voltaje de red en los mercados africanos?</strong></p><p>En muchos mercados de África el voltaje de la red oscila entre 160 V y 280 V cuando el valor nominal es de 220-240 V, por lo que el AVR debe compensar esa amplitud.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrecen los AVR de YOKE?</strong></p><p>Según el modelo, los sistemas de YOKE entregan una precisión de regulación de ±2 % a ±5 % y tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Cuánta capacidad adicional conviene dejar al elegir el AVR?</strong></p><p>Recomendamos una unidad con al menos un 30 % de capacidad extra sobre la carga máxima calculada, para cubrir ampliaciones futuras y corrientes de arranque.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «اختيار منظم الجهد للأسواق الأفريقي: دليل التوريد الشامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Escolher AVR para Mercados Africanos: Guia Completo de Fornecimento». Consulte a versão em inglês para os detalhes técnicos completos.",

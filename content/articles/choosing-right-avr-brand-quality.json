@@ -7,7 +7,7 @@
   "title": {
     "en": "How to Choose the Right AVR Brand: Quality vs Price",
     "zh": "如何选择合适的稳压器品牌：质量与价格",
-    "es": "How to Choose the Right Regulador de Voltaje Automático Brand: Quality vs Precio",
+    "es": "Cómo Elegir una Marca de AVR: Calidad Frente al Precio",
     "fr": "How to Choose the Right Régulateur de Tension Automatique Brand: Quality vs Prix",
     "ar": "كيفية اختيار العلامة التجارية المناسبة لمنظم الجهد: الجودة مقابل السعر",
     "pt": "How to Choose the Right Regulador de Tensão Automático Brand: Quality vs Preço",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Not all AVR brands are created equal. Learn the key factors that separate quality AVR manufacturers from cheap imitations that fail prematurely.",
     "zh": "并非所有稳压器品牌都一样。了解将优质稳压器制造商与过早故障的廉价仿制品区分开来的关键因素。",
-    "es": "How to Choose the Right Regulador de Voltaje Automático Brand: Quality vs Precio - Guía completa con análisis experto y orientación práctica",
+    "es": "No todas las marcas de AVR son iguales: YOKE mantiene precisión de ±2 % a ±5 % y respuesta entre 10 y 500 ms, frente a imitaciones baratas.",
     "fr": "How to Choose the Right Régulateur de Tension Automatique Brand: Quality vs Prix - Guide complet avec analyse experte et conseils pratiques",
     "ar": "How to Choose the Right منظم الجهد التلقائي Brand: Quality vs السعر - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "How to Choose the Right Regulador de Tensão Automático Brand: Quality vs Preço - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是如何选择合适的稳压器品牌：质量与价格的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas comunes que nos hacen nuestros clientes. Para orientación específica de proyectos, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas comunes que nos hacen nuestros clientes. Para orientación específica de proyectos, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué precisión de regulación debe esperar de un AVR de calidad?</strong></p><p>Los sistemas AVR de YOKE responden con una precisión de ±2 % a ±5 % según el modelo y tiempos de respuesta de 10 ms a 500 ms.</p><p><strong>¿Por qué un AVR muy barato puede salir caro?</strong></p><p>Un solo incidente de falla de equipo inducida por el voltaje puede costar de 5 a 20 veces el costo anual de la protección con AVR.</p><p><strong>¿Qué cuidados de instalación exigen estas unidades?</strong></p><p>Monte el AVR en un área bien ventilada con separación mínima de 30 cm, en un circuito dedicado y con puesta a tierra conforme a los códigos eléctricos locales.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «كيفية اختيار العلامة التجارية المناسبة لمنظم الجهد: الجودة مقابل السعر». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions que nos clients posent le plus souvent. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «How to Choose the Right Regulador de Tensão Automático Brand: Quality vs Preço». Consulte a versão em inglês para os detalhes técnicos completos.",
