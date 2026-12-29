@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR for Underwater and Marine Applications",
     "zh": "水下和海洋应用AVR",
-    "es": "Regulador de Voltaje Automático for Underwater and Marine Aplicaciones",
+    "es": "AVR para Aplicaciones Subacuáticas y Marinas",
     "fr": "Régulateur de Tension Automatique for Underwater and Marine Applications",
     "ar": "منظم الجهد التلقائي للتطبيقات تحت المائية والبحرية",
     "pt": "Regulador de Tensão Automático for Underwater and Marine Aplicações",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR for Underwater and Marine Applications. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖水下和海洋应用AVR的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR for Underwater and Marine Applications. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Un AVR para entornos marinos y subacuáticos estabiliza la tensión frente a redes de 160 V a 280 V, con precisión de ±2 % a ±5 % y respuesta de 10 a 500 ms.",
     "fr": "Comprehensive guide covering AVR for Underwater and Marine Applications. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR for Underwater and Marine Applications. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR for Underwater and Marine Applications. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是水下和海洋应用AVR的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p><strong>¿Qué protección ofrece un AVR en entornos marinos y subacuáticos?</strong><p>Mantiene la tensión de salida estable aun cuando la red fluctúa con fuerza, por ejemplo entre 160 V y 280 V cuando la tensión nominal es de 220-240 V, evitando sobrecorrientes y daños en los equipos.</p><strong>¿Por qué son críticas las fluctuaciones de tensión en estas aplicaciones?</strong><p>Según el informe eléctrico 2024 de la IEA, los fallos relacionados con la tensión suponen cerca del 23 % del tiempo de inactividad no planificado, con costes que van de $10.000 por hora en entornos comerciales ligeros a más de $250.000 en plantas de fabricación.</p><strong>¿Qué precisión y tiempo de respuesta ofrecen los sistemas YOKE?</strong><p>Los AVR de YOKE trabajan con una precisión de regulación de ±2 % a ±5 % según el modelo y tiempos de respuesta de entre 10 ms y 500 ms.</p><strong>¿Qué errores conviene evitar al instalar un AVR?</strong><p>El más común es subdimensionar la capacidad: recomendamos al menos un 30 % de margen sobre la carga máxima calculada. El segundo es una conexión a tierra deficiente, ya que el electrodo debe ofrecer una resistencia inferior a 5 ohmios.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد التلقائي للتطبيقات تحت المائية والبحرية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático for Underwater and Marine Aplicações». Consulte a versão em inglês para os detalhes técnicos completos.",

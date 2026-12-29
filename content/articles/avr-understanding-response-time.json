@@ -7,7 +7,7 @@
   "title": {
     "en": "Understanding AVR Response Time: Why Speed Matters",
     "zh": "了解稳压器响应时间：为什么速度很重要",
-    "es": "Understanding Regulador de Voltaje Automático Response Time: Why Speed Matters",
+    "es": "Tiempo de Respuesta del AVR: Por Qué Importa la Velocidad",
     "fr": "Understanding Régulateur de Tension Automatique Response Time: Why Speed Matters",
     "ar": "فهم وقت استجابة منظم الجهد: لماذا السرعة مهمة",
     "pt": "Understanding Regulador de Tensão Automático Response Time: Why Speed Matters",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Response time is a critical AVR specification. Learn how fast voltage correction prevents damage, and what response times are needed for different applications.",
     "zh": "响应时间是稳压器的重要规格。了解快速电压校正如何防止损坏，以及不同应用需要什么响应时间。",
-    "es": "Understanding Regulador de Voltaje Automático Response Time: Why Speed Matters - Guía completa con análisis experto y orientación práctica",
+    "es": "El tiempo de respuesta define si un AVR protege ante transitorios rápidos. Conozca los rangos de 10 ms a 500 ms y la precisión de ±2 % a ±5 %.",
     "fr": "Understanding Régulateur de Tension Automatique Response Time: Why Speed Matters - Guide complet avec analyse experte et conseils pratiques",
     "ar": "Understanding منظم الجهد التلقائي Response Time: Why Speed Matters - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Understanding Regulador de Tensão Automático Response Time: Why Speed Matters - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是了解稳压器响应时间：为什么速度很重要的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p><strong>¿Qué es el tiempo de respuesta de un AVR?</strong><p>Es el intervalo que tarda el regulador en detectar una variación de tensión y corregirla. En los sistemas YOKE oscila entre 10 ms y 500 ms según el modelo, con una precisión de regulación de ±2 % a ±5 %.</p><strong>¿Por qué importa la velocidad de respuesta?</strong><p>Una respuesta rápida permite proteger frente a transitorios bruscos, como sobretensiones provocadas por rayos, y no solo frente a caídas lentas de tensión. Los equipos diseñados para 220-240 V ±10 % se dañan cuando la entrada oscila entre 160 V y 280 V.</p><strong>¿Cuánto cuesta un fallo por variaciones de tensión?</strong><p>Según el informe eléctrico 2024 de la IEA, los fallos relacionados con la tensión suponen cerca del 23 % del tiempo de inactividad no planificado. Un solo incidente puede costar entre 5 y 20 veces el coste anual de la protección con AVR.</p><strong>¿Cómo dimensionar correctamente el AVR?</strong><p>Con 15 años de experiencia en campo, recomendamos elegir una unidad con al menos un 30 % de margen adicional sobre la carga pico medida, para cubrir corrientes de arranque y ampliaciones futuras.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «فهم وقت استجابة منظم الجهد: لماذا السرعة مهمة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Understanding Regulador de Tensão Automático Response Time: Why Speed Matters». Consulte a versão em inglês para os detalhes técnicos completos.",
