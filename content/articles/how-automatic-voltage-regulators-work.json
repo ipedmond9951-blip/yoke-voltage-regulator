@@ -7,7 +7,7 @@
   "title": {
     "en": "How Automatic Voltage Regulators (AVR) Work: A Complete...",
     "zh": "自动电压调节器（AVR）工作原理：完整技术指南",
-    "es": "Cómo funcionan los reguladores automáticos de voltaje (AVR): guía técnica completa",
+    "es": "Cómo Funciona un Regulador Automático de Voltaje AVR",
     "fr": "Comment fonctionnent les régulateurs automatiques de tension (AVR) : guide technique complet",
     "ar": "كيف تعمل منظمات الجهد التلقائية (AVR): دليل تقني شامل",
     "pt": "Como funcionam os reguladores automáticos de tensão (AVR): guia técnico completo",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Learn how automatic voltage regulators (AVR) stabilize power supply, protect equipment from voltage fluctuations, and ensure consistent electrical output...",
     "zh": "了解自动电压调节器（AVR）如何稳定电源、保护设备免受电压波动影响，并确保家庭和工业的稳定电力输出。",
-    "es": "Aprenda cómo los reguladores automáticos de voltaje (AVR) estabilizan el suministro de energía, protegen los equipos de las fluctuaciones de voltaje y garantizan una salida eléctrica constante.",
+    "es": "Un AVR regula el voltaje en lazo cerrado: sensores, control y servomotor corrigen desviaciones en menos de un segundo. Conozca su principio.",
     "fr": "Découvrez comment les régulateurs automatiques de tension (AVR) stabilisent l'alimentation électrique, protègent les équipements contre les fluctuations de tension et garantissent une sortie électrique constante.",
     "ar": "تعلم كيف تعمل منظمات الجهد التلقائية (AVR) على تثبيت إمدادات الطاقة وحماية المعدات من تقلبات الجهد وضمان إخراج كهربائي متسق.",
     "pt": "Aprenda como os reguladores automáticos de tensão (AVR) estabilizam o fornecimento de energia, protegem equipamentos de flutuações de tensão e garantem saída elétrica consistente.",
@@ -241,7 +241,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题解答。本节是自动电压调节器（AVR）工作原理：完整技术指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>\n<h3>Preguntas frecuentes</h3>\n<p><strong>¿Cómo funciona un regulador automático de voltaje?</strong></p>\n<p>Opera con un sistema de realimentación en lazo cerrado: los sensores muestrean el voltaje de salida varias veces por segundo, el circuito de control lo compara con una referencia de 220 V o 110 V y activa los devanados de elevación o reducción para devolverlo al rango deseado, en general en menos de un segundo.</p>\n<p><strong>¿Qué diferencia hay entre las series SVC y TND?</strong></p>\n<p>La serie SVC usa un motor de servocomando para un ajuste suave y continuo con precisión de ±1-2%; la serie TND emplea conmutación de tomas para pasos discretos de voltaje, con un tiempo de respuesta más rápido y mayor eficiencia.</p>\n<p><strong>¿Qué capacidad de AVR conviene elegir?</strong></p>\n<p>YOKE ofrece unidades de 3 KVA a 60 KVA. Se recomienda seleccionar una unidad con al menos un 30% de capacidad adicional por encima de la carga máxima, dejando margen para ampliaciones futuras y corrientes de arranque.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «كيف تعمل منظمات الجهد التلقائية (AVR): دليل تقني شامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions que nos clients posent fréquemment. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas Frequentes. Esta seção resume «Como funcionam os reguladores automáticos de tensão (AVR): guia técnico completo». Consulte a versão em inglês para os detalhes técnicos completos.",

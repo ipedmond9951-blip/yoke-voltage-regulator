@@ -16,34 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "energy-efficiency-cost-savings-avr",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "how-automatic-voltage-regulators-work",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "how-avr-protects-air-conditioners",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "how-power-quality-affects-manufacturing",
       "fails": [
         "desc-english-residue",
@@ -29471,8 +29443,23 @@
       "lang": "es",
       "slug": "east-africa-avr-trade",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "energy-efficiency-cost-savings-avr",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "how-automatic-voltage-regulators-work",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "how-avr-protects-air-conditioners",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-29T19:57:16Z",
-  "lastRunNote": "GEO/SEO pass 3 es articles: common-avr-myths-debunked digital-vs-relay-avr-comparison east-africa-avr-trade (title/desc/faq rewritten pure es; body ratio already ok; gate exit0; committed + pushed origin/main). NOTE: unrelated dirty src/ edits + root scratch files left untouched (outside pipeline whitelist)."
+  "last_run": "2026-12-29T20:27:02Z",
+  "lastRunNote": "GEO/SEO pass 3 es articles: energy-efficiency-cost-savings-avr how-automatic-voltage-regulators-work how-avr-protects-air-conditioners (title<=60 pure es, desc 135-155 pure es, faq>=3 structured Q from body facts; #3 intro first sentence rewritten to direct answer; body ratio already ok; external worldbank.org/en URL left intact; gate exit0 for all three). Only content/articles/ + queue staged; unrelated dirty src/ + root scratch files untouched."
 }

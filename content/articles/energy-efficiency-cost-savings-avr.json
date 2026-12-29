@@ -7,7 +7,7 @@
   "title": {
     "en": "Energy Efficiency and Cost Savings with Voltage Stabilizers",
     "zh": "电压稳压器的能源效率和成本节省",
-    "es": "Eficiencia energética y ahorros de costos con estabilizadores de voltaje",
+    "es": "Ahorro de Energía y Costos con Estabilizador AVR",
     "fr": "Efficacité énergétique et économies avec les stabilisateurs de tension",
     "ar": "كفاءة الطاقة وتوفير التكاليف مع منظمات الجهد",
     "pt": "Eficiência energética e economia de custos com estabilizadores de tensão",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Discover how voltage stabilizers reduce energy consumption and lower electricity bills. Learn about the hidden costs of voltage instability and how AVR...",
     "zh": "了解电压稳压器如何降低能耗和电费。了解电压不稳定的隐藏成本以及AVR投资如何收回成本。",
-    "es": "Descubra cómo los estabilizadores de voltaje reducen el consumo de energía y lowered las facturas de electricidad.",
+    "es": "Los estabilizadores AVR mantienen el voltaje en ±2-4%, evitan desperdiciar del 5 al 15% de energía y reducen fallas. Conozca su ahorro y su retorno.",
     "fr": "Découvrez comment les stabilisateurs de tension réduisent la consommation d'énergie et lowers les factures d'électricité.",
     "ar": "اكتشف كيف تقلل منظمات الجهد من استهلاك الطاقة وتخفض فواتير الكهرباء.",
     "pt": "Descubra como os estabilizadores de tensão reduzem o consumo de energia e baixam as contas de eletricidade.",
@@ -187,7 +187,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题解答。本节是电压稳压器的能源效率和成本节省的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindarle una consulta gratuita.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindarle una consulta gratuita.</p>\n<h3>Preguntas frecuentes</h3>\n<p><strong>¿Cuánta energía se desperdicia por la inestabilidad de voltaje?</strong></p>\n<p>La subtensión obliga a motores y transformadores a demandar más corriente, lo que desperdicia entre un 5% y un 15% de energía extra; además, muchos dispositivos rinden solo un 85-90% de eficiencia cuando el voltaje está fuera del rango de 220 V ± 5%.</p>\n<p><strong>¿Qué ahorro puedo esperar de un estabilizador AVR?</strong></p>\n<p>Las instalaciones típicas de YOKE reportan reducciones del 6-12% en el consumo de kWh durante el primer ciclo de facturación, y la mayoría de las instalaciones alcanza la recuperación de la inversión entre 6 y 18 meses.</p>\n<p><strong>¿Qué certificaciones tienen los AVR de YOKE?</strong></p>\n<p>Los AVR de YOKE cuentan con certificaciones CE y CB y fabricación bajo ISO 9001, respaldadas por datos de eficiencia reales de 23 países.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «كفاءة الطاقة وتوفير التكاليف مع منظمات الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions que nos clients posent fréquemment. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas Frequentes. Esta seção resume «Eficiência energética e economia de custos com estabilizadores de tensão». Consulte a versão em inglês para os detalhes técnicos completos.",
