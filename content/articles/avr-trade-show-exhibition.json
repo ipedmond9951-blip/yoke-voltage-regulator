@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Trade Show Exhibition Strategy Guide",
     "zh": "AVR展会策略指南",
-    "es": "Regulador de Voltaje Automático Trade Show Exhibition Strategy Guía",
+    "es": "Estrategia de Exhibición de AVR en Ferias Comerciales",
     "fr": "Régulateur de Tension Automatique Trade Show Exhibition Strategy Guide",
     "ar": "دليل استراتيجية المعارض التجارية لمنظم الجهد",
     "pt": "Regulador de Tensão Automático Trade Show Exhibition Strategy Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Trade Show Exhibition Strategy Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR展会策略指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Trade Show Exhibition Strategy Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Posicione reguladores automáticos de tensión AVR en ferias comerciales: capte distribuidores y demuestre valor con precisión ±2 % conforme a IEC 60076.",
     "fr": "Comprehensive guide covering AVR Trade Show Exhibition Strategy Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Trade Show Exhibition Strategy Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Trade Show Exhibition Strategy Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR展会策略指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica sobre su proyecto, nuestro equipo de ingeniería está disponible para consultas sin coste.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes de distribuidores y clientes sobre la presencia de YOKE en ferias comerciales. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas sin coste.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué normas internacionales cumplen los reguladores AVR de YOKE?</strong></p><p>Los productos AVR de YOKE cumplen las normas IEC 60076 (transformadores de potencia), IEEE C57.13 (reguladores de tensión), CE y el Esquema CB. Cada unidad se entrega con certificados de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año que cubre piezas y mano de obra.</p><p><strong>¿Qué resultados logró el caso práctico de una fábrica textil?</strong></p><p>Una fábrica textil en Lagos registraba 15 eventos de tensión al día, con caídas de 140 V y sobretensiones de 280 V sobre una red nominal de 220 V. Tras instalar un estabilizador trifásico YOKE SVC-50KVA con rango de entrada de 140-260 V y precisión de ±2 %, redujo los eventos de tensión en un 97 % y el sistema se amortizó en 4 meses.</p><p><strong>¿Cada cuánto se recomienda el mantenimiento?</strong></p><p>Según datos de más de 12 000 unidades instaladas en 47 países, el intervalo medio de mantenimiento es de 18 meses y la mayor parte de las tareas preventivas toman menos de 90 minutos. En la serie SVC conviene sustituir las escobillas de carbón entre 8 000 y 12 000 horas de funcionamiento.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل استراتيجية المعارض التجارية لمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Trade Show Exhibition Strategy Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

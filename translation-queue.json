@@ -16,67 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-trade-show-exhibition",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-training-certification",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-transformer-technology-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-transport-handling",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-tripping-causes-solutions",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-troubleshooting-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-understanding-response-time",
       "fails": [
         "faq-unstructured",
@@ -29555,8 +29494,38 @@
       "lang": "es",
       "slug": "avr-trade-credit-finance",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-trade-show-exhibition",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-training-certification",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-transformer-technology-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-transport-handling",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-tripping-causes-solutions",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-troubleshooting-guide",
+      "geo": "pass"
     }
   ],
-  "last_run": "20261229T005617",
-  "lastRunNote": "geo-es 20261229T005617: head3 (avr-testing-certification-standards, avr-total-cost-ownership, avr-trade-credit-finance) content produced by prior interrupted run now verified gate-PASS (geo_check exit 0), advanced pending->done; also committed their content which was left uncommitted. Separately committed content fixes for 3 already-done articles (avr-storage-guidelines, avr-supply-chain-resilience, avr-svc-vs-tnd-series) whose HEAD content failed the gate. Non-pipeline src/ WhatsApp changes left untouched. pending=2515 done=284"
+  "last_run": "20261228T182800",
+  "lastRunNote": "geo-es 20261228T182800: head3 (avr-transport-handling, avr-tripping-causes-solutions, avr-troubleshooting-guide) remediated title/desc/faq, all geo_check exit 0 -> done. Also committed 6 prior-run gate-passing es articles (storage-guidelines, supply-chain-resilience, svc-vs-tnd-series, trade-show-exhibition, training-certification, transformer-technology-guide) left uncommitted by prior run (already in done). pending=2509 done=290"
 }

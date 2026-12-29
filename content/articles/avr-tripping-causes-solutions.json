@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Tripping: Causes and Solutions",
     "zh": "稳压器跳闸：原因和解决方案",
-    "es": "Regulador de Voltaje Automático Tripping: Causes and Solutions",
+    "es": "Regulador AVR que Dispara: Causas y Soluciones",
     "fr": "Régulateur de Tension Automatique Tripping: Causes and Solutions",
     "ar": "انقطاع منظم الجهد: الأسباب والحلول",
     "pt": "Regulador de Tensão Automático Tripping: Causes and Solutions",
@@ -19,7 +19,7 @@
   "description": {
     "en": "When your AVR keeps tripping, it is trying to tell you something. Learn the most common causes of AVR tripping and how to diagnose the underlying problem.",
     "zh": "当您的稳压器不断跳闸时，它正试图告诉您什么。了解稳压器跳闸的最常见原因以及如何诊断潜在问题。",
-    "es": "Regulador de Voltaje Automático Tripping: Causes and Solutions - Guía completa con análisis experto y orientación práctica",
+    "es": "¿Su regulador AVR se dispara seguido? Identifique sobretensiones, caídas a 140 V y sobrecargas, y corríjalas con precisión de ±2% y respuesta de 10 ms.",
     "fr": "Régulateur de Tension Automatique Tripping: Causes and Solutions - Guide complet avec analyse experte et conseils pratiques",
     "ar": "منظم الجهد التلقائي Tripping: Causes and Solutions - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Regulador de Tensão Automático Tripping: Causes and Solutions - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是稳压器跳闸：原因和解决方案的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica para su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Estas son las consultas más comunes sobre los disparos del regulador automático de voltaje. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué mi regulador AVR se dispara con frecuencia?</strong></p><p>En muchas redes el voltaje oscila entre 160V y 280V sobre una nominal de 220-240V. Las sobrecargas y las caídas que llegan a 140V, como ocurrió en una planta textil de Lagos con 15 eventos al día, provocan disparos del equipo.</p><p><strong>¿Qué precisión y tiempo de respuesta corrigen estos disparos?</strong></p><p>Los sistemas AVR de YOKE responden con una precisión de regulación de ±2% a ±5% según el modelo y tiempos de respuesta de entre 10ms y 500ms, manteniendo el voltaje estable.</p><p><strong>¿Cuánta capacidad adicional conviene para evitar disparos por arranque?</strong></p><p>Recomendamos una unidad con al menos un 30% de capacidad extra sobre la carga máxima, para cubrir corrientes de arranque y futuras ampliaciones sin que el equipo se dispare.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «انقطاع منظم الجهد: الأسباب والحلول». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Tripping: Causes and Solutions». Consulte a versão em inglês para os detalhes técnicos completos.",

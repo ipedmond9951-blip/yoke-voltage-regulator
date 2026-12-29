@@ -7,7 +7,7 @@
   "title": {
     "en": "SVC vs TND Series: Comprehensive AVR Comparison",
     "zh": "SVC vs TND系列：综合AVR比较",
-    "es": "SVC vs TND Series: Comprehensive Regulador de Voltaje Automático Comparación",
+    "es": "Series SVC y TND: Comparación de Reguladores AVR",
     "fr": "SVC vs TND Series: Comprehensive Régulateur de Tension Automatique Comparaison",
     "ar": "سلسلة SVC مقابل TND: مقارنة شاملة لمنظم الجهد",
     "pt": "SVC vs TND Series: Comprehensive Regulador de Tensão Automático Comparison",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering SVC vs TND Series: Comprehensive AVR Comparison. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖SVC vs TND系列：综合AVR比较的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering SVC vs TND Series: Comprehensive AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Comparación entre las series SVC y TND de reguladores de voltaje (AVR): eficiencia del 95 % frente al 97 %, respuesta subsegundo y precisión ±2 %.",
     "fr": "Comprehensive guide covering SVC vs TND Series: Comprehensive AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering SVC vs TND Series: Comprehensive AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering SVC vs TND Series: Comprehensive AVR Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是SVC vs TND系列：综合AVR比较的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación se presentan respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes para comparar las series SVC y TND de reguladores automáticos de voltaje (AVR).</p><strong>¿Cuál es la diferencia de eficiencia entre SVC y TND?</strong><p>La serie SVC alcanza una eficiencia superior al 95 % con carga nominal, mientras que la serie TND llega al 97 %.</p><strong>¿Qué serie ofrece una respuesta más rápida?</strong><p>El tiempo de respuesta suele ser inferior a 1 segundo en la serie SVC e inferior a 0,5 segundos en la serie TND.</p><strong>¿Qué modelos incluye la familia YOKE AVR?</strong><p>La familia incluye el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA, cada uno diseñado para perfiles de carga y condiciones ambientales específicos.</p><strong>¿Cuándo conviene combinar un AVR con un UPS?</strong><p>Para cargas críticas se recomienda un AVR como capa primaria de estabilización complementado con un UPS para protección instantánea ante cortes, ya que los sistemas UPS tienen una autonomía limitada de 5 a 30 minutos.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «سلسلة SVC مقابل TND: مقارنة شاملة لمنظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «SVC vs TND Series: Comprehensive Regulador de Tensão Automático Comparison». Consulte a versão em inglês para os detalhes técnicos completos.",

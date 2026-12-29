@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Transport and Handling: Safe Movement Guide",
     "zh": "AVR运输和处理：安全移动指南",
-    "es": "Regulador de Voltaje Automático Transport and Handling: Safe Movement Guía",
+    "es": "Transporte y Manipulación Segura de Reguladores AVR",
     "fr": "Régulateur de Tension Automatique Transport and Handling: Safe Movement Guide",
     "ar": "نقل ومناولة منظم الجهد: دليل النقل الآمن",
     "pt": "Regulador de Tensão Automático Transport and Handling: Safe Movement Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Transport and Handling: Safe Movement Guide. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR运输和处理：安全移动指南的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Transport and Handling: Safe Movement Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Guía para trasladar y manipular reguladores AVR sin dañarlos: rango de entrada 140-260 V, ventilación de 30 cm y puesta a tierra menor de 5 ohmios.",
     "fr": "Comprehensive guide covering AVR Transport and Handling: Safe Movement Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Transport and Handling: Safe Movement Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Transport and Handling: Safe Movement Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR运输和处理：安全移动指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes sobre el traslado y la manipulación de reguladores automáticos de voltaje. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué rango de voltaje de entrada admiten estos reguladores?</strong></p><p>Las unidades YOKE aceptan normalmente un rango de entrada de 140-260 V (o 150-250 V en versiones monofásicas) y sostienen una salida estable frente a redes nominales de 220-240 V que oscilan entre 160V y 280V.</p><p><strong>¿Cómo evitar daños al mover el equipo?</strong></p><p>Monte el AVR en una zona bien ventilada con una separación mínima de 30 cm, nunca bajo luz solar directa, y conéctelo a un circuito dedicado en lugar de compartirlo con aparatos de alta carga.</p><p><strong>¿Qué margen de capacidad conviene al dimensionar el AVR?</strong></p><p>Seleccione una unidad con al menos un 30% de capacidad adicional sobre la carga máxima, una puesta a tierra menor de 5 ohmios y buena ventilación, ya que temperaturas superiores a 40°C acortan la vida útil de los componentes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «نقل ومناولة منظم الجهد: دليل النقل الآمن». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions les plus fréquentes que nous posent nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>\n",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Transport and Handling: Safe Movement Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

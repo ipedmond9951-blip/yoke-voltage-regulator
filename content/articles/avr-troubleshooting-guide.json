@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Troubleshooting: Step-by-Step Diagnosis",
     "zh": "AVR故障排除：逐步诊断",
-    "es": "Regulador de Voltaje Automático Solución de Problemas: Step-by-Step Diagnosis",
+    "es": "Solución de Problemas del Regulador AVR",
     "fr": "Régulateur de Tension Automatique Troubleshooting: Step-by-Step Diagnosis",
     "ar": "استكشاف أخطاء منظم الجهد: تشخيص خطوة بخطوة",
     "pt": "Regulador de Tensão Automático Troubleshooting: Step-by-Step Diagnosis",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Troubleshooting: Step-by-Step Diagnosis. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR故障排除：逐步诊断的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Troubleshooting: Step-by-Step Diagnosis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Diagnostique fallas del regulador AVR: revise la entrada de 140-260 V, la respuesta de 10-500 ms y la precisión de ±2% antes de contactar al fabricante.",
     "fr": "Comprehensive guide covering AVR Troubleshooting: Step-by-Step Diagnosis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Troubleshooting: Step-by-Step Diagnosis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Troubleshooting: Step-by-Step Diagnosis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR故障排除：逐步诊断的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica para su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Recopilamos las preguntas más frecuentes sobre el diagnóstico de fallas del regulador automático de voltaje. Para orientación específica de su proyecto, nuestro equipo de ingeniería brinda una consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cómo comienzo el diagnóstico de un problema de voltaje?</strong></p><p>Realice una auditoría de la calidad de la energía con equipos de medición conformes con IEC 61000-4-30 y documente todos los eventos de voltaje durante un mínimo de 7 días para capturar los ciclos operativos semanales.</p><p><strong>¿Qué parámetros debo verificar primero?</strong></p><p>Revise el rango de entrada (normalmente 140-260V), la precisión del voltaje de salida (±2% a ±5%) y una eficiencia superior al 95% en condiciones de carga nominal.</p><p><strong>¿Qué señal indica que el problema quedó resuelto?</strong></p><p>En una planta textil de Lagos que sufría 15 eventos de voltaje al día, la instalación de un YOKE SVC-50KVA con precisión de ±2% logró una reducción del 97% en los eventos que afectaban la producción.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «استكشاف أخطاء منظم الجهد: تشخيص خطوة بخطوة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes posées par nos clients. Pour des conseils propres à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Troubleshooting: Step-by-Step Diagnosis». Consulte a versão em inglês para os detalhes técnicos completos.",

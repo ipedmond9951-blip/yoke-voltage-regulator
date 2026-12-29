@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Storage Guidelines: Long-Term Preservation",
     "zh": "AVR储存指南：长期保存",
-    "es": "Regulador de Voltaje Automático Storage Guíalines: Long-Term Preservation",
+    "es": "Almacenamiento de AVR para Conservación Prolongada",
     "fr": "Régulateur de Tension Automatique Storage Guidelines: Long-Term Preservation",
     "ar": "إرشادات تخزين منظم الجهد: الحفظ طويل الأمد",
     "pt": "Regulador de Tensão Automático Storage Guialines: Long-Term Preservation",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Storage Guidelines: Long-Term Preservation. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR储存指南：长期保存的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Storage Guidelines: Long-Term Preservation. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Guía para almacenar reguladores automáticos de voltaje (AVR): ventilación de 30 cm por lado, rango de entrada 140-260 V y precisión de ±2 %.",
     "fr": "Comprehensive guide covering AVR Storage Guidelines: Long-Term Preservation. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Storage Guidelines: Long-Term Preservation. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Storage Guidelines: Long-Term Preservation. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR储存指南：长期保存的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes sobre el almacenamiento y la conservación prolongada de reguladores automáticos de voltaje (AVR).</p><strong>¿Cada cuánto se debe revisar un AVR en conservación prolongada?</strong><p>El intervalo medio de mantenimiento de un sistema YOKE AVR correctamente instalado es de 18 meses; en climas tropicales (ambiente superior a 35 °C) o entornos con mucho polvo conviene pasar a inspecciones semestrales.</p><strong>¿Cómo debe colocarse el AVR durante su almacenamiento?</strong><p>Se recomienda una zona bien ventilada con una separación mínima de 30 cm por todos los lados, evitando la luz solar directa, espacios cerrados sin flujo de aire y temperaturas ambiente superiores a 40 °C, que reducen la vida útil de los componentes.</p><strong>¿Cuándo corresponde reemplazar las escobillas de carbón?</strong><p>En la serie SVC el cambio de escobillas de carbón es el desgaste más habitual y suele requerirse tras 8.000-12.000 horas de funcionamiento, según el perfil de carga y las condiciones ambientales.</p><strong>¿Qué documentación debe conservarse de cada unidad?</strong><p>Cada unidad se entrega con certificados de ensayo de tipo e informes de ensayos de rutina conforme a IEC 60076, IEEE C57.13, CE y el Esquema CB, además de una garantía internacional de 1 año sobre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «إرشادات تخزين منظم الجهد: الحفظ طويل الأمد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes posées par nos clients. Pour un conseil spécifique à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Storage Guialines: Long-Term Preservation». Consulte a versão em inglês para os detalhes técnicos completos.",

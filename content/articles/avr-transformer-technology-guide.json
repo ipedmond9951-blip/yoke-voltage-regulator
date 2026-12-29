@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Transformer Technology: Core Principles Explained",
     "zh": "AVR变压器技术：核心原理详解",
-    "es": "Regulador de Voltaje Automático Transformador Technology: Core Principles Explained",
+    "es": "Tecnología de Transformador y Núcleo de los Reguladores AVR",
     "fr": "Régulateur de Tension Automatique Transformer Technology: Core Principles Explained",
     "ar": "تقنية محول منظم الجهد: شرح المبادئ الأساسية",
     "pt": "Regulador de Tensão Automático Transformer Technology: Core Principles Explained",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Transformer Technology: Core Principles Explained. Expert analysis and practical guidance for making informed decisions...",
     "zh": "涵盖AVR变压器技术：核心原理详解的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Transformer Technology: Core Principles Explained. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Tecnología de transformador AVR: núcleos toroidales y EI, precisión de ±2 % a ±3 %, eficiencia superior al 95 % y normas IEC 60076, IEEE C57.13, CE.",
     "fr": "Comprehensive guide covering AVR Transformer Technology: Core Principles Explained. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Transformer Technology: Core Principles Explained. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Transformer Technology: Core Principles Explained. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR变压器技术：核心原理详解的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre la tecnología de transformador de los reguladores YOKE. Para orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas sin coste.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué especificaciones definen un transformador AVR?</strong></p><p>Los parámetros clave son el rango de entrada (habitualmente 140-260 V, o 150-250 V en unidades monofásicas), la precisión de salida (±2 % a ±3 % según la serie), el tiempo de respuesta (menos de 1 segundo en la serie SVC y menos de 0,5 segundos en la TND) y una eficiencia superior al 95 % a carga nominal.</p><p><strong>¿Cómo se compara un AVR con un sistema UPS?</strong></p><p>Los sistemas AVR de YOKE ofrecen respuesta subsegundo, una eficiencia superior al 95 %, una vida útil de 10 a 15 años y un coste total de propiedad entre un 30 % y un 50 % menor que un UPS equivalente, cuya autonomía suele limitarse a 5-30 minutos.</p><p><strong>¿Qué normas regulan esta tecnología?</strong></p><p>Los productos cumplen IEC 60076, IEEE C57.13, CE y el Esquema CB. Cada unidad incluye certificados de ensayo de tipo e informes de ensayos de rutina, con una garantía internacional de 1 año que cubre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تقنية محول منظم الجهد: شرح المبادئ الأساسية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions les plus fréquentes que nous posent nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>\n",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Transformer Technology: Core Principles Explained». Consulte a versão em inglês para os detalhes técnicos completos.",
