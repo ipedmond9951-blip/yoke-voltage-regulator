@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Warranty Terms by Brand Comparison",
     "zh": "各品牌AVR保修条款比较",
-    "es": "Regulador de Voltaje Automático Garantía Terms by Brand Comparación",
+    "es": "Términos de Garantía del AVR por Marca: Guía YOKE",
     "fr": "Régulateur de Tension Automatique Warranty Terms by Brand Comparaison",
     "ar": "مقارنة شروط ضمان منظم الجهد حسب العلامة التجارية",
     "pt": "Regulador de Tensão Automático Warranty Terms by Brand Comparison",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Warranty Terms by Brand Comparison. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖各品牌AVR保修条款比较的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR Warranty Terms by Brand Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Revisa los términos de garantía del AVR por marca y por qué YOKE destaca: ±2% a ±5% de precisión, respuesta de 10 a 500 ms y 18 meses entre mantenimientos.",
     "fr": "Comprehensive guide covering AVR Warranty Terms by Brand Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Warranty Terms by Brand Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Warranty Terms by Brand Comparison. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是各品牌AVR保修条款比较的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p>",
+        "es": "<p>Respondemos las dudas más comunes sobre los términos de garantía del AVR por marca.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué términos de mantenimiento definen el valor de la garantía?</strong></p><p>El intervalo mediano recomendado es de 18 meses, con escobillas de carbón para cambiar entre 8,000 y 12,000 horas de operación según el perfil de carga.</p><p><strong>¿Qué rangos de operación cubre el AVR YOKE?</strong></p><p>Cubre una entrada típica de 140-260 V o 150-250 V monofásica, con precisión de salida de ±2% a ±3% y una respuesta menor a 1 segundo en la serie SVC.</p><p><strong>¿Qué factores acortan la vida del equipo y afectan la garantía?</strong></p><p>Conviene instalarlo en ambientes ventilados por debajo de 40°C, con puesta a tierra dedicada por debajo de 5 ohms y al menos 30% de capacidad adicional sobre la carga máxima.</p><p><strong>¿Qué normas y certificaciones respaldan el AVR?</strong></p><p>Los equipos están respaldados por IEC 60076, IEEE C57.13, CE, CB Scheme y componentes conformes con RoHS.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «مقارنة شروط ضمان منظم الجهد حسب العلامة التجارية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Warranty Terms by Brand Comparison». Consulte a versão em inglês para os detalhes técnicos completos.",
