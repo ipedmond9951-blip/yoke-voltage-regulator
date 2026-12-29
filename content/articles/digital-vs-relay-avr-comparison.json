@@ -7,7 +7,7 @@
   "title": {
     "en": "Digital vs Relay AVR: Which Technology is Better?",
     "zh": "数字式与继电器式稳压器：哪种技术更好？",
-    "es": "Digital vs Relay Regulador de Voltaje Automático: Which Technology is Better?",
+    "es": "AVR digital frente a relé: qué tecnología conviene",
     "fr": "Digital vs Relay Régulateur de Tension Automatique: Which Technology is Better?",
     "ar": "رقمي مقابل ريلاي AVR: أي تقنية أفضل؟",
     "pt": "Digital vs Relay Regulador de Tensão Automático: Which Technology is Better?",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Two main AVR technologies compete in the market. Understanding the differences between digital (servo) and relay-type AVR helps you make an informed purchase.",
     "zh": "两种主要的稳压器技术在市场上竞争。了解数字式（伺服）和继电器式稳压器之间的差异，帮助您做出明智的购买决定。",
-    "es": "Digital vs Relay Regulador de Voltaje Automático: Which Technology is Better? - Guía completa con análisis experto y orientación práctica",
+    "es": "Compare el AVR digital de servomotor y el de relé: precisión de ±2% a ±5%, respuesta de 10 a 500 ms y costos reales. Elija bien para su red.",
     "fr": "Digital vs Relay Régulateur de Tension Automatique: Which Technology is Better? - Guide complet avec analyse experte et conseils pratiques",
     "ar": "Digital vs Relay منظم الجهد التلقائي: Which Technology is Better? - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Digital vs Relay Regulador de Tensão Automático: Which Technology is Better? - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是数字式与继电器式稳压器：哪种技术更好？的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas sin coste.</p>",
+        "es": "<p>Estas son las consultas más habituales al elegir entre tecnología digital y de relé. Nuestro equipo de ingeniería ofrece consultoría gratuita para su caso.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué ofrece más precisión, el AVR digital o el de relé?</strong></p><p>Los AVR de YOKE entregan una precisión de regulación de ±2% a ±5% según el modelo. La serie TND, de control por servomotor, responde en menos de 0,5 s frente a menos de 1 s de la serie SVC, lo que favorece al digital cuando se exige mayor velocidad de corrección.</p><p><strong>¿Cuánto duran y cuánto cuestan frente a un SAI?</strong></p><p>La vida útil operativa es de 10 a 15 años y el costo total de propiedad resulta 30% a 50% menor que un SAI equivalente; el SAI solo ofrece respaldo de entre 5 y 30 minutos.</p><p><strong>¿Conviene combinar ambas tecnologías?</strong></p><p>Para cargas críticas recomendamos un enfoque en capas: un AVR como acondicionamiento primario de tensión más un SAI pequeño para la protección instantánea de los equipos más sensibles.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «رقمي مقابل ريلاي AVR: أي تقنية أفضل؟». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus courantes posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Digital vs Relay Regulador de Tensão Automático: Which Technology is Better?». Consulte a versão em inglês para os detalhes técnicos completos.",

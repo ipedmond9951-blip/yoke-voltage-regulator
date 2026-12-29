@@ -16,61 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "choosing-avr-african-market-guide",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "choosing-right-avr-brand-quality",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "choosing-right-avr-capacity",
-      "fails": [
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "common-avr-myths-debunked",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "digital-vs-relay-avr-comparison",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "east-africa-avr-trade",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "energy-efficiency-cost-savings-avr",
       "fails": [
         "desc-length-out-of-band",
@@ -29496,8 +29441,38 @@
       "lang": "es",
       "slug": "central-africa-avr-trade",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "choosing-avr-african-market-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "choosing-right-avr-brand-quality",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "choosing-right-avr-capacity",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "common-avr-myths-debunked",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "digital-vs-relay-avr-comparison",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "east-africa-avr-trade",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-29T13:55:49Z",
-  "lastRunNote": "GEO/SEO pass 3 es articles: avr-whatsapp-business-guide avr-wholesale-bulk-purchase central-africa-avr-trade (geo_check exit 0); recovered uncommitted edits from prior crashed run"
+  "last_run": "2026-12-29T19:57:16Z",
+  "lastRunNote": "GEO/SEO pass 3 es articles: common-avr-myths-debunked digital-vs-relay-avr-comparison east-africa-avr-trade (title/desc/faq rewritten pure es; body ratio already ok; gate exit0; committed + pushed origin/main). NOTE: unrelated dirty src/ edits + root scratch files left untouched (outside pipeline whitelist)."
 }

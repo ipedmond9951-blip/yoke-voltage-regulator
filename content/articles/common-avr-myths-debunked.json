@@ -7,7 +7,7 @@
   "title": {
     "en": "Common AVR Myths Debunked: What You Really Need to Know",
     "zh": "常见稳压器神话揭秘：您真正需要了解的",
-    "es": "Common Regulador de Voltaje Automático Myths Debunked: What You Really Need to Know",
+    "es": "Mitos comunes del AVR: verdades del regulador de voltaje",
     "fr": "Common Régulateur de Tension Automatique Myths Debunked: What You Really Need to Know",
     "ar": "خرافات شائعة عن منظم الجهد: ما تحتاج حقاً لمعرفته",
     "pt": "Common Regulador de Tensão Automático Myths Debunked: What You Really Need to Know",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Separating fact from fiction about voltage regulators. We debunk the most common myths about AVR cost, effectiveness, and necessity in modern electrical...",
     "zh": "区分电压稳压器的真实与虚假。我们揭秘关于稳压器成本、有效性和现代电气系统必要性的最常见神话。",
-    "es": "Separating fact from fiction about voltage regulators. We debunk the most common myths about AVR cost, effectiveness, and necessity in modern electrical systems.",
+    "es": "Desmontamos los mitos del AVR sobre coste, eficacia y necesidad real. Precisión de ±2%, respuesta de 10 a 500 ms y normas IEC 60076 y CE.",
     "fr": "Separating fact from fiction about voltage regulators. We debunk the most common myths about AVR cost, effectiveness, and necessity in modern electrical systems.",
     "ar": "Separating fact from fiction about voltage regulators. We debunk the most common myths about AVR cost, effectiveness, and necessity in modern electrical systems.",
     "pt": "Separating fact from fiction about voltage regulators. We debunk the most common myths about AVR cost, effectiveness, and necessity in modern electrical systems.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是常见稳压器神话揭秘：您真正需要了解的的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes que nos plantean nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas sin coste.</p>",
+        "es": "<p>Recopilamos las preguntas más frecuentes de distribuidores y compradores. Para su proyecto, nuestro equipo de ingeniería ofrece consultoría gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Realmente necesito un AVR si mi red es inestable?</strong></p><p>En muchos mercados africanos la tensión oscila de forma habitual entre 160V y 280V, mientras los equipos están diseñados para 220-240V ±10%. Los AVR de YOKE corrigen esas variaciones con una precisión de ±2% a ±5% según el modelo, por lo que la protección resulta necesaria y no opcional.</p><p><strong>¿Los AVR son demasiado lentos para proteger los equipos?</strong></p><p>No. Los sistemas YOKE responden en tiempos de 10 ms a 500 ms: la serie SVC lo hace en menos de 1 s y la serie TND en menos de 0,5 s, lo suficiente para evitar fallos por subidas y bajadas de tensión.</p><p><strong>¿Un AVR cuesta más de lo que ahorra?</strong></p><p>Un solo incidente de fallo por tensión puede costar entre 5 y 20 veces el costo anual de protección. En una fábrica textil de Lagos la inversión se recuperó en 4 meses tras reducir los eventos de tensión un 97%.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «خرافات شائعة عن منظم الجهد: ما تحتاج حقاً لمعرفته». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus courantes posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Common Regulador de Tensão Automático Myths Debunked: What You Really Need to Know». Consulte a versão em inglês para os detalhes técnicos completos.",

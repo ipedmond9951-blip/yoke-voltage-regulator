@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering East Africa AVR Trade: Kenya Tanzania Uganda. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖东非AVR贸易：肯尼亚、坦桑尼亚、乌干达的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering East Africa AVR Trade: Kenya Tanzania Uganda. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Comercio de AVR en África Oriental: Kenia, Tanzania y Uganda. Red de 240V/50Hz, importación vía Mombasa y precisión de ±2%, normas CE e IEC 60076.",
     "fr": "Comprehensive guide covering East Africa AVR Trade: Kenya Tanzania Uganda. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering East Africa AVR Trade: Kenya Tanzania Uganda. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering East Africa AVR Trade: Kenya Tanzania Uganda. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是东非AVR贸易：肯尼亚、坦桑尼亚、乌干达的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindarle una consulta gratuita.</p>",
+        "es": "<p>Resolvemos las dudas más frecuentes de importadores y distribuidores de África Oriental. Nuestro equipo de ingeniería ofrece consultoría gratuita para su proyecto.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué tensión y frecuencia tiene la red en África Oriental?</strong></p><p>Kenia opera con una red de 240V/50Hz, mientras que Sudáfrica —Johannesburgo y Ciudad del Cabo— usa 220V/50Hz, ambas compatibles con los estabilizadores YOKE de las series SVC y TSD.</p><p><strong>¿Por qué conviene importar a través de Mombasa?</strong></p><p>Cerca del 80% de las unidades de AVR que entran en África Oriental transitan por el puerto de Mombasa. Consolidar contenedores de 40 pies reduce el costo unitario entre un 15% y un 25% frente al envío aéreo.</p><p><strong>¿Qué certificaciones y garantía ofrecen?</strong></p><p>Los productos YOKE cumplen IEC 60076, IEEE C57.13, CE y CB Scheme, y cada unidad se envía con certificados de ensayo y una garantía internacional de 1 año que cubre piezas y mano de obra.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «التجارة منظم الجهد التلقائي في شرق أفريقيا: كينيا تنزانيا أوغندا». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions que nos clients posent fréquemment. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Comércio de AVR en África Oriental: Quênia Tanzânia Uganda». Consulte a versão em inglês para os detalhes técnicos completos.",
