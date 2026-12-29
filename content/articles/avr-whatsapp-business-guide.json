@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR WhatsApp Business Africa Sales Guide",
     "zh": "AVR WhatsApp Business非洲销售指南",
-    "es": "Regulador de Voltaje Automático: WhatsApp Business Africa Sales Guide",
+    "es": "Guía de ventas de AVR por WhatsApp Business para África",
     "fr": "Régulateur de Tension Automatique WhatsApp Business Afrique Sales Guide",
     "ar": "دليل مبيعات واتساب بزنس لمنظم الجهد في أفريقيا",
     "pt": "Regulador de Tensão Automático: WhatsApp Business Africa Sales Guide",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR WhatsApp Business Africa Sales Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR WhatsApp Business非洲销售指南的综合指南。专家分析和实践指导。",
-    "es": "Comprehensive guide covering AVR WhatsApp Business Africa Sales Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Venda reguladores de voltaje AVR por WhatsApp Business en África: mensajes listos, seguimiento de pedidos y cotización rápida para distribuidores B2B.",
     "fr": "Comprehensive guide covering AVR WhatsApp Business Africa Sales Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR WhatsApp Business Africa Sales Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR WhatsApp Business Africa Sales Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -195,58 +195,68 @@
         {
           "q": {
             "en": "How long does an AVR typically last?",
-            "zh": "稳压器通常可以使用多长时间？"
+            "zh": "稳压器通常可以使用多长时间？",
+            "es": "¿Cuánto dura normalmente un AVR?"
           },
           "a": {
             "en": "With proper maintenance, a quality AVR can last 5-10 years. Lifespan depends on usage intensity, environmental conditions, and load patterns. Units in harsh environments with heavy loads may require replacement after 5 years.",
-            "zh": "适当的维护下，优质稳压器可以使用5-10年。寿命取决于使用强度、环境条件和负载模式。在恶劣环境和大负载下运行的设备可能在5年后需要更换。"
+            "zh": "适当的维护下，优质稳压器可以使用5-10年。寿命取决于使用强度、环境条件和负载模式。在恶劣环境和大负载下运行的设备可能在5年后需要更换。",
+            "es": "Con el mantenimiento adecuado, un AVR de calidad puede durar entre 5 y 10 años. La vida útil depende de la intensidad de uso, las condiciones ambientales y los patrones de carga. Las unidades en entornos hostiles con cargas elevadas pueden requerir reemplazo a los 5 años."
           }
         },
         {
           "q": {
             "en": "Can I use an AVR with a generator?",
-            "zh": "我可以将稳压器与发电机一起使用吗？"
+            "zh": "我可以将稳压器与发电机一起使用吗？",
+            "es": "¿Puedo usar un AVR con un generador?"
           },
           "a": {
             "en": "Yes, AVR and generators work well together. Generators often produce unstable voltage, especially during load transitions. An AVR downstream of the generator ensures your equipment receives clean, stable power regardless of generator output variations.",
-            "zh": "是的，稳压器和发电机可以很好地一起工作。发电机经常产生不稳定的电压，特别是在负载转换期间。发电机下游的稳压器可确保您的设备无论发电机输出如何变化都能获得干净、稳定的电力。"
+            "zh": "是的，稳压器和发电机可以很好地一起工作。发电机经常产生不稳定的电压，特别是在负载转换期间。发电机下游的稳压器可确保您的设备无论发电机输出如何变化都能获得干净、稳定的电力。",
+            "es": "Sí, el AVR y los generadores funcionan bien juntos. Los generadores suelen producir voltaje inestable, sobre todo durante las transiciones de carga. Un AVR instalado aguas abajo del generador garantiza que sus equipos reciban energía limpia y estable, con independencia de las variaciones del generador."
           }
         },
         {
           "q": {
             "en": "What is the difference between AVR and stabilizer?",
-            "zh": "稳压器和稳压器有什么区别？"
+            "zh": "稳压器和稳压器有什么区别？",
+            "es": "¿Cuál es la diferencia entre un AVR y un estabilizador?"
           },
           "a": {
             "en": "In practice, AVR and voltage stabilizer are the same product category. Both terms refer to devices that automatically regulate output voltage. AVR (Automatic Voltage Regulator) is the more technical term, while stabilizer is more commonly used in consumer markets.",
-            "zh": "实际上，AVR和电压稳压器是同一种产品类别。两个术语都指自动调节输出电压的设备。AVR（自动电压调节器）是更技术性的术语，而稳压器在消费市场更常用。"
+            "zh": "实际上，AVR和电压稳压器是同一种产品类别。两个术语都指自动调节输出电压的设备。AVR（自动电压调节器）是更技术性的术语，而稳压器在消费市场更常用。",
+            "es": "En la práctica, el AVR y el estabilizador de voltaje pertenecen a la misma categoría de producto. Ambos términos se refieren a dispositivos que regulan automáticamente el voltaje de salida. AVR (regulador automático de voltaje) es el término más técnico, mientras que estabilizador se usa más en los mercados de consumo."
           }
         },
         {
           "q": {
             "en": "Do I need an AVR if I already have a UPS?",
-            "zh": "如果我已经有UPS，还需要稳压器吗？"
+            "zh": "如果我已经有UPS，还需要稳压器吗？",
+            "es": "¿Necesito un AVR si ya tengo un SAI?"
           },
           "a": {
             "en": "Yes, in most cases. UPS systems are primarily designed for battery backup during power outages, not for continuous voltage regulation. Many UPS units actually pass through input voltage with minimal conditioning. An AVR upstream of a UPS reduces the workload on the UPS battery, extending its service life.",
-            "zh": "是的，在大多数情况下。UPS系统主要用于停电期间的电池备用，而不是连续电压调节。许多UPS单元实际上只对输入电压进行最小处理。UPS上游的AVR减少UPS电池的工作负载，延长其使用寿命。"
+            "zh": "是的，在大多数情况下。UPS系统主要用于停电期间的电池备用，而不是连续电压调节。许多UPS单元实际上只对输入电压进行最小处理。UPS上游的AVR减少UPS电池的工作负载，延长其使用寿命。",
+            "es": "Sí, en la mayoría de los casos. Los sistemas SAI están diseñados principalmente para dar respaldo con batería durante los cortes de energía, no para regular el voltaje de forma continua. Muchos SAI simplemente dejan pasar el voltaje de entrada con muy poca corrección. Un AVR instalado aguas arriba del SAI reduce la carga sobre la batería y prolonga su vida útil."
           }
         },
         {
           "q": {
             "en": "How much does an AVR cost to run?",
-            "zh": "运行稳压器的成本是多少？"
+            "zh": "运行稳压器的成本是多少？",
+            "es": "¿Cuánto cuesta hacer funcionar un AVR?"
           },
           "a": {
             "en": "AVR power consumption is typically 2-5% of rated capacity. For a 10KVA unit, this means 200-500 watts of continuous self-consumption, costing approximately $20-50 per month depending on electricity rates. This cost is negligible compared to the value of equipment protected.",
-            "zh": "AVR功耗通常为额定容量的2-5%。对于10KVA设备，这意味着持续自耗200-500瓦，根据电价每月约$20-50的费用。与保护的设备价值相比，这个成本微不足道。"
+            "zh": "AVR功耗通常为额定容量的2-5%。对于10KVA设备，这意味着持续自耗200-500瓦，根据电价每月约$20-50的费用。与保护的设备价值相比，这个成本微不足道。",
+            "es": "El consumo propio de un AVR suele ser del 2-5 % de su capacidad nominal. En una unidad de 10 kVA, esto equivale a 200-500 W de consumo continuo, con un coste aproximado de 20 a 50 dólares al mes según la tarifa eléctrica. Este coste es insignificante frente al valor del equipo protegido."
           }
         }
       ],
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR WhatsApp Business非洲销售指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para brindar consultas gratuitas.</p>\n\n<strong>¿Cuánto dura normalmente un AVR?</strong><p>Con el mantenimiento adecuado, un AVR de calidad puede durar entre 5 y 10 años. La vida útil depende de la intensidad de uso, las condiciones ambientales y los patrones de carga. Las unidades en entornos hostiles con cargas elevadas pueden requerir reemplazo a los 5 años.</p>\n\n<strong>¿Puedo usar un AVR con un generador?</strong><p>Sí, el AVR y los generadores funcionan bien juntos. Los generadores suelen producir voltaje inestable, sobre todo durante las transiciones de carga. Un AVR instalado aguas abajo del generador garantiza que sus equipos reciban energía limpia y estable, con independencia de las variaciones del generador.</p>\n\n<strong>¿Cuál es la diferencia entre un AVR y un estabilizador?</strong><p>En la práctica, el AVR y el estabilizador de voltaje pertenecen a la misma categoría de producto. Ambos términos se refieren a dispositivos que regulan automáticamente el voltaje de salida. AVR (regulador automático de voltaje) es el término más técnico, mientras que estabilizador se usa más en los mercados de consumo.</p>\n\n<strong>¿Necesito un AVR si ya tengo un SAI?</strong><p>Sí, en la mayoría de los casos. Los sistemas SAI están diseñados principalmente para dar respaldo con batería durante los cortes de energía, no para regular el voltaje de forma continua. Muchos SAI simplemente dejan pasar el voltaje de entrada con muy poca corrección. Un AVR instalado aguas arriba del SAI reduce la carga sobre la batería y prolonga su vida útil.</p>\n\n<strong>¿Cuánto cuesta hacer funcionar un AVR?</strong><p>El consumo propio de un AVR suele ser del 2-5 % de su capacidad nominal. En una unidad de 10 kVA, esto equivale a 200-500 W de consumo continuo, con un coste aproximado de 20 a 50 dólares al mes según la tarifa eléctrica. Este coste es insignificante frente al valor del equipo protegido.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل مبيعات واتساب بزنس لمنظم الجهد في أفريقيا». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático: WhatsApp Business Africa Sales Guide». Consulte a versão em inglês para os detalhes técnicos completos.",
