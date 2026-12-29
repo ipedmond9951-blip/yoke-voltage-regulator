@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Total Cost of Ownership Analysis",
     "zh": "AVR总拥有成本分析",
-    "es": "Regulador de Voltaje Automático Total Cost of Ownership Análisis",
+    "es": "Costo Total de Propiedad de un Regulador AVR (TCO)",
     "fr": "Régulateur de Tension Automatique Total Cost of Ownership Analyse",
     "ar": "تحليل التكلفة الإجمالية لملكية منظم الجهد",
     "pt": "Regulador de Tensão Automático Total Cost of Ownership Análise",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Total Cost of Ownership Analysis. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR总拥有成本分析的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Total Cost of Ownership Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Analiza el costo total de propiedad de un regulador AVR: inversión, mantenimiento, vida útil de 10 a 15 años y ahorro frente a fallas de voltaje.",
     "fr": "Comprehensive guide covering AVR Total Cost of Ownership Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Total Cost of Ownership Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Total Cost of Ownership Analysis. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR总拥有成本分析的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes sobre el costo total de propiedad. Para análisis de tu caso, nuestro equipo de ingeniería ofrece consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto puede costar una sola falla causada por voltaje inestable?</strong></p><p>Un único incidente de equipo dañado por el voltaje puede costar de 5 a 20 veces el costo anual de protección con un AVR. En operaciones industriales, el costo de una parada puede superar fácilmente los $1.000 por hora, lo que convierte la regulación en una inversión de alto retorno.</p><p><strong>¿Cuál es la vida útil y el ahorro frente a un UPS?</strong></p><p>Los sistemas AVR YOKE ofrecen una vida útil operativa de 10 a 15 años y un costo total de propiedad entre un 30% y un 50% menor que soluciones UPS equivalentes, con respuesta subsegundo y eficiencia superior al 95%.</p><p><strong>¿Cómo se dimensiona la capacidad del AVR?</strong></p><p>Recomendamos elegir una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada, y una puesta a tierra dedicada con resistencia inferior a 5 ohmios para evitar inestabilidad y fallos prematuros.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تحليل التكلفة الإجمالية لملكية منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Total Cost of Ownership Análise». Consulte a versão em inglês para os detalhes técnicos completos.",

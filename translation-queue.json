@@ -16,34 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-testing-certification-standards",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-total-cost-ownership",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-trade-credit-finance",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-trade-show-exhibition",
       "fails": [
         "desc-english-residue",
@@ -29568,8 +29540,23 @@
       "lang": "es",
       "slug": "avr-tender-government-procurement",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-testing-certification-standards",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-total-cost-ownership",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-trade-credit-finance",
+      "geo": "pass"
     }
   ],
-  "last_run": "20261228T182625",
-  "lastRunNote": "geo-es 20261228T182625: advanced 3 already-gate-passed articles to done (title/desc/body/faq pass gate; content committed prior run 494437c); pending=2518 done=281; dirty-worktree-not-committed: src/ WhatsApp files (non-pipeline) + already-done avr-storage-guidelines/supply-chain-resilience/svc-vs-tnd-series modified, left untouched"
+  "last_run": "20261229T005617",
+  "lastRunNote": "geo-es 20261229T005617: head3 (avr-testing-certification-standards, avr-total-cost-ownership, avr-trade-credit-finance) content produced by prior interrupted run now verified gate-PASS (geo_check exit 0), advanced pending->done; also committed their content which was left uncommitted. Separately committed content fixes for 3 already-done articles (avr-storage-guidelines, avr-supply-chain-resilience, avr-svc-vs-tnd-series) whose HEAD content failed the gate. Non-pipeline src/ WhatsApp changes left untouched. pending=2515 done=284"
 }

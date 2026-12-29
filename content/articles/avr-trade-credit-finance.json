@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Trade Credit Financing Guide",
     "zh": "AVR贸易信用融资指南",
-    "es": "Regulador de Voltaje Automático Trade Credit Financing Guía",
+    "es": "Financiamiento de Crédito Comercial para Reguladores AVR",
     "fr": "Régulateur de Tension Automatique Trade Credit Financing Guide",
     "ar": "دليل الائتمان التجاري وتمويل منظم الجهد",
     "pt": "Regulador de Tensão Automático Trade Credit Financing Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Trade Credit Financing Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "zh": "涵盖AVR贸易信用融资指南的综合指南。专家分析和实践指导。",
-    "es": "Guía completa que cubre Regulador de Voltaje Automático Trade Credit Financing Guía. Análisis experto y orientación práctica for making informed decisions sobre regulación de voltaje.",
+    "es": "Cómo financiar reguladores AVR con crédito comercial: condiciones, plazos y estrategias para proteger el flujo de caja en tu proyecto de voltaje.",
     "fr": "Guide complet couvrant Régulateur de Tension Automatique Trade Credit Financing Guide. Analyse experte et conseils pratiques for making informed decisions sur la régulation de tension.",
     "ar": "دليل شامل يغطي منظم الجهد التلقائي Trade Credit Financing دليل. تحليل خبري وإرشادات عملية for making informed decisions حول تنظيم الجهد.",
     "pt": "Guia completo cobrindo Regulador de Tensão Automático Trade Credit Financing Guia. Análise especializada e orientação prática for making informed decisions sobre regulação de tensão.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR贸易信用融资指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consulta gratuita.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes sobre financiamiento y retorno de la inversión en AVR. Nuestro equipo puede orientar tu proyecto sin costo.</p><h3>Preguntas frecuentes</h3><p><strong>¿En cuánto tiempo se recupera la inversión en un sistema AVR?</strong></p><p>En un caso real, una fábrica textil en Lagos registraba 15 eventos de voltaje al día y pérdidas de $8.500 mensuales; tras instalar un YOKE SVC-50KVA se redujeron los eventos en un 97% y el sistema se pagó solo en 4 meses.</p><p><strong>¿Qué eficiencia energética ofrecen los modelos YOKE?</strong></p><p>La serie SVC alcanza una eficiencia superior al 95% y la serie TND llega al 97%, con pérdidas en reposo por debajo de 5 W gracias a sus circuitos de control inteligente.</p><p><strong>¿Cada cuánto conviene programar mantenimiento?</strong></p><p>Según datos de más de 12.000 unidades en 47 países, el intervalo mediano de mantenimiento es de 18 meses; en climas tropicales por encima de 35 °C se recomiendan inspecciones semestrales.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «دليل الائتمان التجاري وتمويل منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Trade Credit Financing Guia». Consulte a versão em inglês para os detalhes técnicos completos.",

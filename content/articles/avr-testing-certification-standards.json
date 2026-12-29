@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Testing and Certification Standards Explained",
     "zh": "稳压器测试和认证标准说明",
-    "es": "Regulador de Voltaje Automático Pruebas and Certificación Normas Explained",
+    "es": "Normas de Pruebas y Certificación para Reguladores AVR",
     "fr": "Régulateur de Tension Automatique Testing and Certification Standards Explained",
     "ar": "شرح معايير اختبار وشهادة منظم الجهد",
     "pt": "Regulador de Tensão Automático Testing and Certification Standards Explained",
@@ -19,7 +19,7 @@
   "description": {
     "en": "CE, CB, ISO9001 - what do these certifications actually mean for AVR quality? Learn which certifications matter and how to verify authenticity.",
     "zh": "CE、CB、ISO9001——这些认证对稳压器质量实际上意味着什么？了解哪些认证重要以及如何验证真实性。",
-    "es": "Regulador de Voltaje Automático Pruebas and Certificación Normas Explained - Guía completa con análisis experto y orientación práctica",
+    "es": "Qué normas de pruebas y certificación (CE, CB, IEC 60076, ISO9001) garantizan la calidad de un regulador AVR y cómo verificar su autenticidad.",
     "fr": "Régulateur de Tension Automatique Testing and Certification Standards Explained - Guide complet avec analyse experte et conseils pratiques",
     "ar": "منظم الجهد التلقائي الاختبار and الشهادة المعايير Explained - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Regulador de Tensão Automático Testing and Certification Standards Explained - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是稳压器测试和认证标准说明的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Reunimos las preguntas más frecuentes sobre certificaciones y pruebas de calidad. Para orientación específica de tu proyecto, nuestro equipo de ingeniería está disponible para consulta gratuita.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué certificaciones debe cumplir un regulador AVR de calidad?</strong></p><p>Los productos YOKE cumplen las normas internacionales IEC 60076, IEEE C57.13, la marca CE y el CB Scheme del sistema IEC de reconocimiento mutuo. Cada unidad se envía con certificados completos de pruebas de tipo, informes de pruebas de rutina y una garantía internacional de 1 año.</p><p><strong>¿Cómo verifico la autenticidad de una certificación?</strong></p><p>Solicita los certificados de pruebas de tipo y los informes de pruebas de rutina que acompañan cada unidad. Para requisitos específicos, como la lista UL para Norteamérica o la certificación KC para Corea del Sur, nuestro equipo coordina con los organismos de certificación locales.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrecen estos reguladores?</strong></p><p>Según el modelo, los sistemas AVR entregan una precisión de regulación de ±2% a ±5% y tiempos de respuesta entre 10 ms y 500 ms, con una eficiencia superior al 95% bajo carga nominal.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «شرح معايير اختبار وشهادة منظم الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour un accompagnement propre à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Testing and Certification Standards Explained». Consulte a versão em inglês para os detalhes técnicos completos.",
