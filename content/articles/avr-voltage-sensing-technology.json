@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Voltage Sensing: How Input Voltage is Measured",
     "zh": "AVR电压传感：如何测量输入电压",
-    "es": "Regulador de Voltaje Automático Voltage Sensing: How Input Voltage is Measured",
+    "es": "Medición del Voltaje de Entrada en un Regulador AVR",
     "fr": "Régulateur de Tension Automatique Voltage Sensing: How Input Voltage is Measured",
     "ar": "استشعار الجهد في منظم الجهد: كيف يتم قياس جهد الدخل",
     "pt": "Regulador de Tensão Automático Voltage Sensing: How Input Voltage is Measured",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Voltage Sensing: How Input Voltage is Measured. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖AVR电压传感：如何测量输入电压的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Voltage Sensing: How Input Voltage is Measured. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El AVR mide el voltaje de entrada con sensores de 140–260 V, precisión de ±2% y respuesta de 10–500 ms en redes inestables, según IEC 61000-4-30.",
     "fr": "Comprehensive guide covering AVR Voltage Sensing: How Input Voltage is Measured. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Voltage Sensing: How Input Voltage is Measured. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Voltage Sensing: How Input Voltage is Measured. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR电压传感：如何测量输入电压的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación presentamos respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consultoría gratuita.</p>",
+        "es": "<p>Claves técnicas sobre cómo un regulador automático de voltaje detecta y mide la tensión de entrada en redes inestables.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cómo mide el AVR el voltaje de entrada?</strong></p><p>Mediante sus sensores, que trabajan con un rango de entrada de 140-260 V (o 150-250 V en unidades monofásicas) y ofrecen una precisión de salida de ±2% a ±3% según la serie.</p><p><strong>¿Qué tiempo de respuesta tiene la regulación?</strong></p><p>Los sistemas AVR de YOKE responden en un rango de 10 ms a 500 ms según el modelo, corrigiendo caídas y sobretensiones antes de que dañen los equipos sensibles.</p><p><strong>¿Con qué instrumento auditar la calidad de la red antes de elegir el AVR?</strong></p><p>Se recomienda un análisis con equipos conformes a la norma IEC 61000-4-30, registrando todos los eventos de voltaje durante al menos 7 días para captar los ciclos de operación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «استشعار الجهد في منظم الجهد: كيف يتم قياس جهد الدخل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Voltage Sensing: How Input Voltage is Measured». Consulte a versão em inglês para os detalhes técnicos completos.",

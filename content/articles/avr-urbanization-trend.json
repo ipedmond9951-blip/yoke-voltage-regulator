@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Urbanization Trend: City Growth Impact",
     "zh": "AVR城市化趋势：城市增长影响",
-    "es": "Regulador de Voltaje Automático Urbanization Tendencia: City Growth Impact",
+    "es": "Regulador AVR para Zonas Urbanas en Crecimiento",
     "fr": "Régulateur de Tension Automatique Urbanization Trend: City Growth Impact",
     "ar": "اتجاه التحضر ومنظم الجهد: أثر نمو المدن",
     "pt": "Regulador de Tensão Automático Urbanization Trend: City Growth Impact",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Urbanization Trend: City Growth Impact. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR城市化趋势：城市增长影响的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Urbanization Trend: City Growth Impact. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "El crecimiento urbano eleva la demanda de reguladores AVR: estabiliza voltajes de entre 160 y 280 V con precisión de ±2% según IEC 60076 y CE.",
     "fr": "Comprehensive guide covering AVR Urbanization Trend: City Growth Impact. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Urbanization Trend: City Growth Impact. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Urbanization Trend: City Growth Impact. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR城市化趋势：城市增长影响的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para recibir orientación específica para su proyecto, nuestro equipo de ingeniería está disponible para ofrecerle una consulta gratuita.</p>",
+        "es": "<p>Respuestas a las preguntas más frecuentes de compradores y distribuidores sobre el impacto del crecimiento urbano en la regulación de voltaje.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto puede oscilar el voltaje de la red en ciudades en crecimiento?</strong></p><p>En muchos mercados emergentes la tensión oscila con frecuencia de 160 V a 280 V, mientras que los equipos están diseñados para 220-240 V ± 10%. El AVR mantiene la tensión de salida estable dentro de ese rango de variación.</p><p><strong>¿Qué precisión y tiempo de respuesta ofrecen los AVR de YOKE?</strong></p><p>Según el modelo, los sistemas YOKE regulan con una precisión de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms, con rangos de entrada de 140-260 V en las unidades trifásicas.</p><p><strong>¿Cómo se dimensiona la capacidad del AVR frente a la demanda urbana?</strong></p><p>Se recomienda seleccionar una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada, para absorber corrientes de arranque y futuras ampliaciones.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «اتجاه التحضر ومنظم الجهد: أثر نمو المدن». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils spécifiques à un projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Urbanization Trend: City Growth Impact». Consulte a versão em inglês para os detalhes técnicos completos.",

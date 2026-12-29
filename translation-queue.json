@@ -16,38 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "avr-urbanization-trend",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-voltage-sensing-technology",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "avr-warranty-claim-process",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "avr-warranty-claim-savings",
       "fails": [
         "desc-english-residue",
@@ -29527,8 +29495,43 @@
         "title-too-long"
       ],
       "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-urbanization-trend",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-voltage-sensing-technology",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
+    },
+    {
+      "lang": "es",
+      "slug": "avr-warranty-claim-process",
+      "fails": [
+        "desc-english-residue",
+        "desc-english-template",
+        "faq-unstructured",
+        "title-english-residue",
+        "title-too-long"
+      ],
+      "status": "geo:pass"
     }
   ],
-  "last_run": "2026-12-28T18:55:00Z",
-  "lastRunNote": "GEO/SEO pass 3 es articles: avr-understanding-response-time, avr-underwater-applications, avr-uptime-improvement (geo_check exit 0)"
+  "last_run": "2026-12-29T06:54:04Z",
+  "lastRunNote": "GEO/SEO pass 3 es articles: avr-urbanization-trend, avr-voltage-sensing-technology, avr-warranty-claim-process (geo_check exit 0)"
 }

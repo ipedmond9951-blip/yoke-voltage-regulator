@@ -7,7 +7,7 @@
   "title": {
     "en": "AVR Warranty Claim: Complete Process Guide",
     "zh": "AVR保修索赔：完整流程指南",
-    "es": "Regulador de Voltaje Automático Garantía Claim: Complete Process Guía",
+    "es": "Cómo Reclamar la Garantía del Regulador AVR",
     "fr": "Régulateur de Tension Automatique Warranty Claim: Complete Process Guide",
     "ar": "مطالبة ضمان منظم الجهد: دليل العملية الشامل",
     "pt": "Regulador de Tensão Automático Warranty Claim: Complete Process Guia",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering AVR Warranty Claim: Complete Process Guide. Expert analysis and practical guidance for making informed decisions about voltage...",
     "zh": "涵盖AVR保修索赔：完整流程指南的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering AVR Warranty Claim: Complete Process Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "Aprende a reclamar la garantía del AVR: 1 año internacional que cubre piezas y mano de obra, con certificados e informes de ensayo de tipo.",
     "fr": "Comprehensive guide covering AVR Warranty Claim: Complete Process Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering AVR Warranty Claim: Complete Process Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering AVR Warranty Claim: Complete Process Guide. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是AVR保修索赔：完整流程指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación presentamos respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para una consultoría gratuita.</p>",
+        "es": "<p>Información sobre la cobertura y el proceso de reclamación de garantía de los reguladores automáticos de voltaje YOKE.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué cubre la garantía del AVR?</strong></p><p>Cada unidad se envía con certificados completos de ensayo de tipo, informes de ensayos de rutina y una garantía internacional de 1 año que cubre piezas y mano de obra.</p><p><strong>¿Cada cuánto se recomienda el mantenimiento preventivo?</strong></p><p>El intervalo medio de servicio de un AVR YOKE bien instalado es de 18 meses, y la mayoría de los mantenimientos preventivos toman menos de 90 minutos por sesión.</p><p><strong>¿Qué tipo de fallas suelen originar una reclamación?</strong></p><p>Las caídas y sobretensiones de la red provocan defectos de calidad y paradas. En el caso de una fábrica textil en Lagos, los daños causaban pérdidas de $8.500 mensuales antes de instalar el SVC-50KVA.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «مطالبة ضمان منظم الجهد: دليل العملية الشامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Regulador de Tensão Automático Warranty Claim: Complete Process Guia». Consulte a versão em inglês para os detalhes técnicos completos.",
