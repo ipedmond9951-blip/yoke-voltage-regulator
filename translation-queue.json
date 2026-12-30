@@ -16,35 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "how-power-quality-affects-manufacturing",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "how-to-calculate-avr-kva-requirements",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "industrial-applications-voltage-stabilizers",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "industrial-avr-installation-case-studies",
       "fails": [
         "desc-english-residue",
@@ -29458,8 +29429,23 @@
       "lang": "es",
       "slug": "how-avr-protects-air-conditioners",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "how-power-quality-affects-manufacturing",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "how-to-calculate-avr-kva-requirements",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "industrial-applications-voltage-stabilizers",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-29T20:27:02Z",
-  "lastRunNote": "GEO/SEO pass 3 es articles: energy-efficiency-cost-savings-avr how-automatic-voltage-regulators-work how-avr-protects-air-conditioners (title<=60 pure es, desc 135-155 pure es, faq>=3 structured Q from body facts; #3 intro first sentence rewritten to direct answer; body ratio already ok; external worldbank.org/en URL left intact; gate exit0 for all three). Only content/articles/ + queue staged; unrelated dirty src/ + root scratch files untouched."
+  "last_run": "2026-12-30T18:54:51Z",
+  "lastRunNote": "Resumed 3 es articles from geo-run-state stage=inject (prior round injected, gate not yet run): how-power-quality-affects-manufacturing / how-to-calculate-avr-kva-requirements / industrial-applications-voltage-stabilizers. geo_check.py exit0 all three (title<=60 pure es, desc 135-155 pure es, body ratio>=1.3, 4 structured faq Q each, direct-answer first sentence; cert claims IEC 60076/IEEE C57.13/CE/CB/UL/KC/RoHS kept verbatim, no fabricated data). Moved to done geo:pass; state items cleared. Dirty non-pipeline files (src/app/[locale]/page.tsx, src/components/*.tsx, root scratch .py/.json/.bak files) left untouched."
 }

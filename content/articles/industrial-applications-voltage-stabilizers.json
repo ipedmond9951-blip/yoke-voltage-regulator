@@ -7,7 +7,7 @@
   "title": {
     "en": "Industrial Applications of Voltage Stabilizers: A...",
     "zh": "电压稳压器工业应用：完整概述",
-    "es": "Aplicaciones industriales de los estabilizadores de voltaje: una descripción completa",
+    "es": "Aplicaciones industriales de los estabilizadores AVR",
     "fr": "Applications industrielles des stabilisateurs de tension: un aperçu complet",
     "ar": "التطبيقات الصناعية لمنظمات الجهد: نظرة عامة كاملة",
     "pt": "Aplicações industriais de estabilizadores de tensão: uma visão completa",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Discover how voltage stabilizers protect industrial equipment in manufacturing, healthcare, IT, and more. Learn about AVR applications in factories,...",
     "zh": "了解电压稳压器如何保护制造、医疗、IT等行业的工业设备。了解AVR在工厂、医院、数据中心和商业建筑中的应用。",
-    "es": "Descubra cómo los estabilizadores de voltaje protegen equipos industriales en manufactura, atención médica, TI y más. Aprenda sobre aplicaciones AVR en fábricas, hospitales, centros de datos y edificios comerciales.",
+    "es": "Fábricas, hospitales y centros de datos: los AVR de YOKE reducen entre un 60 % y un 80 % los incidentes por voltaje y el consumo entre un 3 % y un 7 %.",
     "fr": "Découvrez comment les stabilisateurs de tension protègent les équipements industriels dans la fabrication, les soins de santé, l'informatique et plus encore.",
     "ar": "اكتشف كيف تحمي منظمات الجهد المعدات الصناعية في التصنيع والرعاية الصحية وتكنولوجيا المعلومات والمزيد.",
     "pt": "Descubra como os estabilizadores de tensão protegem equipamentos industriais em manufatura, saúde, TI e muito mais.",
@@ -214,7 +214,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题解答。本节是电压稳压器工业应用：完整概述的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas más frecuentes de nuestros clientes. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p>",
+        "es": "<p>Recopilamos las preguntas más frecuentes sobre aplicaciones industriales de los estabilizadores de voltaje. Para orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué industrias se benefician más de un estabilizador de voltaje?</strong></p><p>La fabricación, que protege máquinas CNC, brazos robóticos, equipos de soldadura y motores; la atención sanitaria, con resonadores magnéticos, tomógrafos, equipos de rayos X, monitores de pacientes y ventiladores; los centros de datos y salas de servidores, y los edificios comerciales con ascensores, HVAC, control de acceso, alarmas contra incendios y terminales de punto de venta.</p><p><strong>¿Qué modelos cubren cada entorno?</strong></p><p>Los AVR industriales de YOKE de 50KVA-60KVA, como el SVC-50KVA y el SVC-60KVA, protegen líneas de producción completas; la gama industrial abarca de 30KVA a 60KVA y las soluciones comerciales de 10KVA-30KVA resguardan los sistemas críticos de un edificio.</p><p><strong>¿Qué criterios de selección deben evaluarse?</strong></p><p>Capacidad (carga total más un margen del 30 %, incluidas las corrientes de arranque), tiempo de respuesta (la serie TND es la más rápida, con &lt;0,5 segundos), rango de voltaje acorde a la red local (140 V-260 V estándar) y eficiencia, ya que una eficiencia mayor reduce los costos operativos.</p><p><strong>¿Qué resultados pueden esperarse a largo plazo?</strong></p><p>Un AVR bien especificado e instalado genera un ROI medible entre los 18 y los 36 meses: la electrónica protegida dura entre 2 y 3 veces más, las paradas no planificadas por voltaje bajan típicamente entre un 60 % y un 80 %, y el consumo total de la instalación se reduce entre un 3 % y un 7 %.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «التطبيقات الصناعية لمنظمات الجهد: نظرة عامة كاملة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions courantes que nos clients posent. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas Frequentes. Esta seção resume «Aplicações industriais de estabilizadores de tensão: uma visão completa». Consulte a versão em inglês para os detalhes técnicos completos.",
