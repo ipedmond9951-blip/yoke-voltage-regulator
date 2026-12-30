@@ -7,7 +7,7 @@
   "title": {
     "en": "Protecting Sensitive Equipment with Voltage Stabilizers",
     "zh": "使用电压稳压器保护敏感设备",
-    "es": "Protección de equipos sensibles con estabilizadores de voltaje",
+    "es": "Estabilizadores de voltaje para equipos sensibles",
     "fr": "Protection des équipements sensibles avec des stabilisateurs de tension",
     "ar": "حماية المعدات الحساسة باستخدام منظمات الجهد",
     "pt": "Protegendo equipamentos sensíveis com estabilizadores de tensão",
@@ -214,7 +214,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题解答。本节是使用电压稳压器保护敏感设备的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrarán respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica para su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrarán respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica para su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p><h3>Preguntas frecuentes</h3><p><strong>¿Qué equipos son los más sensibles a las fluctuaciones de voltaje?</strong></p><p>Tres categorías: la categoría crítica reúne equipos médicos como resonadores magnéticos, tomógrafos, respiradores, máquinas corazón-pulmón y sistemas de monitorización; la de alto valor incluye equipamiento de laboratorio, máquinas CNC, robots industriales y sistemas de telecomunicaciones; la sensible estándar abarca ordenadores, servidores y equipos de audio y vídeo. Los fallos de las dos primeras categorías son los más costosos.</p><p><strong>¿Qué AVR se recomienda para proteger equipos médicos?</strong></p><p>Instale un AVR dedicado para cada dispositivo crítico o use un AVR industrial de 30-60 KVA que proteja plantas enteras. El diagnóstico por imagen (resonancia magnética, TAC, rayos X) requiere un voltaje ultraestable, y los respiradores y las bombas de infusión exigen una calidad de alimentación garantizada.</p><p><strong>¿Cómo se calcula el retorno de la inversión de la protección AVR?</strong></p><p>Coste anual de protección = (coste del AVR / 10 años) + (pérdida de potencia × tarifa eléctrica). Ejemplo: un AVR de 10 KVA de 2 000 USD que protege una máquina CNC de 50 000 USD genera un ahorro anual de 9 600 USD y se amortiza en unos 3 meses; el retorno típico llega en 18-36 meses.</p><p><strong>¿Qué margen de capacidad y condiciones de instalación debe prever?</strong></p><p>Seleccione al menos un 30 % de capacidad adicional sobre la carga máxima calculada, disponga electrodos de puesta a tierra con una resistencia inferior a 5 ohmios y evite ambientes por encima de 40 °C, que reducen la vida útil de los componentes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «حماية المعدات الحساسة باستخدام منظمات الجهد». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Voici les réponses aux questions que nos clients posent fréquemment. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas Frequentes. Esta seção resume «Protegendo equipamentos sensíveis com estabilizadores de tensão». Consulte a versão em inglês para os detalhes técnicos completos.",

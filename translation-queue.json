@@ -16,60 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "industrial-avr-installation-case-studies",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "middle-east-avr-market",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "north-africa-avr-trade",
-      "fails": [
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "protecting-sensitive-equipment",
-      "fails": [
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "signs-your-avr-needs-replacement",
-      "fails": [
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "south-america-avr-market",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "south-asia-avr-market",
       "fails": [
         "desc-english-residue",
@@ -26787,6 +26733,21 @@
   ],
   "done": [
     {
+      "lang": "es",
+      "slug": "industrial-avr-installation-case-studies",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "middle-east-avr-market",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "north-africa-avr-trade",
+      "geo": "pass"
+    },
+    {
       "lang": "pt",
       "slug": "avr-channel-conflict-guide",
       "geo": "pass"
@@ -29444,8 +29405,23 @@
       "lang": "es",
       "slug": "industrial-applications-voltage-stabilizers",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "protecting-sensitive-equipment",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "signs-your-avr-needs-replacement",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "south-america-avr-market",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-30T18:54:51Z",
-  "lastRunNote": "Resumed 3 es articles from geo-run-state stage=inject (prior round injected, gate not yet run): how-power-quality-affects-manufacturing / how-to-calculate-avr-kva-requirements / industrial-applications-voltage-stabilizers. geo_check.py exit0 all three (title<=60 pure es, desc 135-155 pure es, body ratio>=1.3, 4 structured faq Q each, direct-answer first sentence; cert claims IEC 60076/IEEE C57.13/CE/CB/UL/KC/RoHS kept verbatim, no fabricated data). Moved to done geo:pass; state items cleared. Dirty non-pipeline files (src/app/[locale]/page.tsx, src/components/*.tsx, root scratch .py/.json/.bak files) left untouched."
+  "last_run": "2026-12-30T20:59:11Z",
+  "lastRunNote": "2026-12-30 round: es head3 passed geo_check exit 0 (title/desc/body/faq) and committed: protecting-sensitive-equipment, signs-your-avr-needs-replacement, south-america-avr-market. Note: unrelated user modifications present in worktree (src/app/[locale]/page.tsx, src/components/InquiryForm.tsx, src/components/LocalBusinessSchema.tsx, src/components/WhatsAppCTA.tsx and untracked scratch files) intentionally NOT staged."
 }
