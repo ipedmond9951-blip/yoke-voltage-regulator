@@ -15,33 +15,6 @@
   "unit": "geo_check pass/fail per (slug,lang)",
   "pending": [
     {
-      "lang": "es",
-      "slug": "whole-house-voltage-regulator-guide",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "yoke-avr-installation-guide",
-      "fails": [
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "african-avr-market-analysis",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
       "lang": "fr",
       "slug": "avr-5g-telecommunications",
       "fails": [
@@ -29355,8 +29328,23 @@
       "lang": "es",
       "slug": "west-africa-avr-trade",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "whole-house-voltage-regulator-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "yoke-avr-installation-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "african-avr-market-analysis",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-31T08:58:23Z",
-  "lastRunNote": "i18n-geo(es): remediated 3 head articles (title/desc/faq) -> geo_check pass; moved 3 pending->done. NOTE: working tree has non-pipeline edits (src/ pages+components, untracked _*.py) left untouched; only content/articles + queue committed."
+  "last_run": "2026-12-31T10:05:02Z",
+  "lastRunNote": "i18n-geo(es,fr): remediated 3 head articles (title/desc/faq) -> geo_check pass; moved 3 pending->done. NOTE: non-pipeline edits (src/ pages+components, untracked _*.py) left untouched; only content/articles + queue committed; .bak_geo_* backups stay untracked."
 }

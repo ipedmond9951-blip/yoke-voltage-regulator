@@ -7,7 +7,7 @@
   "title": {
     "en": "Whole-House Voltage Regulator: Complete Home Protection...",
     "zh": "全屋电压稳压器：完整家庭保护指南",
-    "es": "Whole-House Voltage Regulator: Complete Home Protection Guide",
+    "es": "Regulador de voltaje para toda la casa: guía de protección",
     "fr": "Whole-House Voltage Regulator: Complete Home Protection Guide",
     "ar": "منظم الجهد للمنزل بالكامل: حماية منزلية شاملة...",
     "pt": "Whole-House Voltage Regulator: Complete Home Protection Guide",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Protect your entire home with a central voltage regulator. Learn about whole-house AVR systems, their capacity, and which homes benefit most from installation.",
     "zh": "使用中央稳压器保护您的整个家庭。了解全屋稳压器系统、容量，以及哪些家庭最适合安装。",
-    "es": "Whole-House Voltage Regulator: Complete Home Protection Guide - Guía completa con análisis experto y orientación práctica",
+    "es": "Un regulador de voltaje central protege cada tomacorriente de la vivienda frente a caídas y sobretensiones. Capacidad, instalación y selección con YOKE.",
     "fr": "Whole-House Voltage Regulator: Complete Home Protection Guide - Guide complet avec analyse experte et conseils pratiques",
     "ar": "Whole-House Voltage Regulator: Complete Home Protection Guide - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Whole-House Voltage Regulator: Complete Home Protection Guide - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是全屋电压稳压器：完整家庭保护指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará las respuestas a las preguntas más frecuentes de nuestros clientes. Para una orientación específica de su proyecto, nuestro equipo de ingeniería ofrece asesoramiento gratuito.</p>",
+        "es": "<p><strong>¿Qué capacidad debo elegir para un regulador de voltaje de toda la casa?</strong></p><p>Seleccione una unidad con al menos un <strong>30% de capacidad adicional</strong> sobre la carga máxima calculada, ya que los arranques de motores y aires acondicionados exigen margen frente a las corrientes de inserción. La familia de YOKE cubre el uso residencial con el SVC-3000VA, el TND-SVC-3000VA y el SVC-10KVA, con rangos de entrada habituales de 140-260V o 150-250V en las unidades monofásicas.</p><p><strong>¿Qué precisión y tiempo de respuesta aporta un AVR doméstico?</strong></p><p>Los sistemas AVR de YOKE regulan con una precisión de ±2% a ±5% según el modelo y tiempos de respuesta de entre 10ms y 500ms. La serie SVC actúa en menos de 1 segundo y la serie TND en menos de 0,5 segundos, con una eficiencia superior al 95% en condiciones de carga nominal.</p><p><strong>¿Dónde conviene instalar el regulador de la vivienda?</strong></p><p>Monte el AVR en una zona bien ventilada, con un mínimo de 30cm de holgura por todos los lados y sin luz solar directa ni recintos cerrados sin flujo de aire: las temperaturas ambientales por encima de 40°C reducen de forma significativa la vida útil de los componentes. Conecte la unidad a un circuito dedicado, no compartido con cargas elevadas, y respete una puesta a tierra con electrodos dedicados de resistencia inferior a 5 ohmios según los códigos eléctricos locales.</p><p><strong>¿Cuándo compensa proteger la casa con un AVR central?</strong></p><p>En muchos mercados el voltaje de entrada oscila entre 160V y 280V mientras los aparatos están diseñados para 220-240V ± 10%. Las caídas hacen que los equipos absorban más corriente y se sobrecalienten, y un único incidente de fallo provocado por el voltaje puede costar entre 5 y 20 veces el coste anual de la protección AVR.</p><p><strong>¿Cómo se combina el AVR con un UPS en cargas críticas?</strong></p><p>Para cargas de misión crítica, YOKE recomienda una protección en dos etapas: un SVC-3000VA como capa principal de estabilización y sistemas UPS para cubrir los cortes instantáneos. La preparación incluye una auditoría de calidad de energía con equipos conformes a IEC 61000-4-30, el registro de eventos durante al menos 7 días, inspecciones trimestrales y una verificación completa anual.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «منظم الجهد للمنزل بالكامل: حماية منزلية شاملة...». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquemment posées par nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie propose une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Whole-House Voltage Regulator: Complete Home Protection Guide». Consulte a versão em inglês para os detalhes técnicos completos.",
