@@ -7,7 +7,7 @@
   "title": {
     "en": "Voltage Fluctuations: Causes, Effects, and Solutions...",
     "zh": "电压波动：原因、影响及AVR解决方案",
-    "es": "Fluctuaciones de voltaje: causas, efectos y soluciones con AVR",
+    "es": "Fluctuaciones de voltaje: causas, efectos y soluciones AVR",
     "fr": "Fluctuations de tension: causes, effets et solutions avec AVR",
     "ar": "تقلبات الجهد: الأسباب والآثار والحلول مع AVR",
     "pt": "Flutuações de tensão: causas, efeitos e soluções com AVR",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Understand the causes and effects of voltage fluctuations on electrical equipment. Learn how AVRs protect your appliances and industrial equipment from...",
     "zh": "了解电压波动对电气设备的原因和影响。学习AVR如何保护您的电器和工业设备免受电能质量问题的影响。",
-    "es": "Comprender las causas y efectos de las fluctuaciones de voltaje en equipos eléctricos. Aprenda cómo los AVR protegen sus electrodomésticos y equipos industriales.",
+    "es": "Cinco tipos de fluctuaciones, desde caídas hasta transitorios de 6 kV, afectan los equipos. Un AVR de 140-260 V los corrige en menos de 1 segundo.",
     "fr": "Comprendre les causes et effets des fluctuations de tension sur les équipements électriques. Découvrez comment les AVR protègent vos appareils et équipements industriels.",
     "ar": "فهم أسباب وآثار تقلبات الجهد على المعدات الكهربائية. تعلم كيف تحمي AVRs أجهزتك المنزلية والمعدات الصناعية.",
     "pt": "Entender as causas e efeitos das flutuações de tensão em equipamentos elétricos. Aprenda como os AVRs protegem seus eletrodomésticos e equipamentos industriais.",
@@ -187,7 +187,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题解答。本节是电压波动：原因、影响及AVR解决方案的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrará respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica de su proyecto, nuestro equipo de ingeniería ofrece consultas gratuitas.</p>\n<strong>¿Cuáles son los tipos de fluctuaciones de voltaje?</strong>\n<p>Cinco: caída de tensión (80-90 % del valor normal, de 0,5 ciclos a 1 minuto), elevación de tensión (110-120 % del valor normal), transitorio o sobretensión (picos de hasta 6 kV durante microsegundos a milisegundos), brownout de baja tensión prolongada y sobrevoltaje alto sostenido.</p>\n<strong>¿Qué provoca las fluctuaciones de voltaje?</strong>\n<p>Condiciones meteorológicas —descargas eléctricas, vientos fuertes y temperaturas extremas—, conmutación y mantenimiento de la red por la compañía eléctrica, grandes cargas industriales, transformadores locales sobrecargados, cableado defectuoso y equipos que generan distorsiones armónicas.</p>\n<strong>¿Cómo actúa un AVR frente a cada tipo de fluctuación?</strong>\n<p>Ante caídas eleva el voltaje al nivel correcto, ante elevaciones reduce el exceso y frente a picos transitorios la protección integrada con varistores MOV y TVSS limita la descarga antes de que llegue a los equipos, con tiempos de respuesta inferiores a 1 segundo en las series SVC y TND.</p>\n<strong>¿Qué especificaciones hay que comprobar antes de comprar?</strong>\n<p>El rango de voltaje de entrada —normalmente 140-260 V o 150-250 V en unidades monofásicas—, la precisión de salida de ±2-4 %, el tiempo de respuesta y una eficiencia superior al 95 % en carga nominal.</p>\n<strong>¿Cuánta capacidad adicional se recomienda?</strong>\n<p>Al menos un 30 % por encima de la carga máxima calculada, porque una unidad dimensionada justo a la carga pico medida no deja margen para las corrientes de arranque ni para futuras ampliaciones.</p>\n<strong>¿Qué errores de instalación acortan la vida útil del equipo?</strong>\n<p>Una puesta a tierra sin electrodo dedicado de resistencia inferior a 5 ohmios provoca inestabilidad de salida y fallas prematuras, y la instalación en espacios mal ventilados con temperaturas superiores a 40 °C reduce de forma significativa la vida útil de los componentes.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تقلبات الجهد: الأسباب والآثار والحلول مع AVR». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre bureau d'études est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas Frequentes. Esta seção resume «Flutuações de tensão: causas, efeitos e soluções com AVR». Consulte a versão em inglês para os detalhes técnicos completos.",

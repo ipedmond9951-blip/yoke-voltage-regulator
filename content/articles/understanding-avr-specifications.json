@@ -7,7 +7,7 @@
   "title": {
     "en": "Understanding AVR Specifications: A Complete Technical Guide",
     "zh": "理解AVR规格：完整技术指南",
-    "es": "Entendiendo las especificaciones del AVR: guía técnica completa",
+    "es": "Cómo leer las especificaciones del AVR: guía técnica YOKE",
     "fr": "Comprendre les spécifications AVR: guide technique complet",
     "ar": "فهم مواصفات AVR: دليل تقني كامل",
     "pt": "Entendendo as especificações do AVR: guia técnico completo",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Decode AVR specifications including KVA rating, input voltage range, output voltage accuracy, response time, efficiency, and overload capacity. Make...",
     "zh": "解码AVR规格，包括KVA额定值、输入电压范围、输出电压精度、响应时间、效率和过载容量。做出明智的购买决定。",
-    "es": "Descodifique las especificaciones del AVR incluyendo clasificación KVA, rango de voltaje de entrada, precisión de voltaje de salida, tiempo de respuesta, eficiencia y capacidad de sobrecarga.",
+    "es": "Aprenda interpretar las especificaciones del AVR: potencia 3-60 KVA, entrada 140-260 V, precisión ±2 % y respuesta inferior a 0,5 s en la serie TND.",
     "fr": "Décodez les spécifications AVR incluant la puissance KVA, la plage de tension d'entrée, la précision de tension de sortie, le temps de réponse, l'efficacité et la capacité de surcharge.",
     "ar": "فك تشفير مواصفات AVR بما في ذلك تصنيف KVA ونطاق جهد الدخل ودقة جهد الإخراج ووقت الاستجابة والكفاءة وقدرة التحميل الزائد.",
     "pt": "Decodifique as especificações do AVR incluindo classificação KVA, faixa de tensão de entrada, precisão de tensão de saída, tempo de resposta, eficiência e capacidade de sobrecarga.",
@@ -214,7 +214,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题解答。本节是理解AVR规格：完整技术指南的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación respondemos a las preguntas más frecuentes de nuestros clientes. Para una orientación específica sobre su proyecto, nuestro equipo de ingeniería está disponible para consultas sin coste.</p>",
+        "es": "<p>A continuación respondemos a las preguntas más frecuentes de nuestros clientes. Para una orientación específica sobre su proyecto, nuestro equipo de ingeniería está disponible para consultas sin coste.</p>\n<strong>¿Qué indica la clasificación KVA de un AVR?</strong>\n<p>Define la potencia aparente que el AVR puede regular: en cargas resistivas 1 KVA equivale a 1 kW, mientras que en cargas inductivas 1 KVA entrega entre 0,7 y 0,8 kW según el factor de potencia. La gama YOKE cubre de 3 a 60 KVA.</p>\n<strong>¿Qué rango de voltaje de entrada conviene elegir?</strong>\n<p>La gama estándar de YOKE es de 140-260 V para redes de 220 V; los modelos de rango amplio aceptan 100-280 V y los de 110 V se reservan para redes de ese nivel. Un rango más amplio absorbe mayor fluctuación antes de activar el apagado de protección.</p>\n<strong>¿Qué precisión de voltaje de salida ofrece cada serie?</strong>\n<p>La serie SVC trabaja con ±1-2 % (220 V ±2-4 V) y la TND con ±2-4 % (220 V ±4-8 V). La electrónica sensible —equipo médico y de laboratorio— necesita tolerancias inferiores al ±2 %, mientras que los aparatos estándar funcionan bien con ±4-5 %.</p>\n<strong>¿En qué se diferencian el tiempo de respuesta de SVC y TND?</strong>\n<p>La serie SVC responde en menos de 1 segundo con corrección completa en menos de 3 segundos; la TND responde en menos de 0,5 segundos y corrige por completo en menos de 1 segundo. La TND es más rápida con correcciones por pasos, mientras que la SVC corrige de forma suave y continua.</p>\n<strong>¿Qué eficiencia y consumo debe contemplar el dimensionamiento?</strong>\n<p>La serie SVC alcanza un 94-96 % y la TND un 96-98 % a carga nominal: una unidad de 10 KVA al 96 % disipa 400 W en calor. El consumo en espera del equipo es inferior a 5 W.</p>\n<strong>¿Qué normas y documentos respaldan las especificaciones declaradas?</strong>\n<p>Los AVR de YOKE cumplen IEC 60076, IEEE C57.13, CE y el sistema CB, y cada unidad se envía con certificados de ensayo de tipo completos, informes de ensayo de rutina y garantía internacional de 1 año.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «فهم مواصفات AVR: دليل تقني كامل». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes posées par nos clients. Pour des conseils spécifiques à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas Frequentes. Esta seção resume «Entendendo as especificações do AVR: guia técnico completo». Consulte a versão em inglês para os detalhes técnicos completos.",
