@@ -16,44 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-ai-smart-grid-integration",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-audio-visual-interference",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-auto-shop-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-automatic-manual-mode",
       "fails": [
         "desc-english-residue",
@@ -29327,8 +29289,23 @@
       "lang": "fr",
       "slug": "avr-africa-manufacturing-trend",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-ai-smart-grid-integration",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-audio-visual-interference",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-auto-shop-guide",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-31T11:32:53Z",
-  "lastRunNote": "i18n-geo(fr): remediated 3 head articles (title/desc/faq + intro first sentence) -> geo_check pass; moved 3 pending->done. NOTE: non-pipeline edits (src/ pages+components, untracked _*.py) left untouched; only content/articles + queue committed; _bak_geo_fr_* backups stay untracked."
+  "last_run": "2026-12-31T14:32:10Z",
+  "lastRunNote": "i18n-geo(fr): remediated 3 head articles (avr-ai-smart-grid-integration/avr-audio-visual-interference/avr-auto-shop-guide): title<=60 pure-FR, desc 135-155, intro direct-answer first sentence, faq>=3 structured; geo_check exit 0 x3 -> moved 3 pending->done. NOTE: non-pipeline edits (src/ pages+components, untracked _*.py) left untouched; only content/articles (3 files) + queue committed."
 }
