@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-5g-telecommunications",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-affiliate-marketing-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-africa-manufacturing-trend",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-ai-smart-grid-integration",
       "fails": [
         "desc-english-residue",
@@ -29343,8 +29312,23 @@
       "lang": "fr",
       "slug": "african-avr-market-analysis",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-5g-telecommunications",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-affiliate-marketing-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-africa-manufacturing-trend",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-31T10:05:02Z",
-  "lastRunNote": "i18n-geo(es,fr): remediated 3 head articles (title/desc/faq) -> geo_check pass; moved 3 pending->done. NOTE: non-pipeline edits (src/ pages+components, untracked _*.py) left untouched; only content/articles + queue committed; .bak_geo_* backups stay untracked."
+  "last_run": "2026-12-31T11:32:53Z",
+  "lastRunNote": "i18n-geo(fr): remediated 3 head articles (title/desc/faq + intro first sentence) -> geo_check pass; moved 3 pending->done. NOTE: non-pipeline edits (src/ pages+components, untracked _*.py) left untouched; only content/articles + queue committed; _bak_geo_fr_* backups stay untracked."
 }
