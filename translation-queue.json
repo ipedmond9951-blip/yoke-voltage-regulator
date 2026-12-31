@@ -16,39 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-automatic-manual-mode",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-automatic-vs-manual-regulator",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-autonomous-vehicles",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-b2b-procurement-trends",
       "fails": [
         "desc-length-out-of-band",
@@ -29304,8 +29271,23 @@
       "lang": "fr",
       "slug": "avr-auto-shop-guide",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-automatic-manual-mode",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-automatic-vs-manual-regulator",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-autonomous-vehicles",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-31T14:32:10Z",
-  "lastRunNote": "i18n-geo(fr): remediated 3 head articles (avr-ai-smart-grid-integration/avr-audio-visual-interference/avr-auto-shop-guide): title<=60 pure-FR, desc 135-155, intro direct-answer first sentence, faq>=3 structured; geo_check exit 0 x3 -> moved 3 pending->done. NOTE: non-pipeline edits (src/ pages+components, untracked _*.py) left untouched; only content/articles (3 files) + queue committed."
+  "last_run": "2026-12-31T21:26:08Z",
+  "lastRunNote": "i18n-geo(fr): remediated 3 head articles (avr-automatic-manual-mode/avr-automatic-vs-manual-regulator/avr-autonomous-vehicles): title<=60 pure-FR, desc 135-155, intro direct-answer first sentence, faq>=3 structured; gate geo_check exit0 x3; committed & pushed (work landed in 247d4a7+b1d195e from interrupted prior round)"
 }
