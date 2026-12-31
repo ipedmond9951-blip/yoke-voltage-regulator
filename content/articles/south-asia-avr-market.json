@@ -7,7 +7,7 @@
   "title": {
     "en": "South Asia AVR Market: India and Subcontinent Focus",
     "zh": "南亚AVR市场：印度和次大陆焦点",
-    "es": "South Asia Regulador de Voltaje Automático Market: India and Subcontinent Focus",
+    "es": "Mercado de AVR en el Sur de Asia: India y Subcontinente",
     "fr": "South Asia Régulateur de Tension Automatique Market: Inde and Subcontinent Focus",
     "ar": "سوق منظم الجهد في جنوب آسيا: التركيز على الهند وشبه القارة",
     "pt": "Mercado de AVR no Sul da Ásia: Foco na Índia e Subcontinente",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Comprehensive guide covering South Asia AVR Market: India and Subcontinent Focus. Expert analysis and practical guidance for making informed decisions about...",
     "zh": "涵盖南亚AVR市场：印度和次大陆焦点的综合指南。专家分析和实践指导，助您做出关于电压调节的明智决定。",
-    "es": "Comprehensive guide covering South Asia AVR Market: India and Subcontinent Focus. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
+    "es": "AVR para el mercado del Sur de Asia e India: regulación de voltaje con precisión ±2% a ±5%, respuesta de 10 a 500 ms y certificaciones CE e IEC 60076.",
     "fr": "Comprehensive guide covering South Asia AVR Market: India and Subcontinent Focus. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "ar": "Comprehensive guide covering South Asia AVR Market: India and Subcontinent Focus. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
     "pt": "Comprehensive guide covering South Asia AVR Market: India and Subcontinent Focus. Expert analysis and practical guidance for making informed decisions about voltage regulation.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是南亚AVR市场：印度和次大陆焦点的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrarán respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica para su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>A continuación encontrarán respuestas a las preguntas frecuentes de nuestros clientes. Para obtener orientación específica para su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p><strong>¿Qué precisión de regulación ofrecen los reguladores automáticos de voltaje YOKE?</strong><p>Según el modelo, corrigen el voltaje con una precisión de ±2% a ±5% y un tiempo de respuesta de entre 10 ms y 500 ms.</p><strong>¿Con qué normas y certificaciones cumplen estos equipos?</strong><p>Cumplen IEC 60076, IEEE C57.13, CE y el esquema CB, y cada unidad incluye certificados de ensayo y una garantía internacional de un año.</p><strong>¿Cómo debo dimensionar la potencia del AVR?</strong><p>Seleccione una unidad con al menos un 30% de capacidad adicional sobre la carga máxima calculada, para absorber corrientes de arranque y ampliaciones futuras.</p><strong>¿Cada cuánto requieren mantenimiento?</strong><p>El intervalo medio de servicio es de 18 meses; las escobillas de carbono de la serie SVC suelen reemplazarse tras 8.000 a 12.000 horas de operación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «سوق منظم الجهد في جنوب آسيا: التركيز على الهند وشبه القارة». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre bureau d'études est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Mercado de AVR no Sul da Ásia: Foco na Índia e Subcontinente». Consulte a versão em inglês para os detalhes técnicos completos.",
