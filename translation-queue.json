@@ -16,34 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "voltage-regulation-telecommunications",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "voltage-regulation-television-film-production",
-      "fails": [
-        "desc-english-residue",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "west-africa-avr-trade",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "whole-house-voltage-regulator-guide",
       "fails": [
         "desc-english-residue",
@@ -29368,8 +29340,23 @@
       "lang": "es",
       "slug": "voltage-fluctuations-causes-solutions",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "voltage-regulation-telecommunications",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "voltage-regulation-television-film-production",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "west-africa-avr-trade",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-31T08:05:00Z",
-  "lastRunNote": "2026-12-31 round: es head3 top-10-china-avr-brands-africa-2026 / understanding-appliance-voltage-tolerance / understanding-avr-overload-capacity all geo_check exit 0 (title 55-59 pure-es with YOKE anchor, desc 138/148/155 pure-es with tech params, faq 6 structured QA from body facts only; core-concepts.es english anchor \"How AVR Works y AVR Specs Guide\" localized; commit 21e7928 pushed to main. dirty-tree note: src/app/[locale]/page.tsx, src/components/{InquiryForm,LocalBusinessSchema,WhatsAppCTA}.tsx remain user-modified (non-pipeline, untouched); repo-root _*/.i18n_es_digital.json/.tr_work leftovers untouched."
+  "last_run": "2026-12-31T08:58:23Z",
+  "lastRunNote": "i18n-geo(es): remediated 3 head articles (title/desc/faq) -> geo_check pass; moved 3 pending->done. NOTE: working tree has non-pipeline edits (src/ pages+components, untracked _*.py) left untouched; only content/articles + queue committed."
 }

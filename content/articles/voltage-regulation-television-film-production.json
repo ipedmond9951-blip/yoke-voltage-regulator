@@ -7,7 +7,7 @@
   "title": {
     "en": "Voltage Regulation in Television and Film Production",
     "zh": "电视和电影制作中的电压调节",
-    "es": "Regulación de Voltaje in Television and Film Production",
+    "es": "Regulación de Voltaje para Televisión y Producción de Cine",
     "fr": "Voltage Regulation en Television and Film Production",
     "ar": "تنظيم الجهد في إنتاج التلفزيون والأفلام",
     "pt": "Voltage Regulation no Television and Film Production",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Film sets have sensitive lighting and camera equipment worth millions. Learn why professional productions use AVR to protect gear and prevent costly delays.",
     "zh": "电影片场有价值数百万的敏感照明和摄像设备。了解为什么专业制作使用稳压器来保护设备并防止代价高昂的延误。",
-    "es": "Regulación de Voltaje in Television and Film Production - Guía completa con análisis experto y orientación práctica",
+    "es": "Resguarda cámaras, iluminación y equipos de estudio con AVR YOKE: precisión de ±2-5%, respuesta de 10-500 ms y normas IEC 60076, IEEE C57.13 y CE.",
     "fr": "Voltage Regulation en Television and Film Production - Guide complet avec analyse experte et conseils pratiques",
     "ar": "تنظيم الجهد in Television and Film Production - دليل شامل مع تحليل خبري وإرشادات عملية",
     "pt": "Voltage Regulation no Television and Film Production - Guia completo com análise especializada e orientação prática",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是电视和电影制作中的电压调节的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas habituales de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre el uso de reguladores automáticos de voltaje (AVR) de YOKE en televisión y producción de cine.</p><h3>Preguntas frecuentes</h3><p><strong>¿Por qué una producción necesita un AVR?</strong></p><p>La inestabilidad de la red provoca caídas y picos que afectan equipos sensibles de cámara e iluminación; un AVR mantiene un voltaje de salida estable frente a las variaciones de la red.</p><p><strong>¿Qué precisión de regulación ofrece?</strong></p><p>Dependiendo del modelo, los AVR de YOKE entregan una precisión de ±2% a ±5% con tiempos de respuesta de 10 ms a 500 ms y una eficiencia superior al 95%.</p><p><strong>¿Qué certificaciones respaldan el producto?</strong></p><p>Los equipos cumplen IEC 60076, IEEE C57.13, CE y el CB Scheme, usan componentes conformes con RoHS y se suministran con certificados de ensayo de tipo y garantía internacional de 1 año.</p><p><strong>¿Cómo evitar una parada durante una grabación?</strong></p><p>Para cargas críticas se recomienda una protección en dos etapas: un AVR como capa primaria de estabilización junto con un UPS para el soporte instantáneo, evitando interrupciones y pérdidas por tiempo inactivo.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تنظيم الجهد في إنتاج التلفزيون والأفلام». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions fréquentes de nos clients. Pour des conseils propres à votre projet, notre équipe d'ingénierie est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Voltage Regulation no Television and Film Production». Consulte a versão em inglês para os detalhes técnicos completos.",

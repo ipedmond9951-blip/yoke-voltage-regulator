@@ -7,7 +7,7 @@
   "title": {
     "en": "Voltage Regulation in Telecommunications Infrastructure",
     "zh": "电信基础设施中的电压调节",
-    "es": "Regulación de Voltaje in Telecomunicaciones Infraestructura",
+    "es": "Regulación de Voltaje para Redes de Telecomunicaciones",
     "fr": "Voltage Regulation en Telecommunications Infrastructure",
     "ar": "تنظيم الجهد in الاتصالات البنية التحتية",
     "pt": "Voltage Regulation no Telecommunications Infrastructure",
@@ -19,7 +19,7 @@
   "description": {
     "en": "Telecom towers and base stations require uninterrupted power. Learn why voltage stabilizers are essential for telecommunications reliability in Africa and...",
     "zh": "电信塔和基站需要不间断电力。了解为什么稳压器对非洲和新兴市场的电信可靠性至关重要。",
-    "es": "Telecom towers and base stations require uninterrupted power. Learn why voltage stabilizers are essential for telecommunications reliability in Africa and emerging markets.",
+    "es": "Protege torres y estaciones base con AVR YOKE: precisión de ±2-5%, respuesta de 10-500 ms y normas IEC 60076, IEEE C57.13 y CE para redes de 160-280 V.",
     "fr": "Telecom towers and base stations require uninterrupted power. Learn why voltage stabilizers are essential for telecommunications reliability in Africa and emerging markets.",
     "ar": "Telecom towers and base stations require uninterrupted power. Learn why voltage stabilizers are essential for telecommunications reliability in Africa and emerging markets.",
     "pt": "Telecom towers and base stations require uninterrupted power. Learn why voltage stabilizers are essential for telecommunications reliability in Africa and emerging markets.",
@@ -246,7 +246,7 @@
       "body": {
         "en": "<p>Below are answers to common questions our customers ask. For project-specific guidance, our engineering team is available for free consultation.</p>",
         "zh": "常见问题。本节是电信基础设施中的电压调节的相关概述，完整技术细节请参阅英文版页面。",
-        "es": "<p>A continuación encontrará respuestas a las preguntas habituales de nuestros clientes. Para recibir orientación específica de su proyecto, nuestro equipo de ingeniería está disponible para ofrecer consultas gratuitas.</p>",
+        "es": "<p>Estas son las preguntas más frecuentes sobre los reguladores automáticos de voltaje (AVR) de YOKE para infraestructura de telecomunicaciones.</p><h3>Preguntas frecuentes</h3><p><strong>¿Cuánto fluctúa el voltaje de la red en estos mercados?</strong></p><p>En muchos mercados africanos y emergentes el voltaje oscila de 160 V a 280 V, mientras los equipos están diseñados para 220-240 V ± 10%. Ese rango define el dimensionamiento del AVR.</p><p><strong>¿Con qué precisión y tiempo de respuesta trabajan los AVR de YOKE?</strong></p><p>Según el modelo, ofrecen una precisión de regulación de ±2% a ±5% y tiempos de respuesta de 10 ms a 500 ms, con una eficiencia superior al 95% a carga nominal.</p><p><strong>¿Qué normas internacionales cumplen estos productos?</strong></p><p>Los AVR de YOKE cumplen IEC 60076 (transformadores de potencia), IEEE C57.13 (reguladores de voltaje), CE y el CB Scheme. Cada unidad se entrega con certificados de ensayo de tipo y garantía internacional de 1 año.</p><p><strong>¿Cada cuánto requiere mantenimiento?</strong></p><p>Con base en más de 12.000 unidades instaladas en 47 países, el intervalo mediano es de 18 meses y el cambio de escobillas de carbono (serie SVC) suele hacerse tras 8.000 a 12.000 horas de operación.</p>",
         "ar": "الأسئلة الشائعة. يلخص هذا القسم «تنظيم الجهد in الاتصالات البنية التحتية». راجع النسخة الإنجليزية للتفاصيل التقنية الكاملة.",
         "fr": "<p>Vous trouverez ci-dessous les réponses aux questions les plus fréquentes de nos clients. Pour des conseils spécifiques à votre projet, notre bureau d'études est disponible pour une consultation gratuite.</p>",
         "pt": "Perguntas frequentes. Esta seção resume «Voltage Regulation no Telecommunications Infrastructure». Consulte a versão em inglês para os detalhes técnicos completos.",
