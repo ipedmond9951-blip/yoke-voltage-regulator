@@ -16,118 +16,6 @@
   "pending": [
     {
       "lang": "es",
-      "slug": "south-asia-avr-market",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "southeast-asia-avr-market",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "southern-africa-avr-trade",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "surge-protector-vs-avr-differences",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "svc-vs-tnd-series-comparison",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "three-phase-vs-single-phase-avr-guide",
-      "fails": [
-        "desc-english-residue",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "top-10-china-avr-brands-africa-2026",
-      "fails": [
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "understanding-appliance-voltage-tolerance",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "understanding-avr-overload-capacity",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "understanding-avr-specifications",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "understanding-avr-warranty-terms",
-      "fails": [
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
-      "slug": "voltage-fluctuations-causes-solutions",
-      "fails": [
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "es",
       "slug": "voltage-regulation-telecommunications",
       "fails": [
         "desc-english-residue",
@@ -29420,8 +29308,68 @@
       "lang": "es",
       "slug": "south-america-avr-market",
       "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "south-asia-avr-market",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "southeast-asia-avr-market",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "southern-africa-avr-trade",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "surge-protector-vs-avr-differences",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "svc-vs-tnd-series-comparison",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "three-phase-vs-single-phase-avr-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "top-10-china-avr-brands-africa-2026",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "understanding-appliance-voltage-tolerance",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "understanding-avr-overload-capacity",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "understanding-avr-specifications",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "understanding-avr-warranty-terms",
+      "geo": "pass"
+    },
+    {
+      "lang": "es",
+      "slug": "voltage-fluctuations-causes-solutions",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-30T20:59:11Z",
-  "lastRunNote": "2026-12-30 round: es head3 passed geo_check exit 0 (title/desc/body/faq) and committed: protecting-sensitive-equipment, signs-your-avr-needs-replacement, south-america-avr-market. Note: unrelated user modifications present in worktree (src/app/[locale]/page.tsx, src/components/InquiryForm.tsx, src/components/LocalBusinessSchema.tsx, src/components/WhatsAppCTA.tsx and untracked scratch files) intentionally NOT staged."
+  "last_run": "2026-12-31T08:05:00Z",
+  "lastRunNote": "2026-12-31 round: es head3 top-10-china-avr-brands-africa-2026 / understanding-appliance-voltage-tolerance / understanding-avr-overload-capacity all geo_check exit 0 (title 55-59 pure-es with YOKE anchor, desc 138/148/155 pure-es with tech params, faq 6 structured QA from body facts only; core-concepts.es english anchor \"How AVR Works y AVR Specs Guide\" localized; commit 21e7928 pushed to main. dirty-tree note: src/app/[locale]/page.tsx, src/components/{InquiryForm,LocalBusinessSchema,WhatsAppCTA}.tsx remain user-modified (non-pipeline, untouched); repo-root _*/.i18n_es_digital.json/.tr_work leftovers untouched."
 }
