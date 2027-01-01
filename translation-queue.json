@@ -16,39 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-capacitor-replacement",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-capacity-sizing-calculator-guide",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-carbon-footprint-reduction",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-case-study-banking-branch",
       "fails": [
         "desc-english-residue",
@@ -29230,8 +29197,23 @@
       "lang": "fr",
       "slug": "avr-bypass-switch-function",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-capacitor-replacement",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-capacity-sizing-calculator-guide",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-carbon-footprint-reduction",
+      "geo": "pass"
     }
   ],
-  "last_run": "2027-01-01T10:35:33Z i18n-geo(fr): remediated 3 head articles (avr-buying-guide-industrial-buyers/avr-buying-guide-small-business/avr-bypass-switch-function): title<=60 pure-FR, desc 135-155, intro direct-answer, faq 3-4x structured <strong>Q?</strong><p>A</p>; all pass scripts/geo_check.py exit 0; commit f71d273 pushed origin/main",
-  "lastRunNote": "fr head3 moved pending->done geo:pass; pending=2443 done=356"
+  "last_run": "2027-01-01T13:59:49Z i18n-geo(fr): remediated 3 head articles (avr-capacitor-replacement/avr-capacity-sizing-calculator-guide/avr-carbon-footprint-reduction): title<=60 pure-FR, desc 135-155, intro direct-answer, faq 4x structured <strong>Q?</strong><p>A</p>; all pass scripts/geo_check.py exit 0; commit 9bd8592 pushed origin/main",
+  "lastRunNote": "fr head3 moved pending->done geo:pass; pending=2440 done=359; dirty workspace (non-pipeline files in src/, untracked _*.py etc.) left untouched per whitelist"
 }
