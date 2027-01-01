@@ -16,40 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-buying-guide-industrial-buyers",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-buying-guide-small-business",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-bypass-switch-function",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-capacitor-replacement",
       "fails": [
         "desc-english-residue",
@@ -29249,8 +29215,23 @@
       "lang": "fr",
       "slug": "avr-buying-guide-home-users",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-buying-guide-industrial-buyers",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-buying-guide-small-business",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-bypass-switch-function",
+      "geo": "pass"
     }
   ],
-  "last_run": "2027-01-01T09:59:59Z i18n-geo(fr): remediated 3 head articles (avr-budget-guide-affordable-protection/avr-budget-vs-premium/avr-buying-guide-home-users): title<=60 pure-FR, desc 135-155, intro direct-answer, faq 4x structured <strong>Q?</strong><p>A</p>; all pass scripts/geo_check.py exit 0; committed and pushed",
-  "lastRunNote": "pending=2446, done=353; next head: pending[0] (see queue)"
+  "last_run": "2027-01-01T10:35:33Z i18n-geo(fr): remediated 3 head articles (avr-buying-guide-industrial-buyers/avr-buying-guide-small-business/avr-bypass-switch-function): title<=60 pure-FR, desc 135-155, intro direct-answer, faq 3-4x structured <strong>Q?</strong><p>A</p>; all pass scripts/geo_check.py exit 0; commit f71d273 pushed origin/main",
+  "lastRunNote": "fr head3 moved pending->done geo:pass; pending=2443 done=356"
 }
