@@ -16,36 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-b2b-procurement-trends",
-      "fails": [
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-blockchain-quality-tracking",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-brand-reputation-value",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-budget-guide-affordable-protection",
       "fails": [
         "desc-english-residue",
@@ -29286,8 +29256,23 @@
       "lang": "fr",
       "slug": "avr-autonomous-vehicles",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-b2b-procurement-trends",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-blockchain-quality-tracking",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-brand-reputation-value",
+      "geo": "pass"
     }
   ],
-  "last_run": "2026-12-31T21:26:08Z",
-  "lastRunNote": "i18n-geo(fr): remediated 3 head articles (avr-automatic-manual-mode/avr-automatic-vs-manual-regulator/avr-autonomous-vehicles): title<=60 pure-FR, desc 135-155, intro direct-answer first sentence, faq>=3 structured; gate geo_check exit0 x3; committed & pushed (work landed in 247d4a7+b1d195e from interrupted prior round)"
+  "last_run": "2027-01-01T01:35:00Z i18n-geo(fr): remediated 3 head articles (avr-b2b-procurement-trends/avr-blockchain-quality-tracking/avr-brand-reputation-value): title<=60 pure-FR, desc 135-155, intro direct-answer first sentence, faq>=3 structured, certs verbatim (IEC 60076/IEEE C57.13/CE/CB Scheme/RoHS/IEC 61000-4-30), /en/ links -> /fr/, CJK residue stripped; gate geo_check exit0 x3; committed 5d6ae05. Note: commit also included 3 pre-existing *.json.bak_* backups sitting in content/articles/ from earlier runs (harmless).",
+  "lastRunNote": "pending=2449, done=350; next head: fr/avr-budget-guide-affordable-protection"
 }
