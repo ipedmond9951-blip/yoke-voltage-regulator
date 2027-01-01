@@ -16,37 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-case-study-banking-branch",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "intro-is-stub"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-beverage-plant",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "intro-is-stub"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-cement-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-case-study-data-center",
       "fails": [
         "desc-english-residue",
@@ -29212,8 +29181,23 @@
       "lang": "fr",
       "slug": "avr-carbon-footprint-reduction",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-banking-branch",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-beverage-plant",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-cement-factory",
+      "geo": "pass"
     }
   ],
-  "last_run": "2027-01-01T13:59:49Z i18n-geo(fr): remediated 3 head articles (avr-capacitor-replacement/avr-capacity-sizing-calculator-guide/avr-carbon-footprint-reduction): title<=60 pure-FR, desc 135-155, intro direct-answer, faq 4x structured <strong>Q?</strong><p>A</p>; all pass scripts/geo_check.py exit 0; commit 9bd8592 pushed origin/main",
-  "lastRunNote": "fr head3 moved pending->done geo:pass; pending=2440 done=359; dirty workspace (non-pipeline files in src/, untracked _*.py etc.) left untouched per whitelist"
+  "last_run": "2027-01-01T16:55:45Z i18n-geo(fr): recover fr head3 (avr-case-study-banking-branch/avr-case-study-beverage-plant/avr-case-study-cement-factory) -> content already committed (5c12ae9, pushed origin/main) by prior interrupted run; re-verified all 3 pass scripts/geo_check.py exit 0 (title pure-FR <=60, desc within gate band, body ratio>=1.3, 4x structured <strong>Q?</strong><p>A</p> faq, direct-answer intro, no residue); no content changed (passing fields not redone), queue advance only",
+  "lastRunNote": "fr head3 moved pending->done geo:pass; pending=2437 done=362; prior run died between content commit and queue advance -> recovered here; desc lengths banking/cement exceed the 155 text-guideline but sit inside the gate 120-175 soft band and geo_check is the sole done definition, so fields left untouched; dirty workspace (src/*, untracked _*.py, .bak_*) left untouched per whitelist"
 }
