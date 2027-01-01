@@ -16,43 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-budget-guide-affordable-protection",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-budget-vs-premium",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-buying-guide-home-users",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "intro-is-stub",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-buying-guide-industrial-buyers",
       "fails": [
         "desc-english-residue",
@@ -29271,8 +29234,23 @@
       "lang": "fr",
       "slug": "avr-brand-reputation-value",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-budget-guide-affordable-protection",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-budget-vs-premium",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-buying-guide-home-users",
+      "geo": "pass"
     }
   ],
-  "last_run": "2027-01-01T01:35:00Z i18n-geo(fr): remediated 3 head articles (avr-b2b-procurement-trends/avr-blockchain-quality-tracking/avr-brand-reputation-value): title<=60 pure-FR, desc 135-155, intro direct-answer first sentence, faq>=3 structured, certs verbatim (IEC 60076/IEEE C57.13/CE/CB Scheme/RoHS/IEC 61000-4-30), /en/ links -> /fr/, CJK residue stripped; gate geo_check exit0 x3; committed 5d6ae05. Note: commit also included 3 pre-existing *.json.bak_* backups sitting in content/articles/ from earlier runs (harmless).",
-  "lastRunNote": "pending=2449, done=350; next head: fr/avr-budget-guide-affordable-protection"
+  "last_run": "2027-01-01T09:59:59Z i18n-geo(fr): remediated 3 head articles (avr-budget-guide-affordable-protection/avr-budget-vs-premium/avr-buying-guide-home-users): title<=60 pure-FR, desc 135-155, intro direct-answer, faq 4x structured <strong>Q?</strong><p>A</p>; all pass scripts/geo_check.py exit 0; committed and pushed",
+  "lastRunNote": "pending=2446, done=353; next head: pending[0] (see queue)"
 }
