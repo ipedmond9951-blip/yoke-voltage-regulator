@@ -16,36 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-case-study-glass-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-hotel-chain",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-ice-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-case-study-kenyan-hospital",
       "fails": [
         "desc-english-residue",
@@ -29180,8 +29150,23 @@
       "lang": "fr",
       "slug": "avr-case-study-ghanaian-school",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-glass-factory",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-hotel-chain",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-ice-factory",
+      "geo": "pass"
     }
   ],
-  "last_run": "2027-01-02T00:25:27Z i18n-geo(fr): advance fr head3 (avr-case-study-data-center/avr-case-study-fish-processing/avr-case-study-ghanaian-school) -> content committed (9bfe48a, pushed origin/main); re-verified all 3 pass scripts/geo_check.py exit 0 (title pure-FR <=60, desc within gate band, body ratio>=1.3, 4x structured <strong>Q?</strong><p>A</p> faq, direct-answer intro, no residue); prior run died between content commit and queue advance -> recovered here, no content redone | fr head3 moved pending->done geo:pass; pending=2434 done=365; workspace kept: src/* & untracked non-pipeline files untouched per whitelist",
-  "lastRunNote": "fr head3 moved pending->done geo:pass; pending=2434 done=365; backups at _bak_fr_geo_avr-case-study-*_20270101T235518.json; dirty workspace (src/*, untracked _*.py, .bak_*) left untouched per whitelist"
+  "last_run": "2027-01-02T02:27:36Z i18n-geo(fr): advance fr head3 (avr-case-study-glass-factory/avr-case-study-hotel-chain/avr-case-study-ice-factory) -> content committed (aa95014, pushed origin/main); re-validation after push: 3/3 geo_check exit 0",
+  "lastRunNote": "fr head3 moved pending->done geo:pass; pending=2431 done=368; backups at _bak_fr_geo_avr-case-study-*_20270102*.json (root, unstaged); dirty workspace (src/*, untracked _*.py, .bak_*) left untouched per whitelist; run-state cleared"
 }
