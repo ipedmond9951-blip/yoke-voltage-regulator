@@ -16,98 +16,6 @@
   "pending": [
     {
       "lang": "fr",
-      "slug": "avr-case-study-kenyan-hospital",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-manufacturing-plant",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-nigerian-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-english-residue",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-pharmaceutical-lab",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-rice-mill",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured",
-        "title-too-long"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-south-african-mine",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-supermarket-chain",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-tanzanian-telecom",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "desc-length-out-of-band",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
-      "slug": "avr-case-study-textile-factory",
-      "fails": [
-        "desc-english-residue",
-        "desc-english-template",
-        "faq-unstructured"
-      ]
-    },
-    {
-      "lang": "fr",
       "slug": "avr-case-study-ugandan-cold-storage",
       "fails": [
         "desc-english-residue",
@@ -29165,8 +29073,53 @@
       "lang": "fr",
       "slug": "avr-case-study-ice-factory",
       "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-kenyan-hospital",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-manufacturing-plant",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-nigerian-factory",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-pharmaceutical-lab",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-rice-mill",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-south-african-mine",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-supermarket-chain",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-tanzanian-telecom",
+      "geo": "pass"
+    },
+    {
+      "lang": "fr",
+      "slug": "avr-case-study-textile-factory",
+      "geo": "pass"
     }
   ],
-  "last_run": "2027-01-02T02:27:36Z i18n-geo(fr): advance fr head3 (avr-case-study-glass-factory/avr-case-study-hotel-chain/avr-case-study-ice-factory) -> content committed (aa95014, pushed origin/main); re-validation after push: 3/3 geo_check exit 0",
-  "lastRunNote": "fr head3 moved pending->done geo:pass; pending=2431 done=368; backups at _bak_fr_geo_avr-case-study-*_20270102*.json (root, unstaged); dirty workspace (src/*, untracked _*.py, .bak_*) left untouched per whitelist; run-state cleared"
+  "last_run": "2027-01-02T08:58:14Z i18n-geo(fr): advance fr head3 (avr-case-study-supermarket-chain/avr-case-study-tanzanian-telecom/avr-case-study-textile-factory) -> content committed (584b3d2); re-validation: 3/3 geo_check exit 0",
+  "lastRunNote": "resumed crashed prior round: content already in commit 584b3d2, geo_check 3/3 exit 0; moved pending->done geo:pass; pending=2422 done=377; queue backup translation-queue.json.bak_head3_20270102T005814; dirty workspace (src/app/[locale]/page.tsx, src/components/*, untracked _*.py/.bak_*) left untouched per whitelist; run-state cleared"
 }
